@@ -30,21 +30,23 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmGAI
-gene_symbol_long: 
+gene_symbol_long: Gibberellic acid insensitive
 gene_model_pub_name: Glyma.16g150700  # REQUIRED; Gene name from publication
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.16G150700  # REQUIRED; Gene name in Data Store, with full prefix
-confidence: 
+confidence: 4
 curators:
   - Olivia Wall
 comments:
-  - 
-  - 
-phenotype_synopsis:  # REQUIRED - Brief free-text phenotype description, e.g. "Seed raffinose concentration" or "photoperiod insensitivity to short day conditions"
-traits:  # REQUIRED - at least one "entity" ontology accession; other ontology types are optional.
+  - Encodes a DELLA protein that negatively regulates gibberellin (GA) signaling
+  - Interacts directly with GmNMHC5 to participate in feedback regulation of GA biosynthesis, to prevent excess GA accumulation, which inhibits nodulation
+  - Helps regulate the expression of the GA synthesis gene, which maintains optimal GA3 concentrations needed for nodule formation
+  - Function determined through yeast-two hybrid assay, Bimolecular fluorescence complementation (BiFC), and pull-down assays
+phenotype_synopsis:  optimal GA levels increase nodulation, high GA levels inhibit nodulation
+traits:
   - entity_name: root nodule morphology
     entity: TO:0000898
-   - entity_name: 
-    entity: 
+   - entity_name: gibberellin biosynthesis
+    entity: TO:0000992
 references:
   - citation: Wang, Wang et al., 2022
     doi: 10.1016/j.cj.2021.03.019
