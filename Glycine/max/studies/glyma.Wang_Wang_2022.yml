@@ -13,11 +13,12 @@ comments:
   - promotes early flowering and early maturation of the soybean
   - Directly interacts with GmGAI
   - Function determined through overexpression, CRISPR/Cas9, and real-time qPCR
-phenotype_synopsis: overexpression results in increased nodule development, and early flowering and maturation
+phenotype_synopsis: overexpression results in increased nodule development, and
+  early flowering and maturation
 traits:
   - entity_name: root nodule morphology
     entity: TO:0000898
-   - entity_name: flowering time
+  - entity_name: flowering time
     entity: TO:0002616
 references:
   - citation: Wang, Wang et al., 2022
@@ -26,28 +27,32 @@ references:
   - citation: Wang, Wang et al., 2020
     doi: 10.3390/plants9060792
     pmid: 32630379
+
 ---
 scientific_name: Glycine max
 gene_symbols:
   - GmGAI
 gene_symbol_long: Gibberellic acid insensitive
-gene_model_pub_name: Glyma.16g150700  # REQUIRED; Gene name from publication
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.16G150700  # REQUIRED; Gene name in Data Store, with full prefix
+gene_model_pub_name:
+gene_model_full_id:
 confidence: 4
 curators:
   - Olivia Wall
 comments:
   - Encodes a DELLA protein that negatively regulates gibberellin (GA) signaling
-  - Interacts directly with GmNMHC5 to participate in feedback regulation of GA biosynthesis, to prevent excess GA accumulation, which inhibits nodulation
-  - Helps regulate the expression of the GA synthesis gene, which maintains optimal GA3 concentrations needed for nodule formation
-  - Function determined through yeast-two hybrid assay, Bimolecular fluorescence complementation (BiFC), and pull-down assays
-phenotype_synopsis:  optimal GA levels increase nodulation, high GA levels inhibit nodulation
+  - Interacts directly with GmNMHC5 to participate in feedback regulation of GA
+    biosynthesis, to prevent excess GA accumulation, which inhibits nodulation
+  - Helps regulate the expression of the GA synthesis gene, which maintains
+    optimal GA3 concentrations needed for nodule formation
+  - Function determined through yeast-two hybrid assay, Bimolecular fluorescence
+    complementation (BiFC), and pull-down assays
+phenotype_synopsis: optimal GA levels increase nodulation, high GA levels inhibit nodulation
 traits:
   - entity_name: root nodule morphology
     entity: TO:0000898
-   - entity_name: gibberellin biosynthesis
+  - entity_name: gibberellin biosynthesis
     entity: TO:0000992
 references:
   - citation: Wang, Wang et al., 2022
     doi: 10.1016/j.cj.2021.03.019
-    pmid: 
+    pmid:
