@@ -33,8 +33,8 @@ phenotype_synopsis: Overexpression of the MsJAR1 gene in alfalfa results in a
 traits:
   - entity_name: plant height
     entity: TO:0000207
-  - entity_name: 
-    entity: 
+  - entity_name: branch morphology trait
+    entity: TO:0000740
 references:
   - citation: Dai, Chen et al., 2025
     doi: 10.1038/s41598-025-01227-4
