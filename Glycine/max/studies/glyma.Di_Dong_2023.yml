@@ -36,6 +36,6 @@ traits:
   - entity_name: Seed length
     entity: TO:0000146
 references:
-  - citation: Di, Dong et al., 2023.
+  - citation: Di, Dong et al., 2023
     doi: 10.3389/fpls.2023.1268511
     pmid: 38046612
