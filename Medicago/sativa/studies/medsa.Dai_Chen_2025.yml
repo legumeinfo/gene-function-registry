@@ -35,6 +35,8 @@ traits:
     entity: TO:0000207
   - entity_name: branch morphology trait
     entity: TO:0000740
+  - entity_name: leaf size
+    entity: TO:0002637
 references:
   - citation: Dai, Chen et al., 2025
     doi: 10.1038/s41598-025-01227-4
