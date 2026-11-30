@@ -9,6 +9,7 @@ confidence: 5
 curators:
   - David Payne
 comments:
+  - The gene_model_pub_name for GmMYBA2 was obtained from Table S2.
   - GmMYBA2 is classified as an R2R3 MYB transactivator with the KPRPR[S/T][F/L]
     motif, which is common for MYB activators associated with anthocyanin
     biosynthesis in eudicots.
@@ -72,6 +73,7 @@ confidence: 4
 curators:
   - David Payne
 comments:
+  - The gene_model_pub_name for GmMYBR was obtained from Table S2.
   - GmMYBR is an R2R3 transrepressor named in this study and distinguished from
     GmMYBR1 (Glyma.02G247100). It contains the C1, C2, and C5 domains, the
     latter two of which are characterized as powerful repressor domains in
