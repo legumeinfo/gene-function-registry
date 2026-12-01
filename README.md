@@ -22,6 +22,17 @@ The traits.yml file contains one or more yaml "documents", indicated by three le
 
 </details>
 
+## Curation best practices
+- When evaluating a paper to curate, look at the "gensp.report.txt" file to see if the gene(s) and symbol(s) described in the paper have already been handled for this species.
+    - The gene_model_full_id plus the first of the gene_symbols should be unique within a species.
+    - Better yet, run generate_report.pl to get a completely up-to-date report. Just run it with output going to the terminal, like so: ```./scripts/generate_report.sh Glycine max```
+- When available, use a gene from ***glyma.Wm82.gnm4.ann1*** as the gene_model_full_id. This will facilitate comparisons with with our previous work.
+    - After finishing a new study, validate it, like so:
+```./scripts/validate_gfr.sh Pisum/sativum/studies/pissa.Feng_Chen_2025.yml```
+- Pay attention to capitalization in the gene symbols, especially for soybean.
+    - Genes from assembly 1 (which we should only be using if the paper references genes that assembly) have a lower-case g in the middle, e.g. Glyma10g40820; genes for all other assemblies have an upper-case G in the middle, e.g. glyma.Wm82.gnm4.ann1.Glyma.10G261900.
+    - Why this matters: tools that use pangene lookup are case-sensitive.
+
 ## Curation and review process
 Because the curation process for this type of data involves close reading and review of scientific literature, and because several curators will be doing this work, we will prepare the files away from the main Data Store. The workspace for drafting and reviewing the records is at the <a href="https://github.com/legumeinfo/gene-function-registry" target="_blank">gene-function-registry</a> with the yaml documents going into the respective Genus/species/studies directories. In general, a yaml document is associated with a publication (aka "study"), and is named in the `Author_Author_YEAR.yml` pattern. A manuscript may describe one or several genes. Each gene "record" should have its own "document" within the yaml file, where a "document" is signified by a line with three dashes at the top of the document.
 
@@ -82,7 +93,7 @@ The ***gene_symbols*** block is optional. It holds the name of a locus as descri
 
 The ***gene_symbol_long*** block is optional. It holds the "spelled out" or descriptive name of the gene symbol.
 
-The ***gene_model_pub_names)*** block is required. It holds the name of a gene as identified in the first citation from the "references" section. This gene name may be from any annotation. It will typically be "bare," without indication of assembly or annotation versions.
+The ***gene_model_pub_names*** block is required. It holds the name of a gene as identified in the first citation from the "references" section. This gene name may be from any annotation. It will typically be "bare," without indication of assembly or annotation versions.
 
 The ***gene_model_full_ID*** block is required. It holds the fully-qualified gene ID, with components "gensp.Accession.gnm#.ann#.gene_ID". The "gene_ID" may be the same as ***gene_model_pub_name***, but may be different if a corresponding and preferable gene model is available from another assembly and/or annotation. The purpose of this ID is to enable linking this gene to other resources at SoyBase/LIS/PeanutBase.
 
@@ -104,15 +115,17 @@ The **references** block is required. It contains one or more blocks of citation
 ## Generating/updating reports about data collected so far
 There is a script `scripts/generate_report.sh` that summarizes key data from the yaml files in all Genus/species directories. Run this script in one of the following ways:
 
-To print to STDOUT: 
+Each report section ends with a total count, calculated by summing the values in its left-hand count column and labeled with the item counted.
 
-   `./scripts/generate_report.sh`
+To print to STDOUT (in each case below, Phaseolus vulgaris is used as the example; for other species, use the desired "Genus species": 
+
+   `./scripts/generate_report.sh Phaseolus vulgaris`
    
-To print reports to each Genus/species/gene_functions/gensp.report.txt:
+To print reports to the Phaseolus/vulgaris/gene_functions/phavu.report.txt:
 
    `./scripts/generate_report.sh -p`
    
-To print reports to each Genus/species/gene_functions/gensp.report.DATE.txt:
+To print reports to each Phaseolus/vulgaris/gene_functions/phavu.report.DATE.txt:
 
    `./scripts/generate_report.sh -p -d`
 
@@ -121,6 +134,15 @@ Use the first form if you just want to have a look at the data as it stands now,
 The second command form will produce files at the directories `Genus/species/gene_functions/gensp.report.txt`. Use this if you wish to generate reports to be committed to the repository.
 
 Use the third form if you want to make TEMPORARY files, labeled with today's date. DO NOT push these to the GitHub repository, as it will result in unnecessary additional files. (Instead, use Git's version control).
+
+To update the reports for all species:
+```
+  cat templates/genus_species.tsv | while read -r line; do 
+    Gs=$(echo $line | cut -f1,2 -d' '); 
+    echo $Gs; 
+    generate_report.sh -p $Gs; 
+  done
+```
 
 ## Updating gene_functions/ files: gensp.traits.yml, gensp.citations.txt, gensp.references.txt
 The information in the gene function registry documents gets incorporated into a Mine instance for some species when the `gensp.traits.yml` file
@@ -152,17 +174,29 @@ These files are generated with two scripts, like so (assuming the scripts have b
 ```
 cat templates/genus_species.tsv
   Arachis hypogaea arahy
+  Cicer arietinum cicar
   Glycine max glyma
   Glycine soja glyso
   Lotus japonicus lotja
-  Medicago truncatula medtr
+  Lupinus angustifolius lupan
   Medicago sativa medsa
+  Medicago truncatula medtr
   Phaseolus vulgaris phavu
   Pisum sativum pissa
   Vicia faba vicfa
   Vigna radiata vigra
+```
 
+Note that as species are added, the table of "Genus species gensp" should also be updated, thus:
+```
+  find . -name studies | 
+    perl -pe 's{\./(\w+)/(\w+)/studies}{$1\t$2}' | 
+    perl -pe 's/^((\w\w\w)\w+)\t((\w\w)\w+)/$1\t$3\t$2$4/' | 
+    awk '{print $1,$2,tolower($3)}' > templates/genus_species.tsv
+```
 
+Below, calling both `get_citations.pl` and `get_references.pl` for all species:
+```
 cat templates/genus_species.tsv | while read -r line; do
   genus=`echo $line | awk '{print $1}'`
   species=`echo $line | awk '{print $2}'`
@@ -175,7 +209,6 @@ cat templates/genus_species.tsv | while read -r line; do
                       $genus/$species/studies/*yml
 
   get_references.pl -out $genus/$species/gene_functions/$gensp.references.txt $genus/$species/gene_functions/$gensp.citations.txt
-
 done
 ```
 </details>
@@ -197,4 +230,3 @@ cat templates/genus_species.tsv | while read -r line; do
 done
 ```
 </details>
-
