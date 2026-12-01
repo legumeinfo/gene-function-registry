@@ -4,10 +4,11 @@ gene_symbols:
   - VrTIFY6B
 gene_symbol_long: Protein TIFY 6B
 gene_model_pub_name: Vr06g21880
-gene_model_full_id: vigra.VC1973A.gnm7.ann1.Vradi01g00000364
+gene_model_full_id: vigra.ZL19.gnm1.ann1.Vr06g21880
 confidence: 5
 curators:
   - Molly Hardacre
+    Steven Cannon
 comments:
   - VrTIFY6B is a transcription factor whose expression is regulated by a 68-bp
     promoter insertion, affecting flavonoid biosynthesis
@@ -32,10 +33,11 @@ gene_symbols:
   - VrPGIP1
 gene_symbol_long: Polygalacturonase-inhibiting protein 1
 gene_model_pub_name: Vr04g09850
-gene_model_full_id: error presented in data
+gene_model_full_id: vigra.ZL19.gnm1.ann1.Vr04g09850
 confidence: 5
 curators:
   - Molly Hardacre
+    Steven Cannon
 comments:
   - VrPGIP1 contains a 136-bp promoter deletion that reduces its expression,
     which has been shown to enhance resistance to bruchid insects by inhibiting
