@@ -8,6 +8,7 @@ gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.03G080100
 confidence: 4
 curators:
   - Molly Hardacre
+  - Scott Kalberer
 comments:
   - GmCYB5-4 is a member of the soybean cytochrome b5 gene family that interacts
     directly with the P3 protein of Soybean mosaic virus to inhibit viral
