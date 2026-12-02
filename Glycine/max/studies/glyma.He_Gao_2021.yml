@@ -80,8 +80,10 @@ comments:
     in knock-out mutants inoculated with Bradyrhizobium diazoefficiens.
   - In-vitro protein binding experiments showed reduced DNA binding activity
     when incubated with GmSK2-8.
-  - The gene_model_pub_name of Glyma.07G039400 is listed for GmNSP1 in
-    Supplementary Figure 4.
+  - He, Gao et al. (2021) referred to GmNSP1b but did not list a
+    gene_model_pub_name for this homolog. The identity of the homolog was
+    determined by using the gene_model_pub_name of GmNSP1a and examining the
+    gene family phylogram and CoNekT expression data at LIS.
   - Transcription factor involved in rhizobial symbiosis in the absence of
     brassinosteroids (BRs; Chen, Hu et al., 2023).
   - Directly binds to the promoter regions of early responsive genes, including
