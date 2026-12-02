@@ -4,20 +4,25 @@ gene_symbols:
   - GmBES1-1
 gene_symbol_long: Bri1-EMS-suppressor 1
 gene_model_pub_name: Gm17g248900
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G248900.1
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G248900
 confidence: 5
 curators:
   - Olivia Wall
   - Amy Pollpeter
 comments:
-  - Mediates brassinosteroid (BR) signaling to inhibit soybean nodulation by
-    suppressing nodulation factor (NF) signaling and nodule formation
-  - suppressing nodulation factor (NF) signaling and nodule formation.
+  - Component of brassinosteroid (BR) signaling that negatively regulates
+    nodulation in soybean by dampening nodulation factor signaling (NF) and
+    nodule formation.
+  - Required for the BR-mediated inhibition of nodulation.
   - Directly interacts with GmNSP1 and GmNSP2 to inhibit their interaction, and
     the DNA-binding activity of GmNSP1
   - Function determined through RNAi, protein interaction assays, DNA binding
     assays.
-phenotype_synopsis: Reduced root nodulation by suppressing GmNSP1 and GmNSP2.
+  - RNAi knockdown experiments resulted in enhanced nodulation.
+  - Gain-of-function transgenic plants showed reduction in nodule number and
+    nodule density.
+phenotype_synopsis: Overexpression of gain-of-function mutants results in
+  reduced nodulation (nodule density and nodule number).
 traits:
   - entity_name: nodulation
     entity: GO:0009877
@@ -25,95 +30,15 @@ references:
   - citation: Chen, Hu et al., 2023
     doi: 10.1016/j.xplc.2023.100627
     pmid: 37208896
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmNSP1
-gene_symbol_long: Nodulation Signaling Pathway 1
-gene_model_pub_name: Glyma.07G039400
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.07G039400
-confidence: 4
-curators:
-  - Olivia Wall
-  - Amy Pollpeter
-  - Scott Kalberer
-comments:
-  - Required for nodule formation in soybeans.
-  - Transcription factor involved in rhizobial symbiosis in the absence of
-    brassinosteroids (BRs).
-  - Directly binds to the promoter regions of early responsive genes, including
-    GmERN1a, and GmENOD93, regulating their expression.
-  - Formation of a heterodimer with between GmNSP1 and GmNSP2is inhibited by
-    GmBES1-1 expression induced by BRs.
-  - Suppresses nodulation in the presence of BRs.
-  - No other name besides GmNSP1 was used in the publication Chen, Hu et al
-    (2023) for this gene.  No gene model was specified in that publication or in
-    the supplementary material.  The supplementary material "Data Sheet 1.pdf"
-    of Hossain, Hoang et al. (2019) referred to GmNSP1-1 as Glyma07g04430 and
-    this gene_model_pub_name was used to obtain the gene_model_full_id from LIS.
-  - Searching the NCBI FASTA protein sequence (accession XP_003529836) in the
-    LegumeInfo sequence search produced the same gene_model_full_id as a result.
-phenotype_synopsis: Reduced root nodule formation when GmNSP1 function is knocked out.
-traits:
-  - entity_name: nodulation
-    entity: GO:0009877
-references:
-  - citation: Chen, Hu et al., 2023
-    doi: 10.1016/j.xplc.2023.100627
-    pmid: 37208896
-  - citation: Hossain, Hoang et al., 2019
-    doi: 10.3389/fpls.2019.00475
-    pmid: 31057581
-  - citation: He, Gao et al., 2021
-    doi: 10.1016/j.molp.2020.12.015
-    pmid: 33359013
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmNSP2
-gene_symbol_long: Nodulation Signaling Pathway 2
-gene_model_pub_name: Glyma.04G251900
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G251900
-confidence: 4
-curators:
-  - Olivia Wall
-  - Amy Pollpeter
-  - Molly Hardacre
-  - Scott Kalberer
-comments:
-  - Interacts with GmNSP1 to enhance transcriptional activity, with which it
-    forms a heterodimer.
-  - Works with GmNSP1 in the nodulation signaling pathway, regulating genes.
-  - Function determined through DNA pull down assays and BiFC assays.
-  - Required for the soybean–rhizobia symbiosis.
-  - No other name for this gene besides GmNSP2 was used in the publication Chen,
-    Hu et al. (2023) or its supplementary material and no gene model was
-    specified. Supplementary file "Data Sheet 1.pdf" of Hossain, Hoang et al.
-    (2019) refers to GmNSP2 as gene model Glyma.04g43090.
-  - This gene model name was used to obtain the gene_model_full_id from
-    LegumeInfo.org.
-phenotype_synopsis: Decreased expression results in decreased nodulation.
-traits:
-  - entity_name: nodulation
-    entity: GO:0009877
-references:
-  - citation: Chen, Hu et al., 2023
-    doi: 10.1016/j.xplc.2023.100627
-    pmid: 37208896
-  - citation: Hossain, Hoang et al., 2019
-    doi: 10.3389/fpls.2019.00475
-    pmid: 33359013
 
 ---
 scientific_name: Glycine max
 gene_symbols:
   - GmBRI1b
-gene_symbol_long: null
+gene_symbol_long: Brassinosteroid Insensitive 1
 gene_model_pub_name: Glyma.04g218300
-gene_model_full_id: null
-confidence: 4
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G218300
+confidence: 5
 curators:
   - Olivia Wall
   - Amy Pollpeter
@@ -122,7 +47,15 @@ comments:
   - Negatively regulated nodulation in trasnsgenic soybean hairy roots and
     stable transgenic soybean plants.
   - Intiates the BR signaling pathway leading to nodulation inhibition.
-phenotype_synopsis: Over-expression results in reduced nodule density and nodule number.
+  - Function determined through RNAi knockout in hairy roots, transgenic
+    expression experiments, and chemical treatment sensitivity assays.
+  - RNAi knock-out in hairy roots resulted in enhanced nodulation.
+  - Over-expression in stable transgenic plants resulted in reduced nodule
+    density and nodule number.
+  - Transgenic plants over-expressing GmBRI1 showed increased susceptibility to
+    epibrassinolide (eBL) treatment resulting in decreased nodulation.
+phenotype_synopsis: Over-expression results in reduced nodulation (nodule
+  density and nodule number).
 traits:
   - entity_name: nodulation
     entity: GO:0009877
@@ -130,70 +63,3 @@ references:
   - citation: Chen, Hu et al., 2023
     doi: 10.1016/j.xplc.2023.100627
     pmid: 37208896
-  - citation: He, Gao et al., 2021
-    doi: 10.1016/j.molp.2020.12.015
-    pmid: 33359013
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmENOD93
-gene_symbol_long: Early Nodulin 93
-gene_model_pub_name: null
-gene_model_full_id: null
-confidence: 4
-curators:
-  - Olivia Wall
-  - Amy Pollpeter
-comments:
-  - This is a nodulation-related gene whose expression is regulated by both
-    brassinosteroid receptors (BRs) and nodulation factors (NFs).
-  - It functions as a NF-upregulated gene that is downregulated by BR signaling
-    as a target of antagonistic regulation between BR and NF pathways during
-    nodulation.
-  - GmNSP1 and GmNSP2 bind to its promoter to regulate its expression for
-    rhizobial symbiosis.
-phenotype_synopsis: Expression is downregulated by brassinosteroid treatment and
-  GmBES1-1 knock-out transgenic plants, resulting in an inhibition of
-  nodulation.
-traits:
-  - entity_name: nodulation
-    entity: GO:0009877
-references:
-  - citation: Chen, Hu et al., 2023
-    doi: 10.1016/j.xplc.2023.100627
-    pmid: 37208896
-  - citation: He, Gao et al., 2021
-    doi: 10.1016/j.molp.2020.12.015
-    pmid: 33359013
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmERN1a
-gene_symbol_long: Early nodulin 1a
-gene_model_pub_name: null
-gene_model_full_id: null
-confidence: 5
-curators:
-  - Olivia Wall
-  - Amy Pollpeter
-comments:
-  - A target of the GmNSP1/GmNSP2 complex with binding of its promoter by the
-    complex regulating its expression.
-  - It is required for nodulation.
-  - Inhibited by GmBES1-1 in the presence of brassinosteroids (BR) reducing
-    nodulation.
-phenotype_synopsis: Binding to its promoter by GmNSP1/GmNSP2 complex. Expression
-  of this gene is down-regulated by GmBES1-1 and GmBril1, suppressing
-  nodulation.
-traits:
-  - entity_name: nodulation
-    entity: GO:0009877
-references:
-  - citation: Chen, Hu et al., 2023
-    doi: 10.1016/j.xplc.2023.100627
-    pmid: 37208896
-  - citation: He, Gao et al., 2021
-    doi: 10.1016/j.molp.2020.12.015
-    pmid: 33359013
