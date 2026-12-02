@@ -1,0 +1,57 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNSP2.1
+gene_symbol_long: Nodulation Signaling Pathway 2
+gene_model_pub_name: Glyma04g43090
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G251900
+confidence: 5
+curators:
+  - Olivia Wall
+  - Amy Pollpeter
+  - Molly Hardacre
+  - Scott Kalberer
+comments:
+  - GmNSP2.1 is targeted by micro-RNAs gma-miR171o and gma-miR171q for mRNA
+    cleaving.
+  - Loss-of-function mutants in hairy roots resulted in a 70% reduction in
+    nodulation.
+  - Microscopic analysis of nodules formed on the hairy roots with
+    loss-of-function GmNSP2.1 mutants had defective or altered nodule structure.
+  - Over-expression of the miRNAs, resulting in decreased GmNSP2.1 expression,
+    suppressed the expression of early nodulin genes GmNIN and GmENOD40.
+  - Function determined through hairy root transformation, microscopic analysis,
+    RNAi knock-outs, and green fluorescent protein (GFP) assays.
+  - The gene_model_pub_name "Glyma04g43090" referred to in the Methods and
+    Supplementary Table for Hossain, Hoang et al., 2019 corresponds to LIS
+    gene_model_full_id "glyma.Wm82.gnm1.ann1.Glyma04g43090". This
+    gene_model_full_id and that listed for GmNSP2
+    "glyma.Wm82.gnm4.ann1.Glyma.04G251900" are members of the same pangene set.
+  - GmNSP2 is a GRAS-type transcription factor that forms a heterodimer with
+    GmNSP1 known as the NSP complex, as a key component of the nodulation factor
+    (NF) signaling pathway (Chen, Hu et al., 2023).
+  - GmBES1-1 interacts with GmNSP1 and GmNSP2 inhibiting their ability to
+    promote nodulation (Chen, Hu et al., 2023).
+  - In conjunction with GmNSP1. regulates the expression of downstream genes
+    like GmERN1a and GmENOD93 required for rhizobial symbiosis (Chen, Hu et al.,
+    2023).
+  - Chen, Hu et al. (2023) did not report a gene_model_pub_name for GmNSP2,
+    however they referenced He, Gao et al. (2021) who referred to GmNSP2a/b as
+    Glyma.06G110800 (gene_model_full_id glyma.Wm82.gnm4.ann1.Glyma.06G110800) a
+    paralog of glyma.Wm82.gnm4.ann1.Glyma.04G251900 within the same gene family
+    SCARECROW-like [Glycine max]; IPR005202 (Transcription factor GRAS).
+phenotype_synopsis: Reduced expression of GmNSP2.1 resulted in a reduction of
+  nodulation, while increased expression of GmNSP2.1 increased nodule formation.
+traits:
+  - entity_name: nodulation
+    entity: GO:0009877
+references:
+  - citation: Hossain, Hoang et al., 2019
+    doi: 10.3389/fpls.2019.00475
+    pmid: 33359013
+  - citation: Chen, Hu et al., 2023
+    doi: 10.1016/j.xplc.2023.100627
+    pmid: 37208896
+  - citation: He, Gao et al., 2021
+    doi: 10.1016/j.molp.2020.12.015
+    pmid: 33359013
