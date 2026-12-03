@@ -161,7 +161,24 @@ Each section will start by stating whether a particular component is required to
 - If you used other references in searching for the gene function (other publications, not websites) include those in this section as well.
     - For example, if an Orthologous gene in another species is used to validate the confidence level, include that reference.
 - This section may also contain papers that are added later when more information about the gene function is published.
+- **Citation Format**: References should be listed by the authors' last names and publication year.
 
+For a single author:
+```
+LastName, YEAR
+```
+Two authors:
+```
+LastName, LastName, YEAR
+```
+More than two authors:
+```
+LastName, LastName et al., YEAR
+```
+In the event that 2 publications have the same first 2 authors and same publication year, the third author's name is added to the citation:
+```
+LastName, LastName, LastName et al., YEAR
+```
 ## Common Challenges
 
 ### Finding the Gene model full id

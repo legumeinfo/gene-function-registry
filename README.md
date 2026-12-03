@@ -112,6 +112,11 @@ The **references** block is required. It contains one or more blocks of citation
   LastName, LastName et al., YEAR
 ```
 
+In the event that 2 studies have the same first two authors and same publication year, the third author's last name is added to the citation.
+```
+LastName, LastName, LastName et al., YEAR
+```
+
 ## Generating/updating reports about data collected so far
 There is a script `scripts/generate_report.sh` that summarizes key data from the yaml files in all Genus/species directories. Run this script in one of the following ways:
 
