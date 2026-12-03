@@ -1,0 +1,89 @@
+---
+Scientific name: Glycine max
+gene_symbols:
+  - GmGSTF8
+gene_symbol_long: Glutathione S-transferase phi class 8
+gene_model_pub_name: Glyma.11G212900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G212900
+confidence: 4
+curators:
+  - David Payne
+comments:
+  - GmGSTF8 phylogenetically clustered with GST genes known to be related to
+    anthocyanin biosynthesis, with the Arabidopsis gene AtTT19 being an example.
+    Conserved domains (such as GST-N-Phi and GST-C-Phi) and expression profiles
+    also correlated with anthocyanin biosynthesis related GST genes.
+  - GmGSTF8 was strongly expressed in reproductive tissues and was upregulated
+    by heat stress and combined drought and heat stressors.
+  - GmGSTF8 was found to be mainly located in the cytoplasm.
+  - GmGSTF8 was found to have coordinated expression with GmUGT78K2.
+  - Heterologous expression of GmGSTF8 in AtTT19-deficient Arabidopsis restored
+    stem-base pigmentation and partially restored the seed coat pigmentation. It
+    also restored relative anthocyanin content in the seeds to be similar to
+    those in the wild-type.
+phenotype_synopsis: GmGSTF8 was found to restore stem-base pigmentation and seed
+  relative anthocyanin content and partially restore seed coat pigmentation when
+  heterologously expressed in the Arabidopsis tt19 mutant, which is deficient in
+  these.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Stem color
+    entity: TO:0000056
+references:
+  - citation: Han, Lu et al., 2026
+    doi: 10.1186/s12870-026-09501-x
+    pmid: 42436371
+  - citation: Sinha, Induri et al., 2023
+    doi: 10.1111/tpj.16222
+    pmid: 37006191
+  - citation: Tamang, Li et al., 2021
+    doi: 10.1111/tpj.15276
+    pmid: 33864651
+
+---
+Scientific name: Glycine max
+gene_symbols:
+  - GmGSTF11
+gene_symbol_long: Glutathione S-transferase phi class 11
+gene_model_pub_name: Glyma.18G043700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.18G043700
+confidence: 4
+curators:
+  - David Payne
+comments:
+  - GmGSTF11 phylogenetically clustered with GST genes known to be related to
+    anthocyanin biosynthesis, with the Arabidopsis gene AtTT19 being an example.
+    Conserved domains (such as GST-N-Phi and GST-C-Phi) and expression profiles
+    also correlated with anthocyanin biosynthesis related GST genes.
+  - GmGSTF11 was strongly expressed in reproductive tissues and was upregulated
+    by heat stress and combined drought and heat stressors.
+  - GmGSTF11 was found to be mainly located in the cytoplasm.
+  - GmGSTF11 was found to have coordinated expression with GmF3′5′H.
+  - Heterologous expression of GmGSTF11 in AtTT19-deficient Arabidopsis restored
+    stem-base pigmentation and partially restored the seed coat pigmentation. It
+    also restored relative anthocyanin content in the seeds to be similar to
+    those in the wild-type.
+phenotype_synopsis: GmGSTF11 was found to restore stem-base pigmentation and
+  seed relative anthocyanin content and partially restore seed coat pigmentation
+  when heterologously expressed in the Arabidopsis tt19 mutant, which is
+  deficient in these.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Stem color
+    entity: TO:0000056
+references:
+  - citation: Han, Lu et al., 2026
+    doi: 10.1186/s12870-026-09501-x
+    pmid: 42436371
+  - citation: Sinha, Induri et al., 2023
+    doi: 10.1111/tpj.16222
+    pmid: 37006191
+  - citation: Tamang, Li et al., 2021
+    doi: 10.1111/tpj.15276
+    pmid: 33864651
