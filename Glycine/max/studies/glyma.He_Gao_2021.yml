@@ -1,0 +1,108 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNSP1a
+  - GmNSP1
+gene_symbol_long: Nodulation Signaling Pathway 1 Homolog A
+gene_model_pub_name: Glyma.07G039400
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.07G039400
+confidence: 5
+curators:
+  - Olivia Wall
+  - Amy Pollpeter
+  - Scott Kalberer
+  - Molly Hardacre
+comments:
+  - This information applies to both homologs of GmNSP1, located on chromosomes
+    7 and 16 of Glycine max.
+  - Kinase GmSK2-8 directly phosphorylates GmNSP1a, inhibiting inhibiting its
+    ability to bind to the promoter regions of downstream symbiotic genes.
+  - The phosphorylation of GmNSP1a was established as a crucial mechanism in the
+    suppression of nodulation due to salt stress.
+  - Function was determined using CRSIPR/CAS9, RNAi mutants, and DNA-binding
+    activity experiments.
+  - GmNSP1 knock-out mutants did not form and nodules, establishing that GmNSP1
+    is required for nodule formation in soybeans.
+  - Gene expression of symbiotic marker genes GmERN1a and GmENOD40 was reduced
+    in knock-out mutants inoculated with Bradyrhizobium diazoefficiens.
+  - In-vitro protein binding experiments showed reduced DNA binding activity
+    when incubated with GmSK2-8.
+  - The gene_model_pub_name of Glyma.07G039400 is listed for GmNSP1 in
+    Supplementary Figure 4.
+  - Transcription factor involved in rhizobial symbiosis in the absence of
+    brassinosteroids (BRs; Chen, Hu et al., 2023).
+  - Directly binds to the promoter regions of early responsive genes, including
+    GmERN1a, and GmENOD93, regulating their expression (Chen, Hu et al., 2023).
+  - Formation of a heterodimer between GmNSP1 and GmNSP2 is inhibited by
+    GmBES1-1 expression induced by BRs (Chen, Hu et al., 2023).
+phenotype_synopsis: Reduced expression results in reduced nodulation and
+  down-regulated symbiotic gene expression.
+traits:
+  - entity_name: salt response
+    entity: TO:0000429
+  - entity_name: abiotic plant stress response trait
+    entity: TO:0000168
+  - entity_name: nodulation
+    entity: GO:0009877
+references:
+  - citation: He, Gao et al., 2021
+    doi: 10.1016/j.molp.2020.12.015
+    pmid: 33359013
+  - citation: Chen, Hu et al., 2023
+    doi: 10.1016/j.xplc.2023.100627
+    pmid: 37208896
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNSP1b
+gene_symbol_long: Nodulation Signaling Pathway 1 Homolog B
+gene_model_pub_name: Glyma.16G008200
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.16G008200
+confidence: 5
+curators:
+  - Olivia Wall
+  - Amy Pollpeter
+  - Scott Kalberer
+  - Molly Hardacre
+comments:
+  - This information applies to both homologs of GmNSP1, located on chromosomes
+    7 and 16 of Glycine max.
+  - Kinase GmSK2-8 directly phosphorylates GmNSP1a, inhibiting inhibiting its
+    ability to bind to the promoter regions of downstream symbiotic genes.
+  - The phosphorylation of GmNSP1a was established as a crucial mechanism in the
+    suppression of nodulation due to salt stress.
+  - Function was determined using CRSIPR/CAS9, RNAi mutants, and DNA-binding
+    activity experiments.
+  - GmNSP1 knock-out mutants did not form and nodules, establishing that GmNSP1
+    is required for nodule formation in soybeans.
+  - Gene expression of symbiotic marker genes GmERN1a and GmENOD40 was reduced
+    in knock-out mutants inoculated with Bradyrhizobium diazoefficiens.
+  - In-vitro protein binding experiments showed reduced DNA binding activity
+    when incubated with GmSK2-8.
+  - He, Gao et al. (2021) referred to GmNSP1b but did not list a
+    gene_model_pub_name for this homolog. The identity of the homolog was
+    determined by using the gene_model_pub_name of GmNSP1a and examining the
+    gene family phylogram and CoNekT expression data at LIS.
+  - Transcription factor involved in rhizobial symbiosis in the absence of
+    brassinosteroids (BRs; Chen, Hu et al., 2023).
+  - Directly binds to the promoter regions of early responsive genes, including
+    GmERN1a, and GmENOD93, regulating their expression (Chen, Hu et al., 2023).
+  - Formation of a heterodimer between GmNSP1 and GmNSP2 is inhibited by
+    GmBES1-1 expression induced by BRs (Chen, Hu et al., 2023).
+phenotype_synopsis: Reduced expression results in reduced nodulation and
+  down-regulated symbiotic gene expression.
+traits:
+  - entity_name: salt response
+    entity: TO:0000429
+  - entity_name: abiotic plant stress response trait
+    entity: TO:0000168
+  - entity_name: nodulation
+    entity: GO:0009877
+references:
+  - citation: He, Gao et al., 2021
+    doi: 10.1016/j.molp.2020.12.015
+    pmid: 33359013
+  - citation: Chen, Hu et al., 2023
+    doi: 10.1016/j.xplc.2023.100627
+    pmid: 37208896
