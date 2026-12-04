@@ -28,22 +28,28 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmNIN1a
-gene_symbol_long: 
+gene_symbol_long: Nodule inception 1a
 gene_model_pub_name: 
 gene_model_full_id: 
-confidence: 5  # Value from 1 to 5 -- 5 being equivalent to complementation test
+confidence: 4
 curators:
   - Olivia Wall
 comments:
-  -  # Use if needed
-phenotype_synopsis:  # REQUIRED - Brief free-text phenotype description, e.g. "Seed raffinose concentration" or "photoperiod insensitivity to short day conditions"
-traits:  # REQUIRED - at least one "entity" ontology accession; other ontology types are optional.
-  - entity_name: flowering time trait  # Short descriptive name of the ontology accession
-    entity: TO:0002616  # Prefer terms from the Plant Trait Ontology, https://www.ebi.ac.uk/ols/ontologies/to or browser.planteome.org
+  - Interacts with GmNLP7a through its PB1 domain
+  - Promotes rhizobial infection and nodule initiation, downregulated by NLP7a
+  - Transcriptional activator that regulates expression of other genes in nodule development, including ENOD40-1
+  - Function determined through qRT-PCR, overexpression, yeast-two hybrid, and BiFC
+phenotype_synopsis: increased GmNIN1a increases soybean nodulation and reduced GmNIN1a activity results in decreased nodule formation
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
 references:
   - citation: Wu, Xiong et al., 2023
     doi: 10.1016/j.cj.2023.03.016
     pmid: 
+  - citation: Wang, Sun et al., 2019
+    doi: 10.1016/j.molp.2019.06.002
+    pmid: 31201867
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -51,11 +57,13 @@ gene_symbols:
 gene_symbol_long: 
 gene_model_pub_name: 
 gene_model_full_id: 
-confidence: 5  # Value from 1 to 5 -- 5 being equivalent to complementation test
+confidence: 4
 curators:
   - Olivia Wall
 comments:
-  -  # Use if needed
+  - downregulated by GmNLP7a, involved in early stages of nodule development
+  - expression induced by rhizobial infection
+  - expression regulated by NIN1a, a transcription factor that promotes nodulation
 phenotype_synopsis:  # REQUIRED - Brief free-text phenotype description, e.g. "Seed raffinose concentration" or "photoperiod insensitivity to short day conditions"
 traits:  # REQUIRED - at least one "entity" ontology accession; other ontology types are optional.
   - entity_name: flowering time trait  # Short descriptive name of the ontology accession
