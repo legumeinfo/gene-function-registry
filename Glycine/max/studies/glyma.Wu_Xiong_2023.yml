@@ -54,7 +54,7 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmENOD40-1
-gene_symbol_long: 
+gene_symbol_long: Early nodulin 40-1
 gene_model_pub_name: 
 gene_model_full_id: 
 confidence: 4
@@ -64,10 +64,11 @@ comments:
   - downregulated by GmNLP7a, involved in early stages of nodule development
   - expression induced by rhizobial infection
   - expression regulated by NIN1a, a transcription factor that promotes nodulation
-phenotype_synopsis:  # REQUIRED - Brief free-text phenotype description, e.g. "Seed raffinose concentration" or "photoperiod insensitivity to short day conditions"
-traits:  # REQUIRED - at least one "entity" ontology accession; other ontology types are optional.
-  - entity_name: flowering time trait  # Short descriptive name of the ontology accession
-    entity: TO:0002616  # Prefer terms from the Plant Trait Ontology, https://www.ebi.ac.uk/ols/ontologies/to or browser.planteome.org
+  - function determined through qRT-PCR
+phenotype_synopsis: increased ENOD40-1 increases soybean nodulation and reduced ENOD40-1 activity results in decreased nodule formation
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
 references:
   - citation: Wu, Xiong et al., 2023
     doi: 10.1016/j.cj.2023.03.016
