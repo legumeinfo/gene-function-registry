@@ -1,0 +1,57 @@
+---
+scientific_name: Glycine max
+classical_locus: K1
+gene_symbols:
+  - GmAGO5b
+  - GmAGO5
+gene_symbol_long: Argonaute 5b
+gene_model_pub_name: Glyma.11G190900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G190900
+confidence: 4
+curators:
+  - David Payne
+  - AI Curation Assistant (gemini/gemini-3-flash-preview)
+comments:
+  - Both Glyma.11G190900 (K1) and Glyma.12G083500 have been annotated as GmAGO5.
+    The paper sometimes refers to Glyma.12G083500 as GmAGO5a and Glyma.11G190900
+    as GmAGO5b. While Glyma.11G190900 had ~8 RPKM expression in yellow sectors
+    of Clark 8, Glyma.12G083500 had under 0.6 RPKM.
+  - The K1 locus encodes an Argonaute5 (GmAGO5b) protein that affects the
+    spatial distribution of small RNAs that target chalcone synthase (CHS)
+    mRNAs.
+  - The k1 locus GmAGO5b epistatically interacts with the I locus to determine
+    the spatial pattern of seed coat pigmentation. The i^i k1 genotype mimics
+    the black saddle pattern of the i^k K1 genotype.
+  - Recessive k1 mutants analyzed include the black saddle Clark 18a (i^i, k1,
+    R), the near-black Clark 18b (I, k1, R), and the near-brown Clark 18c (I,
+    k1, r), displaying potential epistatic interactions between the I, K1, and R
+    loci.
+  - The nonfunctional GmAGO5b k1 allele in Clark 18a, which has a missing PIWI
+    domains and truncated PAZ domain, likely led to altered distributions of CHS
+    siRNAs, resulting in pigmented seed coats. However, other nonfunctional k1
+    mutants discussed were not tested for siRNA distributions.
+  - Transcriptomic comparison between Clark 8 (i^k K1) and Clark 18a (i^i k1)
+    revealed the fromer had higher GmAGO5b expression, particularly in the
+    yellow sectors. In Clark 8, GmAGO5b expression was lower in the black saddle
+    than the yellow sectors.
+  - CHS7 and CHS8 siRNAs were produced more strongly in yellow sectors than in
+    the black saddle in both Clark 18a and Clark 8, while the CHS7/8 mRNAs had
+    higher expression in the black saddle regions.
+  - Various k1 alleles with black saddle patterns have been found. Many of these
+    contain GmAGO5b protein truncation, although the 1945 Lincoln saddle mutant
+    is notable for missing only four amino acids.
+  - While several AGO genes are expressed in the immature soybean seed coat,
+    only GmAGO5b had reduced expression in the k1 genotype compared to the K1
+    genotype.
+phenotype_synopsis: The disruption of GmAGO5b results in a reversal of the
+  yellow seed coat phenotype to pigmented (often a saddle pattern) by disrupting
+  and altering the spatial distribution of CHS-targeting siRNAs. This results in
+  an i^k like black saddle phenotype in the presence of the i^i allele or a
+  near-black/brown phenotype in the presence of the I allele.
+traits:
+  - entity_name: seed coat color
+    entity: TO:0000190
+references:
+  - citation: Cho, Jones et al., 2017
+    doi: 10.1105/tpc.17.00162
+    pmid: 28351993
