@@ -20,7 +20,7 @@ traits:
   - entity_name: nodulation
     entity: GO:0009877
   - relation_name: negatively regulates
-    entity: RO:0002212
+    relation: RO:0002212
 references:
   - citation: Zhang, Wang et al., 2021
     doi: 10.1038/s41477-020-00832-7
