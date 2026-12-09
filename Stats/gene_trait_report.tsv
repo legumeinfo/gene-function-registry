@@ -1,0 +1,1360 @@
+Filename	gene_model_full_id	entity_name	entity
+arahy.Bian_Zhang_2026.yml	arahy.Tifrunner.gnm2.ann2.Ah16g471200	seed size	TO:0000391
+arahy.Bian_Zhang_2026.yml	arahy.Tifrunner.gnm2.ann2.Ah08g309800	seed oil content	CO_336:0000048
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah13g064900	shoot branching	TO:0002639
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah13g064900	plant width	TO:0006062
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah13g064900	brassinosteroid mediated signaling pathway	GO:0009742
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g309800	fat and essential oil content	TO:0000604
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g309800	oleic acid content	TO:0005002
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g309800	linoleic acid content	TO:0005001
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g309800	palmitic acid content	TO:1000075
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah16g512200	seed weight	TO:0000181
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah16g512200	legume fruit weight	TO:0001092
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah16g512200	fruit size	TO:0002625
+arahy.Lu_Huang_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah16g512200	seed size	TO:0000391
+arahy.Luo_Pan_2023.yml	arahy.Tifrunner.gnm2.ann2.Ah06g207600	root length	TO:0000227
+arahy.Luo_Pan_2023.yml	arahy.Tifrunner.gnm2.ann2.Ah06g207600	aluminum response trait	TO:0000354
+arahy.Luo_Pan_2023.yml	arahy.Tifrunner.gnm2.ann2.Ah06g207600	programmed cell death	GO:0012501
+arahy.Ma_Fan_2026.yml	arahy.Tifrunner.gnm2.ann2.Ah09g388200	plant embryo morphology trait	TO:0000064
+arahy.Ma_Fan_2026.yml	arahy.Tifrunner.gnm2.ann2.Ah09g388200	seed viability	TO:0000345
+arahy.Ma_Fan_2026.yml	arahy.Tifrunner.gnm2.ann2.Ah09g388200	seed size	TO:0000391
+arahy.Ma_Fan_2026.yml	arahy.Tifrunner.gnm2.ann2.Ah09g388200	plant growth hormone response	TO:0000401
+arahy.Ma_Fan_2026.yml	arahy.Tifrunner.gnm2.ann2.Ah09g388200	auxin-activated signaling pathway	GO:0009734
+arahy.Ouyang_Liu_2023.yml	arahy.Tifrunner.gnm2.ann1.Arahy.5Q6PVM	abiotic plant stress response trait	TO:0000168
+arahy.Ouyang_Liu_2023.yml	arahy.Tifrunner.gnm2.ann1.Arahy.5Q6PVM	plant growth and development trait	TO:0000357
+arahy.Ouyang_Liu_2023.yml	arahy.Tifrunner.gnm2.ann1.Arahy.5Q6PVM	response to abscisic acid	GO:0009737
+arahy.Pan_Li_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah06g005500	aluminum response trait	TO:0000354
+arahy.Pan_Li_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah06g005500	negative regulation of programmed cell death	GO:0043069
+arahy.Tang_Zhou_2025.yml	arahy.Tifrunner.gnm2.ann1.Arahy.W8TDEC	seed coat color	TO:0000190
+arahy.Tang_Zhou_2025.yml	arahy.Tifrunner.gnm2.ann1.Arahy.W8TDEC	anthocyanin content	TO:0000071
+arahy.Tang_Zhou_2025.yml	arahy.Tifrunner.gnm2.ann1.Arahy.W8TDEC	anthocyanidin reductase activity	GO:0033729
+arahy.Tang_Zhou_2025.yml	arahy.Tifrunner.gnm2.ann1.Arahy.W8TDEC	proanthocyanidin biosynthetic process	GO:0010023
+arahy.Yang_Chen_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g062600	bacterial disease response	TO:0000315
+arahy.Yang_Chen_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g062600	pathogen-associated molecular pattern receptor signaling pathway	GO:0140426
+arahy.Yang_Chen_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g062600	jasmonic acid mediated signaling pathway	GO:0009867
+arahy.Yang_Chen_2024.yml	arahy.Tifrunner.gnm2.ann2.Ah08g062600	salicylic acid mediated signaling pathway	GO:0009863
+arahy.Zhao_Xue_2025.yml	arahy.Tifrunner.gnm2.ann2.Ah08g349400	seed size	TO:0000391
+arahy.Zhao_Xue_2025.yml	arahy.Tifrunner.gnm2.ann2.Ah08g349400	seed weight	TO:0000181
+arahy.Zhao_Xue_2025.yml	arahy.NDH108.gnm1.ann1.NDH03G08990	seed size	TO:0000391
+arahy.Zhao_Xue_2025.yml	arahy.NDH108.gnm1.ann1.NDH03G08990	seed weight	TO:0000181
+arahy.Zhong_He_2024.yml	arahy.Tifrunner.gnm2.ann1.Arahy.1XW75L	low temperature stress response	TO:0000303
+arahy.Zhong_He_2024.yml	arahy.Tifrunner.gnm2.ann1.Arahy.1XW75L	plant growth and development trait	TO:0000357
+arahy.Zhong_He_2024.yml	arahy.Tifrunner.gnm2.ann1.Arahy.1XW75L	chlorophyll content	TO:0000495
+arahy.Zhong_He_2024.yml	arahy.Tifrunner.gnm2.ann1.Arahy.1XW75L	total soluble sugar content	TO:0000340
+arahy.Zhong_He_2024.yml	arahy.Tifrunner.gnm2.ann1.Arahy.1XW75L	proline content	TO:0006002
+cicar.Gutierrez_Castro_2026.yml	cicar.CDCFrontier.gnm2.ann1.Ca_24443.1	leaf growth and development trait	TO:0000655
+cicar.Gutierrez_Castro_2026.yml	cicar.CDCFrontier.gnm2.ann1.Ca_24443.1	simple leaf morphogenesis	GO:0060776
+cicar.Ortega_Hecht_2019.yml	cicar.CDCFrontier.gnm3.ann1.Ca3g148300	photoperiod-sensitive flowering time trait	TO:0000934
+cicar.Ortega_Hecht_2019.yml	cicar.CDCFrontier.gnm3.ann1.Ca3g148300	days to flowering trait	TO:0000344
+cicar.Ortega_Hecht_2019.yml	cicar.CDCFrontier.gnm3.ann1.Ca3g148300	general adaptation syndrome, behavioral process	GO:0051867
+cicar.Ortega_Hecht_2019.yml	cicar.CDCFrontier.gnm3.ann1.Ca3g147900	photoperiod-sensitive flowering time trait	TO:0000934
+cicar.Ortega_Hecht_2019.yml	cicar.CDCFrontier.gnm3.ann1.Ca3g147900	days to flowering trait	TO:0000344
+cicar.Ortega_Hecht_2019.yml	cicar.CDCFrontier.gnm3.ann1.Ca3g147900	general adaptation syndrome, behavioral process	GO:0051867
+glyma.Acharya_Troelle_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.19G145200	Heterodera glycines response	TO:0001111
+glyma.Acharya_Troelle_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.19G145200	defense response	GO:0006952
+glyma.Ahmad_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G258000	flavonoid content	TO:0000290
+glyma.Ahmad_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G258000	isoflavonoid biosynthetic process	GO:0009717
+glyma.Ahmad_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G258000	root nodule morphology trait	TO:0000898
+glyma.Ahmad_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G268400	flavonoid content	TO:0000290
+glyma.Ahmad_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G268400	isoflavonoid biosynthetic process	GO:0009717
+glyma.Ahmad_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G268400	root nodule morphology trait	TO:0000898
+glyma.Bai_Jing_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G215100	seed oil content	CO_336:0000048
+glyma.Bai_Jing_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G215100	fat and essential oil composition related trait	TO:0000491
+glyma.Bai_Jing_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G215100	seed weight	TO:0000181
+glyma.Bai_Jing_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G215100	triglyceride metabolic process	GO:0006641
+glyma.Bai_Jing_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G215100	positively regulates	RO:0002213
+glyma.Bai_Jing_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G215100	positively regulates	RO:0002213
+glyma.Bai_Jing_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G215100	positively regulates	RO:0002213
+glyma.Bao_Xu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.04G051000	leaf senescence rate	TO:0012011
+glyma.Bao_Xu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.04G051000	leaf chlorophyll content	TO:0012002
+glyma.Cai_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G123800	cutworm response trait	TO:0000317
+glyma.Cai_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G123800	insect damage response trait	TO:0000261
+glyma.Cai_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G123800	jasmonic acid biosynthetic process	GO:0009695
+glyma.Cai_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.19G044900	cutworm response trait	TO:0000317
+glyma.Cai_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.19G044900	insect damage response trait	TO:0000261
+glyma.Cai_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.19G044900	jasmonic acid biosynthetic process	GO:0009695
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.02G152800	auxin receptor activity	GO:0038198
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.02G152800	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.02G152800	nodulation	GO:0009877
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.02G152800	root development	GO:0048364
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.02G152800	positive regulation of lateral root development	GO:1901333
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.02G152800	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.02G152800	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.10G021500	auxin receptor activity	GO:0038198
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.10G021500	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.10G021500	nodulation	GO:0009877
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.10G021500	root development	GO:0048364
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.10G021500	positive regulation of lateral root development	GO:1901333
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.10G021500	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.10G021500	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	auxin receptor activity	GO:0038198
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	nodulation	GO:0009877
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	root development	GO:0048364
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	regulation of root meristem growth	GO:0010082
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G206800	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G209400	auxin receptor activity	GO:0038198
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G209400	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G209400	nodulation	GO:0009877
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G209400	root development	GO:0048364
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G209400	positive regulation of lateral root development	GO:1901333
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G209400	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G209400	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G100200	auxin receptor activity	GO:0038198
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G100200	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G100200	nodulation	GO:0009877
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G100200	root development	GO:0048364
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G100200	positive regulation of lateral root development	GO:1901333
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G100200	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G100200	positively regulates	RO:0002213
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.16G050500	auxin receptor activity	GO:0038198
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.16G050500	shoot system development	GO:0048367
+glyma.Cai_Wang_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.16G050500	positively regulates	RO:0002213
+glyma.Campbell_Mani_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.13G232500	magnesium chelatase activity	GO:0016851
+glyma.Campbell_Mani_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.13G232500	leaf chlorophyll content	TO:0012002
+glyma.Campbell_Mani_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G080200	magnesium chelatase activity	GO:0016851
+glyma.Campbell_Mani_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G080200	leaf chlorophyll content	TO:0012002
+glyma.Carrero-Colon_Abshire_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G121400	oleic acid content	TO:0005002
+glyma.Carrero-Colon_Abshire_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G121400	stearic acid content	TO:0005003
+glyma.Carrero-Colon_Abshire_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G121400	acyl carrier activity	GO:0000036
+glyma.Carrero-Colon_Abshire_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G121400	unsaturated fatty acid biosynthesis process	GO:0006636
+glyma.Carrero-Colon_Abshire_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G121400	sterol desaturase activity	GO:0070704
+glyma.Carrero-Colon_Abshire_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G121400	seed	PO:0009010
+glyma.Chen_Fang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.19G198600	drought tolerance	TO:0000276
+glyma.Chen_Fang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.19G198600	salt tolerance	TO:0006001
+glyma.Chen_Fang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.19G198600	abscisic acid-activated signaling pathway	GO:0009738
+glyma.Chen_Fang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.19G198600	seed germination	GO:0009845
+glyma.Chen_Fang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.19G198600	positively regulates	RO:0002213
+glyma.Chen_Fang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.19G198600	positively regulates	RO:0002213
+glyma.Chen_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G179400	drought stress response trait	TO:0000394
+glyma.Chen_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G179400	salt response	TO:0000429
+glyma.Chen_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G179400	root length	TO:0000227
+glyma.Chen_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G179400	root hair density	TO:0001051
+glyma.Chen_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G179400	plant height	TO:0000207
+glyma.Chen_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G179400	oxidative stress response	TO:0002657
+glyma.Chen_Yang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G164600	drought tolerance	TO:0000276
+glyma.Chen_Yang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G164600	relative yield	TO:0000153
+glyma.Chen_Yang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G164600	brassinosteroid biosynthetic process	GO:0016132
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.07G202300	plant stress trait	TO:0000164
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.07G202300	abiotic plant stress trait	TO:0000168
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.07G202300	biotic plant stress trait	TO:0000179
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.07G202300	isoflavonoid biosynthetic process	GO:0009717
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.07G202300	secondary metabolite biosynthetic process	GO:0044550
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.07G202300	oxidation-reduction process	GO:0055114
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.13G173500	plant stress trait	TO:0000164
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.13G173500	abiotic plant stress trait	TO:0000168
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.13G173500	biotic plant stress trait	TO:0000179
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.13G173500	isoflavonoid biosynthetic process	GO:0009717
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.13G173500	secondary metabolite biosynthetic process	GO:0044550
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.13G173500	oxidation-reduction process	GO:0055114
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.02G048600	plant stress trait	TO:0000164
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.02G048600	abiotic plant stress trait	TO:0000168
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.02G048600	biotic plant stress trait	TO:0000179
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.02G048600	isoflavonoid biosynthetic process	GO:0009717
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.02G048600	secondary metabolite biosynthetic process	GO:0044550
+glyma.Cheng_Wang_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.02G048600	oxidation-reduction process	GO:0055114
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G061400	nitrogen fixation	GO:0009399
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G061400	nodulation	GO:0009877
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G061400	biological process involved in symbiotic interaction	GO:0044403
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G061200	nitrogen fixation	GO:0009399
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G061200	nodulation	GO:0009877
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.15G061200	biological process involved in symbiotic interaction	GO:0044403
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.13G253700	nitrogen fixation	GO:0009399
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.13G253700	nodulation	GO:0009877
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.13G253700	biological process involved in symbiotic interaction	GO:0044403
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G064500	nitrogen fixation	GO:0009399
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G064500	nodulation	GO:0009877
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G064500	biological process involved in symbiotic interaction	GO:0044403
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.07G184900	nitrogen fixation	GO:0009399
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.07G184900	nodulation	GO:0009877
+glyma.Chiasson_Loughlin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.07G184900	biological process involved in symbiotic interaction	GO:0044403
+glyma.Chu_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G086200	viral disease response trait	TO:0000148
+glyma.Chu_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G086200	defense response to virus	GO:0051607
+glyma.Dai_Huang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.17G082100	plant height	TO:0000207
+glyma.Dai_Huang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.17G082100	plant cell size	TO:0002684
+glyma.Dai_Huang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.17G082100	shoot axis internode length	TO:0000145
+glyma.Dai_Huang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.17G082100	regulation of brassinosteroid mediated signaling pathway	GO:1900457
+glyma.Deng_Zhang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.15G152900	Oomycete disease response	TO:0001144
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Seed weight	TO:0000181
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Fatty acid content	TO:0001170
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Seed coat color	TO:0000190
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Oleic acid content	TO:0005002
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Linoleic acid content	TO:0005001
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Seed size	TO:0000391
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Seed width	TO:0000149
+glyma.Di_Dong_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.04G116500	Seed length	TO:0000146
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.09G088500	flowering time	TO:0002616
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.09G088500	days to maturity	TO:0000469
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.06G196200	flowering time	TO:0002616
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.06G196200	days to maturity	TO:0000469
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.06G196200	viral disease response trait	TO:0000148
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.06G196200	salicylic acid mediated signaling pathway	GO:0009863
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.13G218200	flowering time	TO:0002616
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.13G218200	days to maturity	TO:0000469
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.13G259400	flowering time	TO:0002616
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.13G259400	days to maturity	TO:0000469
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.05G131200	flowering time	TO:0002616
+glyma.Dietz_Chan_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.05G131200	days to maturity	TO:0000469
+glyma.Dobbels_Michno_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.08G084300	sucrose content	TO:0000328
+glyma.Dobbels_Michno_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.08G084300	fat & essential oil content	TO:0000604
+glyma.Dobbels_Michno_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.08G084300	fatty acid biosynthetic process	GO:0006633
+glyma.Dobbels_Michno_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.08G084300	negatively regulates	RO:0002212
+glyma.Dobbels_Michno_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.08G084300	positively regulates	RO:0002213
+glyma.Du_Jung_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G022400	plant pigment content trait	TO:0000494
+glyma.Du_Jung_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G022400	intracellular amino acid homeostasis	GO:0080144
+glyma.Du_Jung_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G022400	Heterodera glycines response	TO:0001111
+glyma.Du_Zhao_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.17G094400	drought tolerance	TO:0000276
+glyma.Du_Zhao_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.17G094400	salt tolerance	TO:0006001
+glyma.Du_Zhao_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.17G094400	plant stress trait	TO:0000164
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.16G151000	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.16G151000	positive regulation of long-day photoperiodism, flowering	GO:0048578
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044200	flowering time	TO:0002616
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044200	days to maturity	TO:0000469
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044200	positively regulates	RO:0002213
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044200	positively regulates	RO:0002213
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.19G108100	flowering time	TO:0002616
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.19G108100	photoperiod-sensitive flowering time	TO:0000934
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.19G108100	photoperiodism, flowering	GO:0048573
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.19G108200	flowering time	TO:0002616
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.19G108200	days to maturity	TO:0000469
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.19G108200	positively regulates	RO:0002213
+glyma.Fan_Hu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.19G108200	positively regulates	RO:0002213
+glyma.Fan_Wu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.13G197300	root nodule number	TO:0000900
+glyma.Fan_Wu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.13G197300	root nodule weight	TO:0000899
+glyma.Fan_Wu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.13G197300	root nodule morphology trait	TO:0000898
+glyma.Fan_Wu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.13G197300	nitrogenase activity	GO:0016163
+glyma.Fan_Zhang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.09G185500	drought tolerance	TO:0000276
+glyma.Fan_Zhang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.09G185500	oxidative stress response	TO:0002657
+glyma.Fang_Li_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.01G214600	negative regulation of chlorophyll catabolic process	GO:1903647
+glyma.Fang_Li_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.11G027400	negative regulation of chlorophyll catabolic process	GO:1903647
+glyma.Fang_Li_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.13G250300	plant male sterility	TO:0000437
+glyma.Fang_Li_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.13G250300	pollen free	TO:0000245
+glyma.Fang_Li_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.13G250300	cell growth and development trait	TO:0002686
+glyma.Fang_Li_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.15G064000	plant male sterility	TO:0000437
+glyma.Fang_Li_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.15G064000	pollen free	TO:0000245
+glyma.Fang_Li_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.15G064000	cell growth and development trait	TO:0002686
+glyma.Faria_Reis_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.12G022700	programmed cell death	GO:0012501
+glyma.Faria_Reis_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.12G022700	intrinsic apoptotic signaling pathway in response to osmotic stress	GO:0008627
+glyma.Faria_Reis_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.12G022700	intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress	GO:0070059
+glyma.Faria_Reis_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.12G022700	microbial disease response	TO:0000112
+glyma.Feng_Sun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G244100	viral disease response trait	TO:0000148
+glyma.Feng_Sun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G244100	seed weight	TO:0000181
+glyma.Feng_Sun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G244100	seed protein content	TO:0000490
+glyma.Feng_Sun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G244100	isoflavonoid biosynthetic process	GO:0009717
+glyma.Feng_Sun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G244100	seed oilbody biogenesis	GO:0010344
+glyma.Fliege_Ward_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.20G085100	seed protein content	TO:0000490
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Anthocyanin content	TO:0000071
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Seed coat color	TO:0000190
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Root color	TO:0000065
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Hilum color	TO:0000968
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Flower color	TO:0000537
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Leaf color	TO:0000326
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.20G013000	Anthocyanin content	TO:0000071
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.20G013000	Flower color	TO:0000537
+glyma.Gao_Han_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.20G013000	Seedling hypocotyl color	TO:0000759
+glyma.Gao_Li_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.18G262000	flower color	TO:0000537
+glyma.Gao_Li_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.18G262000	anthocyanin content	TO:0000071
+glyma.Gao_Li_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.18G262000	positive regulation of anthocyanin biosynthetic process	GO:0031542
+glyma.Gao_Li_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G247100	flower color	TO:0000537
+glyma.Gao_Li_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G247100	anthocyanin content	TO:0000071
+glyma.Gao_Li_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G247100	negative regulation of anthocyanin biosynthetic process	GO:0031541
+glyma.Ge_Yu_2016.yml	glyma.Wm82.gnm4.ann1.Glyma.10G244400	regulation of seed growth	GO:0080113
+glyma.Ge_Yu_2016.yml	glyma.Wm82.gnm4.ann1.Glyma.10G244400	seed development	GO:0048316
+glyma.Ge_Yu_2016.yml	glyma.Wm82.gnm4.ann1.Glyma.10G244400	seed size	TO:0000391
+glyma.Ge_Yu_2016.yml	glyma.Wm82.gnm4.ann1.Glyma.10G244400	fat and essential oil content	TO:0000604
+glyma.Ge_Yu_2016.yml	glyma.Wm82.gnm4.ann1.Glyma.10G244400	negatively regulates	RO:0002212
+glyma.Ge_Yu_2016.yml	glyma.Wm82.gnm4.ann1.Glyma.10G244400	negatively regulates	RO:0002212
+glyma.Gong_Yin_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.07G223200	mineral and ion transport trait	TO:0020096
+glyma.Gong_Yin_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.07G223200	iron ion transport	GO:0006826
+glyma.Gong_Yin_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.07G223200	cadmium ion transport	GO:0015691
+glyma.Gong_Yin_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.07G223200	manganese ion transport	GO:0006828
+glyma.Gong_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G234600	chemical stress response	TO:0000482
+glyma.Gong_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G234600	stress response to cadmium ion	GO:1990170
+glyma.Gong_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G234600	phenylpropanoid biosynthetic process	GO:0009699
+glyma.Gong_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G234600	chitinase activity	GO:0004568
+glyma.Guo_Duan_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.10G215200	phosphorus content	TO:0001024
+glyma.Guo_Duan_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.10G215200	abiotic plant stress response trait	TO:0000168
+glyma.Guo_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G157600	salt tolerance	TO:0006001
+glyma.Guo_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G157600	plant structure growth and development trait	TO:0000928
+glyma.Guo_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G157600	lipid biosynthetic process	GO:0008610
+glyma.Guo_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G157600	strigolactone metabolic process	GO:1901600
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G298900	flowering time	TO:0002616
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G298900	days to maturity	TO:0000469
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G298900	negatively regulates	RO:0002212
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G298900	negatively regulates	RO:0002212
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G299000	flowering time	TO:0002616
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G299000	days to maturity	TO:0000469
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G299000	negatively regulates	RO:0002212
+glyma.Guo_Xu_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.18G299000	negatively regulates	RO:0002212
+glyma.Han_Lu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.11G212900	Seed coat color	TO:0000190
+glyma.Han_Lu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.11G212900	Anthocyanin content	TO:0000071
+glyma.Han_Lu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.11G212900	Stem color	TO:0000056
+glyma.Han_Lu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.18G043700	Seed coat color	TO:0000190
+glyma.Han_Lu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.18G043700	Anthocyanin content	TO:0000071
+glyma.Han_Lu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.18G043700	Stem color	TO:0000056
+glyma.Head_Galos_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.17G047000	beta-ketoacyl-acyl-carrier-protein synthase II activity	GO:0033817
+glyma.Head_Galos_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.13G112700	beta-ketoacyl-acyl-carrier-protein synthase II activity	GO:0033817
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.18G062000	alpha-linolenic acid content	TO:0005005
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.18G062000	omega-3 fatty acid content	TO:0005004
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.18G062000	omega-3 fatty acid desaturase	GO:0042389
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.02G227200	alpha-linolenic acid content	TO:0005005
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.02G227200	omega-3 fatty acid content	TO:0005004
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.02G227200	omega-3 fatty acid desaturase	GO:0042389
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G194300	alpha-linolenic acid content	TO:0005005
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G194300	omega-3 fatty acid content	TO:0005004
+glyma.Hoshino_Watanabe_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G194300	omega-3 fatty acid desaturase	GO:0042389
+glyma.Hu_Jin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.02G159100	flowering time trait	TO:0002616
+glyma.Indrasumunar_Searle_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.02G270800	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Indrasumunar_Searle_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.02G270800	nodulation	GO:0009877
+glyma.Indrasumunar_Searle_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.02G270800	positively regulates	RO:0002213
+glyma.Indrasumunar_Searle_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.14G046200	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Indrasumunar_Searle_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.14G046200	nodulation	GO:0009877
+glyma.Jahan_Harris_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.02G005600	Oomycete disease response	TO:0001144
+glyma.Jahan_Harris_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.02G005600	glyceollin synthase activity	GO:0033769
+glyma.Jahan_Harris_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.02G005600	phytoalexin content	TO:0002669
+glyma.Jahan_Harris_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G006600	Oomycete disease response	TO:0001144
+glyma.Jahan_Harris_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G006600	glyceollin synthase activity	GO:0033769
+glyma.Jahan_Harris_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G006600	phytoalexin content	TO:0002669
+glyma.Jiang_Cao_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G122000	salt response	TO:0000429
+glyma.Jiang_Cao_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G122000	plant height	TO:0000207
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G021900	drought tolerance	TO:0000276
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G021900	drought recovery	TO:0000458
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G021900	cell membrane stability	TO:0000467
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G021900	oxidative stress response	TO:0002657
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.04G078300	drought tolerance	TO:0000276
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.04G078300	drought recovery	TO:0000458
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.04G078300	cell membrane stability	TO:0000467
+glyma.Jiao_Zhao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.04G078300	oxidative stress response	TO:0002657
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	plant height	TO:0000207
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	leaf area trait	TO:0000540
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	stem width	TO:0001035
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	seed weight	TO:0000181
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	photosynthetic ability	TO:0000316
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	pectin catabolic process	GO:0045490
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	cell wall modification	GO:0042545
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	iron ion sequestering activity	GO:0140315
+glyma.Jin_Gao_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.10G164100	negative regulation of fatty acid oxidation	GO:0046322
+glyma.Jin_Sun_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.11G149900	salt tolerance	TO:0006001
+glyma.Jin_Sun_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.11G149900	positively regulates	RO:0002213
+glyma.Jordan_Schmidt_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G168000	prenyltransferase activity	GO:0004659
+glyma.Jordan_Schmidt_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G168000	homogentisate prenyltransferase activity	GO:0010354
+glyma.Jordan_Schmidt_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.02G168000	cannabinoid biosynthetic process	GO:1901696
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.19G263500	biological process involved in symbiotic interaction	GO:0044403
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.19G263500	nodulation	GO:0009877
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.19G263500	defense response to nematode	GO:0002215
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.11G246200	biological process involved in symbiotic interaction	GO:0044403
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.11G246200	nodulation	GO:0009877
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.11G246200	defense response to nematode	GO:0002215
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.11G246200	protein kinase activity	GO:0004672
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.15G222300	biological process involved in symbiotic interaction	GO:0044403
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.15G222300	nodulation	GO:0009877
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.15G222300	defense response to nematode	GO:0002215
+glyma.Khatri_Pant_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.15G222300	protein kinase activity	GO:0004672
+glyma.Knizia_Anil_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G240400	sucrose content	TO:0000328
+glyma.Knizia_Anil_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G240400	sucrose synthase activity trait	TO:0000699
+glyma.Knizia_Anil_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G167000	sucrose content	TO:0000328
+glyma.Knizia_Anil_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G167000	sucrose synthase activity trait	TO:0000699
+glyma.Knizia_Anil_2025.yml	glyma.Wm82.gnm6.ann1.Glyma.09G073600	sucrose content	TO:0000328
+glyma.Knizia_Anil_2025.yml	glyma.Wm82.gnm6.ann1.Glyma.09G073600	sucrose synthase activity trait	TO:0000699
+glyma.Kong_Xu_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.07G049700	plant height	TO:0000207
+glyma.Kong_Xu_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.07G049700	petiole length	TO:0000766
+glyma.Kong_Xu_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.07G049700	leaf width	TO:0000370
+glyma.Kong_Xu_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.07G049700	protein binding	GO:0005515
+glyma.Kong_Xu_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.07G049700	intracellular protein transport	GO:0006886
+glyma.Kong_Xu_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.07G049700	vesicle-mediated transport	GO:0016192
+glyma.Kovinich_Saleem_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.08G062000	Seed coat color	null
+glyma.Kovinich_Saleem_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.08G062000	Flavonoid metabolic process	null
+glyma.Kovinich_Saleem_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.08G062000	Anthocyanidin reductase activity	null
+glyma.Kovinich_Saleem_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.08G062100	Flavonoid metabolic process	null
+glyma.Lakhssassi_Piya_2020.yml	glyma.Wm82.gnm6.ann1.Glyma.08G230500	Heterodera glycines response	TO:0001111
+glyma.Lakhssassi_Piya_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.18G022500	Heterodera glycines response	TO:0001111
+glyma.Lakhssassi_Piya_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.08G108900	Heterodera glycines response	TO:0001111
+glyma.Lei_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.01G149500	root nodule morphology trait	TO:0000898
+glyma.Lei_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.01G149500	nitrogen fixation	GO:0009399
+glyma.Lei_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.01G149500	nodulation	GO:0009877
+glyma.Lei_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G213700	root nodule morphology trait	TO:0000898
+glyma.Lei_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G213700	nitrogen fixation	GO:0009399
+glyma.Lei_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G213700	nodulation	GO:0009877
+glyma.Li_Guo_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.08G163900	plant height	TO:0000207
+glyma.Li_Guo_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.08G163900	shoot axis internode length	TO:0000145
+glyma.Li_Guo_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.08G163900	plant cell length	TO:0020107
+glyma.Li_Guo_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.08G163900	gibberellin biosynthesis trait	TO:0000992
+glyma.Li_Guo_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.08G163900	ent-kaurene biosynthetic process	GO:0033332
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.12G224600	stem internode morphology trait	TO:0000756
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.12G224600	yield trait	TO:0000371
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.12G224600	Stem node number	TO:0000634
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.12G224600	negative regulation of shoot apical meristem development	GO:1902184
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.18G117100	stem internode morphology trait	TO:0000756
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.08G302500	stem internode morphology trait	TO:0000756
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.08G302500	positive regulation of shoot apical meristem development	GO:1902185
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.20G141200	stem internode morphology trait	TO:0000756
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.20G141200	positive regulation of shoot apical meristem development	GO:1902185
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.20G141200	gibberellin catabolic process	GO:0045487
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.11G003200	stem internode morphology trait	TO:0000756
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.11G003200	positive regulation of shoot apical meristem development	GO:1902185
+glyma.Li_Sun_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.11G003200	gibberellin catabolic process	GO:0045487
+glyma.Li_Yang_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G208700	seed weight	TO:0000181
+glyma.Li_Yang_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G208700	yield trait	TO:0000371
+glyma.Li_Yang_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G208700	seed protein content	TO:0000490
+glyma.Li_Yue_2026.yml	glyma.Zh13.gnm2.ann1.SoyZH13_13G057501	flower color	TO:0000537
+glyma.Li_Yue_2026.yml	glyma.Zh13.gnm2.ann1.SoyZH13_13G057501	anthocyanin content	TO:0000071
+glyma.Li_Yue_2026.yml	glyma.Zh13.gnm2.ann1.SoyZH13_02G084000	seed weight	TO:0000181
+glyma.Li_Yue_2026.yml	glyma.Zh13.gnm2.ann1.SoyZH13_02G084000	seed length	TO:0000146
+glyma.Li_Yue_2026.yml	glyma.Zh13.gnm2.ann1.SoyZH13_02G084000	seed width	TO:0000149
+glyma.Li_Yue_2026.yml	glyma.Zh13.gnm2.ann1.SoyZH13_02G084000	seed thickness	TO:0000304
+glyma.Li_Zheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G068900	drought stress response trait	TO:0000394
+glyma.Li_Zheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G068900	salt response	TO:0000429
+glyma.Li_Zheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G068900	antioxidant activity	GO:0016209
+glyma.Li_Zhou_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G225500	plant height	TO:0000207
+glyma.Li_Zhou_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G225500	stem elongation	TO:0006036
+glyma.Li_Zhou_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G225500	stem node number	TO:0000634
+glyma.Li_Zhou_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G225500	plant-type secondary cell wall biogenesis	GO:0009834
+glyma.Liang_Chen_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.18G273600	shoot branching	TO:0002639
+glyma.Liang_Chen_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.18G273600	increased amount	PATO:0000470
+glyma.Liu_Cao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.01G205200	drought tolerance	TO:0000276
+glyma.Liu_Cao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.01G205200	leaf relative water content	TO:0000136
+glyma.Liu_Cao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.01G205200	cell death	GO:0008219
+glyma.Liu_Cao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.01G205200	positive regulation of gene expression	GO:0010628
+glyma.Liu_Liao_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.05G121600	indeterminate root nodule nitrogen fixation zone	ENVO:01000171
+glyma.Liu_Liao_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.08G076300	indeterminate root nodule nitrogen fixation zone	ENVO:01000171
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	plant pigment content trait	TO:0000494
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	flavonoid content	TO:0000290
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	hilum color	TO:0000968
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	hilum morphology trait	TO:0000967
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	stem color	TO:0000056
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	leaf color	TO:0000326
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	low temperature stress response	TO:0000303
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	antioxidant activity trait	TO:0001143
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	photosynthetic ability	TO:0000316
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	quantum yield	TO:0012004
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	fatty acid content trait	TO:0001170
+glyma.Liu_Wang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G202300	nodulation	GO:0009877
+glyma.Liu_Yao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G184200	days to flowering trait	TO:0000344
+glyma.Liu_Yao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G184200	abscisic acid sensitivity	TO:0000615
+glyma.Liu_Yao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G184200	salt response	TO:0000429
+glyma.Liu_Yao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G184200	osmotic response sensitivity	TO:0000095
+glyma.Liu_Yao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G184200	positive regulation of seed germination	GO:0010030
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G009600	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.01G009600	nodulation	GO:0009877
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.02G108500	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.02G108500	nodulation	GO:0009877
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G186500	inorganic phosphate transmembrane transporter activity	GO:0005315
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G186500	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G186500	nodulation	GO:0009877
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G036800	inorganic phosphate transmembrane transporter activity	GO:0005315
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G036800	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.10G036800	nodulation	GO:0009877
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.14G188000	inorganic phosphate transmembrane transporter activity	GO:0005315
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.14G188000	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Lu_Cheng_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.14G188000	nodulation	GO:0009877
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G148362	flowering time	TO:0002616
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G148362	days to maturity	TO:0000469
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G148362	negatively regulates	RO:0002212
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G148362	negatively regulates	RO:0002212
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073900	flowering time	TO:0002616
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073900	days to maturity	TO:0000469
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073900	negatively regulates	RO:0002212
+glyma.Lu_Dong_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073900	negatively regulates	RO:0002212
+glyma.Lu_Wei_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G303800	salt tolerance	TO:0006001
+glyma.Lu_Wei_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G303800	fatty acid biosynthetic process	GO:0006633
+glyma.Lu_Wei_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G303800	regulation of metabolic process	GO:0019222
+glyma.Lu_Xiong_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G221100	seed size	TO:0000391
+glyma.Lu_Xiong_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G221100	seed weight	TO:0000181
+glyma.Lu_Xiong_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G221100	100-grain weight	TO:0000269
+glyma.Lu_Xiong_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G221100	seed size	TO:0000391
+glyma.Lu_Xiong_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G221100	seed weight	TO:0000181
+glyma.Lu_Xiong_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G221100	seed yield trait	TO:0000905
+glyma.Lu_Xun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G207900	root development trait	TO:0000656
+glyma.Lu_Xun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G207900	phosphorus uptake	TO:0000511
+glyma.Lu_Xun_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G207900	abiotic plant stress response trait	TO:0000168
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.04G050200	flowering time	TO:0002616
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.04G050200	days to maturity	TO:0000469
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.04G050200	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.04G050200	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.16G017400	flowering time	TO:0002616
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.16G017400	days to maturity	TO:0000469
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.16G017400	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.16G017400	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm2.ann1.Glyma.07G048500	flowering time	TO:0002616
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm2.ann1.Glyma.07G048500	days to maturity	TO:0000469
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm2.ann1.Glyma.07G048500	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm2.ann1.Glyma.07G048500	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G260900	flowering time	TO:0002616
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G260900	days to maturity	TO:0000469
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G260900	transcription factor binding	GO:0008134
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G260900	positive regulation of circadian rhythm	GO:0042753
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G260900	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.19G260900	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G261800	flowering time	TO:0002616
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G261800	days to maturity	TO:0000469
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G261800	positively regulates	RO:0002213
+glyma.Lu_Zhao_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.03G261800	positively regulates	RO:0002213
+glyma.Ma_Yu_2020.yml	glyma.Wm82.gnm1.ann1.Glyma07g04050	drought tolerance	TO:0000276
+glyma.Ma_Yu_2020.yml	glyma.Wm82.gnm1.ann1.Glyma07g04050	abscisic acid sensitivity	TO:0000615
+glyma.Ma_Yu_2020.yml	glyma.Wm82.gnm1.ann1.Glyma07g04050	regulation of stomatal movement	GO:0010119
+glyma.Ma_Yuan_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.18G143700	saponin metabolic process	GO:0016134
+glyma.Manan_Ahmad_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G035700	seed growth and development trait	TO:0000653
+glyma.Manan_Ahmad_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G035700	triglyceride catabolic process	GO:0019433
+glyma.Manan_Ahmad_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G035700	carbohydrate biosynthetic process	GO:0016051
+glyma.Manan_Ahmad_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G035700	regulation of gene expression	GO:0010468
+glyma.Manan_Ahmad_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G035700	negatively regulates	RO:0002212
+glyma.Manan_Ahmad_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G035700	negatively regulates	RO:0002212
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.15G174800	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.15G174800	leaf yeild trait	TO:0000870
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G224500	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G224500	positive regulation of short-day photoperiodism, flowering	GO:0048576
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G224500	positive regulation of long-day photoperiodism, flowering	GO:0048578
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G266200	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G266200	positive regulation of short-day photoperiodism, flowering	GO:0048576
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.09G266200	positive regulation of long-day photoperiodism, flowering	GO:0048578
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073900	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073900	negative regulation of long-day photoperiodism, flowering	GO:0048579
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073900	positive regulation of long-day photoperiodism, flowering	GO:004857
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.01G023500	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.01G023500	floral organ development	GO:0048437
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G041500	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G041500	floral organ development	GO:0048437
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G122800	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.04G101500	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.04G101500	positive regulation of long-day photoperiodism, flowering	GO:004857
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.04G101500	positive regulation of short-day photoperiodism, flowering	GO:0048576
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.10G180600	cell elongation trait	TO:0002687
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.10G180600	cellular response to blue light	GO:0071483
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.11G124200	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G091300	Flowering time trait	TO:0002616
+glyma.Molinari_Fuganti-Pagliarini_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G091300	Flowering morphology trait	TO:0000499
+glyma.Nadeem_Chen_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.13G114200	plant male sterility	TO:0000437
+glyma.Nadeem_Chen_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.13G114200	plant fertility trait	TO:0000420
+glyma.Nadeem_Chen_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.13G114200	meiotic cell cycle trait	TO:0000729
+glyma.Ngaki_Srivastava_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.10G094800	biotic plant stress trait	TO:0000179
+glyma.Ngaki_Srivastava_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.10G094800	fungal disease response	TO:0000439
+glyma.Ngaki_Srivastava_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.10G094800	Heterodera glycines response	TO:0001111
+glyma.Ngaki_Srivastava_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.10G094800	arachnid damage response trait	TO:0020121
+glyma.Ngaki_Srivastava_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.10G094800	aphid response trait	TO:0006067
+glyma.Noh_Bizzell_2004.yml	glyma.Wm82.gnm4.ann1.Glyma.05G031100	flowering time	TO:0002616
+glyma.Noh_Bizzell_2004.yml	glyma.Wm82.gnm4.ann1.Glyma.05G031100	days to maturity	TO:0000469
+glyma.Noh_Bizzell_2004.yml	glyma.Wm82.gnm4.ann1.Glyma.20G186200	flowering time	TO:0002616
+glyma.Noh_Bizzell_2004.yml	glyma.Wm82.gnm4.ann1.Glyma.20G186200	days to maturity	TO:0000469
+glyma.Noman_Jameel_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.17G031900	abiotic plant stress trait	TO:0000168
+glyma.Noman_Jameel_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.17G031900	drought tolerance	TO:0000276
+glyma.Noman_Jameel_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.17G031900	calmodulin binding	GO:0005516
+glyma.Pan_Yu_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.07G011600	glyphosate sensitivity	TO:0005006
+glyma.Pan_Yu_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.07G011600	herbicide resistance	OMIT:0025284
+glyma.Pan_Yu_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.07G011600	ABC-type transporter activity	GO:0140359
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.14G086300	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.14G086300	hydrolase activity	GO:0016787
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.17G238200	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.17G238200	hydrolase activity	GO:0016787
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.04G042100	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.04G042100	hydrolase activity	GO:0016787
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.06G043000	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.06G043000	hydrolase activity	GO:0016787
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G171400	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G171400	metabolic process	GO:0008152
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G171400	asparagine biosynthetic process	GO:0006529
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G171400	asparagine synthase (glutamine-hydrolyzing) activity	GO:0004066
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G170300	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G170300	metabolic process	GO:0008152
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G170300	asparagine biosynthetic process	GO:0006529
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G170300	asparagine synthase (glutamine-hydrolyzing) activity	GO:0004066
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G061100	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G061100	metabolic process	GO:0008152
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G061100	asparagine biosynthetic process	GO:0006529
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G061100	asparagine synthase (glutamine-hydrolyzing) activity	GO:0004066
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.14G195000	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.14G195000	asparagine synthase (glutamine-hydrolyzing) activity	GO:0004066
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.14G195000	asparagine biosynthetic process	GO:0006529
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.14G195000	metabolic process	GO:0008152
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G240200	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G240200	metabolic process	GO:0008152
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G240200	asparagine biosynthetic process	GO:0006529
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.11G240200	asparagine synthase (glutamine-hydrolyzing) activity	GO:0004066
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G017200	seed protein content	TO:0000490
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G017200	metabolic process	GO:0008152
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G017200	asparagine biosynthetic process	GO:0006529
+glyma.Pandurangan_Pajak_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.18G017200	asparagine synthase (glutamine-hydrolyzing) activity	GO:0004066
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G066100	Heterodera glycines response	TO:0001111
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G066100	nematode damage response trait	TO:0000384
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G066100	vesicle-mediated transport	GO:0016192
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G066100	Golgi vesicle transport	GO:0048193
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G068700	Heterodera glycines response	TO:0001111
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G068700	nematode damage response trait	TO:0000384
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G068700	vesicle-mediated transport	GO:0016192
+glyma.Pant_Matsye_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.14G068700	cytoplasmic side of transport vesicle membrane	GO:0098539
+glyma.Pham_Lee_2010.yml	glyma.Wm82.gnm4.ann1.Glyma.10G278000	lipid metabolic process	GO:0006629
+glyma.Pham_Lee_2010.yml	glyma.Wm82.gnm4.ann1.Glyma.10G278000	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Pham_Lee_2010.yml	glyma.Wm82.gnm4.ann1.Glyma.10G278000	fat and essential oil content	TO:0000604
+glyma.Pham_Lee_2010.yml	glyma.Wm82.gnm4.ann1.Glyma.20G111000	lipid metabolic process	GO:0006629
+glyma.Pham_Lee_2010.yml	glyma.Wm82.gnm4.ann1.Glyma.20G111000	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Pham_Lee_2010.yml	glyma.Wm82.gnm4.ann1.Glyma.20G111000	fat and essential oil content	TO:0000604
+glyma.Qi_Li_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.03G171600	salt tolerance	TO:0006001
+glyma.Qi_Li_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.03G171600	positively regulates	RO:0002213
+glyma.Qian_Jin_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.05G033500	3-chloroallyl aldehyde dehydrogenase activity	GO:0016491
+glyma.Qian_Jin_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.05G033500	positively regulates	RO:0002213
+glyma.Qian_Jin_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.06G186300	3-chloroallyl aldehyde dehydrogenase activity	GO:0004028
+glyma.Qian_Jin_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.06G186300	oxidoreductase activity	GO:0016491
+glyma.Qin_Li_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.03G214300	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Qin_Li_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.03G214300	circadian regulation of gene expression	GO:0032922
+glyma.Qu_Jiao_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.15G117700	oleic acid content	TO:0005002
+glyma.Qu_Jiao_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.15G117700	regulation of fatty acid metabolic process	GO:0019217
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.13G292300	plant organ growth and development trait	TO:0000927
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.13G292300	root nodule morphology trait	TO:0000898
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.13G292300	root nodule	PO:0003023
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.06G284100	plant organ growth and development trait	TO:0000927
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.06G284100	root nodule morphology trait	TO:0000898
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.06G284100	root nodule	PO:0003023
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.12G208900	plant organ growth and development trait	TO:0000927
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.12G208900	root nodule morphology trait	TO:0000898
+glyma.Reid_Ferguson_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.12G208900	root nodule	PO:0003023
+glyma.Ren_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G077500	root development trait	TO:0000656
+glyma.Ren_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G077500	root length	TO:0000227
+glyma.Ren_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G077500	root hair length	TO:0002665
+glyma.Ren_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G077500	root dry weight	TO:0000078
+glyma.Ren_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G077500	lateral root formation	GO:0010311
+glyma.RojasRodas_Rodriguez_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.10G194000	glycoside biosynthetic process	GO:0016138
+glyma.Sayama_Tanabata_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G116200	C2H2 and C2HC zinc fingers superfamily protein	GO:0046872
+glyma.Sayama_Tanabata_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G116200	multicellular organism development	GO:0007275
+glyma.Sayama_Tanabata_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.20G116200	positively regulates	GO:0000496
+glyma.Searle_Men_2003.yml	glyma.Wm82.gnm4.ann1.Glyma.12G040000	kinase activity	GO:0016301
+glyma.Searle_Men_2003.yml	glyma.Wm82.gnm4.ann1.Glyma.12G040000	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Searle_Men_2003.yml	glyma.Wm82.gnm4.ann1.Glyma.12G040000	nodulation	GO:0009877
+glyma.Searle_Men_2003.yml	glyma.Wm82.gnm4.ann1.Glyma.12G040000	root development	GO:0048364
+glyma.Shan_Zhu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235300	anthocyanin content	TO:0000071
+glyma.Shan_Zhu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235300	photoperiod sensitivity trait	TO:0000229
+glyma.Shan_Zhu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235300	seedling hypocotyl color	TO:0000759
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150400	nodulation	GO:0009877
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150400	biological process involved in symbiotic interaction	GO:0044403
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150400	microbial disease response	TO:0000112
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150400	nitrogen fixation	GO:0009399
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150300	nodulation	GO:0009877
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150300	biological process involved in symbiotic interaction	GO:0044403
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150300	microbial disease response	TO:0000112
+glyma.Shi_Zhang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.11G150300	nitrogen fixation	GO:0009399
+glyma.Son_An_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G138800	drought tolerance	TO:0000276
+glyma.Son_An_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G138800	calcium-mediated signaling	GO:0019722
+glyma.Song_Huang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.03G080100	viral disease response trait	TO:0000148
+glyma.Song_Huang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.03G080100	leaf curling	TO:0002681
+glyma.Song_Huang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.03G080100	negative regulation of viral process	GO:0048525
+glyma.Song_Li_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.06G010200	lipid metabolic process	GO:0006629
+glyma.Song_Li_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.06G010200	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Song_Li_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.06G010200	fat and essential oil content	TO:0000604
+glyma.Song_Li_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.06G010200	seed development	GO:0048316
+glyma.Song_Montes-Luz_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.04G244200	gibberellin biosynthetic process	GO:0009686
+glyma.Song_Montes-Luz_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.04G244200	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Song_Montes-Luz_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.04G244200	nodulation	GO:0009877
+glyma.Song_Montes-Luz_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.15G012100	gibberellin biosynthetic process	GO:0009686
+glyma.Song_Montes-Luz_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.15G012100	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Song_Montes-Luz_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.15G012100	nodulation	GO:0009877
+glyma.Sugawara_Umehara_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.16G212300	root nodule	PO:0003023
+glyma.Sugawara_Umehara_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.16G212300	nodulation	GO:0009877
+glyma.Sugawara_Umehara_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.16G212300	root hair	GO:0035618
+glyma.Sukumaran_McDowell_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G134600	glyceollin synthase activity	GO:0033769
+glyma.Sukumaran_McDowell_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G134600	prenyltransferase activity	GO:0004659
+glyma.Sukumaran_McDowell_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G134600	Oomycete disease response	TO:0001144
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036300	regulation of seed growth	GO:0080113
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036300	seed development	GO:0048316
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036300	seed weight	TO:0000181
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036300	protein content	TO:0000598
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036300	starch content	TO:0000696
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036400	regulation of seed growth	GO:0080113
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036400	seed development	GO:0048316
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036400	seed weight	TO:0000181
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036400	protein content	TO:0000598
+glyma.Tang_Su_2017.yml	glyma.Wm82.gnm4.ann1.Glyma.17G036400	starch content	TO:0000696
+glyma.Tian_Liu_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.08G083300	bacterial disease resistance	TO:0000315
+glyma.Tian_Liu_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.08G083300	kinase activity	GO:0016301
+glyma.Tian_Liu_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.05G128200	bacterial disease resistance	TO:0000315
+glyma.Tian_Liu_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.05G128200	kinase activity	GO:0016301
+glyma.Tran_Widyasari_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.14G204700	viral disease response trait	TO:0000148
+glyma.Tran_Widyasari_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.14G204700	soybean mosaic virus disease	PSO:0002065
+glyma.Tsubokura_Matsumura_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.10G141400	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Tsubokura_Matsumura_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.20G090000	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Tsubokura_Watanabe_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.10G221500	flowering time	TO:0002616
+glyma.Tsubokura_Watanabe_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.10G221500	days to maturity	TO:0000469
+glyma.Tsubokura_Watanabe_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.10G221500	negatively regulates	RO:0002212
+glyma.Tsubokura_Watanabe_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.10G221500	negatively regulates	RO:0002212
+glyma.Vadivel_McDowell_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.05G032200	isoflavonoid biosynthetic process	GO:0009717
+glyma.Vadivel_McDowell_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.05G032200	isoflavonoid phytoalexin metabolic process	GO:0046289
+glyma.Vadivel_McDowell_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.15G014800	isoflavonoid biosynthetic process	GO:0009717
+glyma.Vadivel_McDowell_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.15G014800	isoflavonoid phytoalexin metabolic process	GO:0046289
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G092700	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G092700	nodulation	GO:0009877
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G092700	blue light signaling pathway	GO:0009785
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G092700	positively regulates	RO:0002213
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G150700	Flowering Time trait	TO:0002616
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G150700	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G150700	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G150700	nodulation	GO:0009877
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G150700	blue light signaling pathway	GO:0009785
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G150700	days to maturity	TO:0000469
+glyma.Wang_Guo_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G150700	positively regulates	RO:0002213
+glyma.Wang_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.13G287600	plant height	TO:0000207
+glyma.Wang_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.13G288000	plant height	TO:0000207
+glyma.Wang_Liu_2024.yml	glyma.Wm82.gnm6.ann1.Glyma.04G202001	floral organ development trait	TO:0006022
+glyma.Wang_Liu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.06G163600	floral organ development trait	TO:0006022
+glyma.Wang_Liu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.06G163600	plant sterility trait	TO:0000485
+glyma.Wang_Liu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.06G163600	floral organ structural organization	GO:0048450
+glyma.Wang_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G216800	salt tolerance	TO:0006001
+glyma.Wang_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G216800	oxidative stress response	TO:0002657
+glyma.Wang_Ma_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.19G176300	root nodule number	TO:0000900
+glyma.Wang_Ma_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.19G176300	plant dry weight	TO:0000352
+glyma.Wang_Ma_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.19G176300	nitrogen fixation	GO:0009399
+glyma.Wang_Shine_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.04G177700	defense response to bacterium	GO:0042742
+glyma.Wang_Shine_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.06G187400	defense response to bacterium	GO:0042742
+glyma.Wang_Shine_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G002100	defense response to bacterium	GO:0042742
+glyma.Wang_Wang_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073300	DNA-binding transcription factor activity	GO:0003700
+glyma.Wang_Wang_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073300	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Wang_Wang_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073300	nodulation	GO:0009877
+glyma.Wang_Wang_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073300	miRNA-mediated post-transcriptional gene silencing	GO:0035195
+glyma.Wang_Wang_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.12G073300	negatively regulates	RO:0002212
+glyma.Wang_Wang_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.08G200100	insect damage resistance	TO:0000261
+glyma.Wang_Wang_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.01G172600	insect damage resistance	TO:0000261
+glyma.Wang_Yang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.06G028200	nodulation	GO:0009877
+glyma.Wang_Yang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.06G028200	nitrogen fixation	GO:0009399
+glyma.Wang_Yang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.06G028200	phosphate ion homeostasis	GO:0055062
+glyma.Wang_Yang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.06G028200	relative phosphorus uptake	TO:0000648
+glyma.Wang_Yang_2020.yml	glyma.Wm82.gnm4.ann1.Glyma.06G028200	relative phosphorus utilization efficiency	TO:0000627
+glyma.Wang_Yang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.18G065600	photosynthetic rate	TO:0001015
+glyma.Wang_Yang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.18G065600	photosynthetic ability	TO:0000316
+glyma.Wang_Yang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.18G065600	seed yield trait	TO:0000905
+glyma.Wang_Yang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.18G065600	starch content	TO:0000696
+glyma.Wang_Yang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G059200	drought tolerance	TO:0000276
+glyma.Wang_Yang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G059200	stomatal closure	GO:0090332
+glyma.Wang_Yang_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.14G059200	regulation of abscisic acid-activated signaling pathway	GO:0009787
+glyma.Wang_Zhou_2015.yml	glyma.Wm82.gnm2.ann1.Glyma.08G363200	flowering time	TO:0002616
+glyma.Wang_Zhou_2015.yml	glyma.Wm82.gnm2.ann1.Glyma.08G363200	days to maturity	TO:0000469
+glyma.Wang_Zhou_2015.yml	glyma.Wm82.gnm2.ann1.Glyma.08G363200	negatively regulates	RO:0002212
+glyma.Wang_Zhou_2015.yml	glyma.Wm82.gnm2.ann1.Glyma.08G363200	negatively regulates	RO:0002212
+glyma.Watanabe_Hideshima_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.19G224200	flowering time	TO:0002616
+glyma.Watanabe_Hideshima_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.19G224200	days to maturity	TO:0000469
+glyma.Watanabe_Hideshima_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.19G224200	negatively regulates	RO:0002212
+glyma.Watanabe_Hideshima_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.19G224200	negatively regulates	RO:0002212
+glyma.Watanabe_Xia_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.04G143300	flowering time	TO:0002616
+glyma.Watanabe_Xia_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.04G143300	days to maturity	TO:0000469
+glyma.Watanabe_Xia_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.04G143300	negatively regulates	RO:0002212
+glyma.Watanabe_Xia_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.04G143300	negatively regulates	RO:0002212
+glyma.Wu_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.18G268700	salt tolerance	TO:0006001
+glyma.Wu_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.18G268700	leaf relative water content	TO:0000136
+glyma.Wu_Kang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.03G224300	flowering time	TO:0002616
+glyma.Wu_Kang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.03G224300	days to maturity	TO:0000469
+glyma.Wu_Price_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G255200	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Wu_Price_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G255200	short-day photoperiodism	GO:0048572
+glyma.Wu_Price_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.18G278100	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Wu_Price_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.18G278100	short-day photoperiodism	GO:0048572
+glyma.Wu_Wang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.11G203400	root system iron content	TO:1000034
+glyma.Wu_Wang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.11G203400	root nodule morphology trait	TO:0000898
+glyma.Wu_Wang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.11G203400	iron ion transmembrane transport	GO:0034755
+glyma.Wu_Wang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.03G130600	root system iron content	TO:1000034
+glyma.Wu_Wang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.03G130600	root nodule morphology trait	TO:0000898
+glyma.Wu_Wang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.03G130600	enzyme activity trait	TO:0000599
+glyma.Wu_Wang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.03G130600	regulation of iron ion transport	GO:0034756
+glyma.Xia_Watanabe_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.06G207800	Flowering Time trait	TO:0002616
+glyma.Xia_Watanabe_2012.yml	glyma.Wm82.gnm4.ann1.Glyma.06G207800	days to maturity	TO:0000469
+glyma.Xu_Liu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.04G042300	salt tolerance	TO:0006001
+glyma.Xu_Liu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.04G042300	alkali sensitivity	TO:0000481
+glyma.Xu_Liu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.04G042300	isoflavonoid biosynthetic process	GO:0009717
+glyma.Xu_Liu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.04G042300	flavonoid content	TO:0000290
+glyma.Xu_Yamagishi_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.04G156400	flowering time	TO:0002616
+glyma.Xu_Yamagishi_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.04G156400	days to maturity	TO:0000469
+glyma.Xu_Yamagishi_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.04G156400	negatively regulates	RO:0002212
+glyma.Xu_Yamagishi_2015.yml	glyma.Wm82.gnm4.ann1.Glyma.04G156400	negatively regulates	RO:0002212
+glyma.Yan_Wang_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G178000	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Yan_Wang_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G178000	nodulation	GO:0009877
+glyma.Yan_Wang_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G178000	negatively regulates	RO:0002212
+glyma.Yang_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.17G147500	salt tolerance	TO:0006001
+glyma.Yang_Chen_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.17G147500	root development trait	TO:0000656
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.17G054500	pod number trait	TO:0001125
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.17G054500	relative yield	TO:0000153
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.17G054500	protein content	TO:0000598
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.17G054500	stem branch number	TO:0020020
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G063900	pod number trait	TO:0001125
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G063900	relative yield	TO:0000153
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G063900	plant height	TO:0000207
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G063900	stem branch number	TO:0020020
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G063900	stem node number	TO:0000634
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G170300	pod number trait	TO:0001125
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G170300	relative yield	TO:0000153
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G170300	plant height	TO:0000207
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G170300	stem branch number	TO:0020020
+glyma.Yang_Ding_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G170300	stem node number	TO:0000634
+glyma.Yang_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.02G100800	flowering time trait	TO:0002616
+glyma.Yang_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.02G100800	salt tolerance	TO:0006001
+glyma.Yang_Liu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.02G100800	photosynthetic rate	TO:0001015
+glyma.Yang_Shen_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G210800	phosphorus response	TO:0000102
+glyma.Yang_Shen_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G210800	phosphorus utilization	GO:0006794
+glyma.Yang_Shen_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.09G210800	root development trait	TO:0000656
+glyma.Yang_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.14G095900	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Yang_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.14G095900	flowering time trait	TO:0002616
+glyma.Yang_Zhang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.14G095900	short day length exposure	PECO:0007200
+glyma.Yang_Zhao_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.10G218800	somatic embryogenesis	GO:0010262
+glyma.Yang_Zhao_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.10G218800	protein localization to plasma membrane	GO:0072659
+glyma.Yang_Zhao_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.10G218800	plant embryo development trait	TO:0000620
+glyma.Yang_Zhao_2011.yml	glyma.Wm82.gnm4.ann1.Glyma.10G218800	plant stress response trait	TO:0000164
+glyma.Yu_Chang_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.13G248000	flooding related trait	TO:0000114
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.13G189400	sterol biosynthetic process	GO:0016126
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.13G189400	abiotic plant stress response trait	TO:0000168
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.13G189400	drought tolerance	TO:0000276
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.13G189400	salt response	TO:0000429
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.08G063700	sterol biosynthetic process	GO:0016126
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.08G063700	abiotic plant stress response trait	TO:0000168
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.08G063700	drought tolerance	TO:0000276
+glyma.Yu_Hou_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.08G063700	salt response	TO:0000429
+glyma.Yu_Zheng_2025.yml	glyma.Wm82.gnm1.ann1.Glyma06g43050	root phosphorus content	TO:0001124
+glyma.Yu_Zheng_2025.yml	glyma.Wm82.gnm1.ann1.Glyma06g43050	chemical stress response	TO:0000482
+glyma.Yu_Zheng_2025.yml	glyma.Wm82.gnm1.ann1.Glyma06g43050	root development trait	TO:0000656
+glyma.Yuan_Zhao_2007.yml	glyma.Wm82.gnm4.ann1.Glyma.11G238800	myo-inositol hexakisphosphate metabolic process	GO:0033517
+glyma.Yuan_Zhao_2007.yml	glyma.Wm82.gnm4.ann1.Glyma.11G238800	phosphorus content	TO:0001024
+glyma.Yuan_Zhao_2007.yml	glyma.Wm82.gnm4.ann1.Glyma.11G238800	seed germination stage	PO:0007057
+glyma.Yuan_Zhao_2007.yml	glyma.Wm82.gnm4.ann1.Glyma.14G072200	inositol-1,3,4,5,6-pentakisphosphate 2-kinase activity	GO:0035299
+glyma.Yuan_Zhao_2007.yml	glyma.Wm82.gnm4.ann1.Glyma.14G072200	phosphorus content	TO:0001024
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044100	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044100	plant height	TO:0000207
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044100	days to maturity	TO:0000469
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044100	transcription factor AP-1 complex	GO:0035976
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.16G044100	positively regulates	RO:0002213
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G194300	soybean flowering time trait	CO_336:0000000
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G194300	soybean plant height trait	CO_336:0000027
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G194300	meristem identity	TO:0006017
+glyma.Yue_Li_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.19G194300	terminal	PATO:0002476
+glyma.Zabala_Vodkin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Seed coat color	TO:0000190
+glyma.Zabala_Vodkin_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.09G235100	Regulation of anthocyanin metabolic process	GO:0031537
+glyma.Zhai_Lu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G363100	flowering time	TO:0002616
+glyma.Zhai_Lu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G363100	days to maturity	TO:0000469
+glyma.Zhai_Lu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G363100	negatively regulates	RO:0002212
+glyma.Zhai_Lu_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G363100	negatively regulates	RO:0002212
+glyma.Zhang_Chen_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.03G263700	Oomycete disease response	TO:0001144
+glyma.Zhang_Chen_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.03G263700	viral disease response trait	TO:0000148
+glyma.Zhang_Chen_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.03G263700	bacterial disease response	TO:0000315
+glyma.Zhang_Chen_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.03G263700	fungal disease response	TO:0000439
+glyma.Zhang_Chen_2009.yml	glyma.Wm82.gnm4.ann1.Glyma.03G263700	abiotic plant stress response trait	TO:0000168
+glyma.Zhang_Chen_2023.yml	glyma.Wm82.gnm2.ann1.Glyma.03G106900	photoperiod-sensitive flowering time trait	TO:0000934
+glyma.Zhang_Chen_2023.yml	glyma.Wm82.gnm2.ann1.Glyma.03G106900	plant height	TO:0000207
+glyma.Zhang_Cheng_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.04G244900	defence response to fungus	GO:0050832
+glyma.Zhang_Ge_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G072400	seed weight	TO:0000181
+glyma.Zhang_Ge_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G072400	seed protein content	TO:0000490
+glyma.Zhang_Ge_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.06G072400	fatty acid content trait	TO:0001170
+glyma.Zhang_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G131700	salt tolerance	TO:0006001
+glyma.Zhang_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G131700	oxidative stress response	TO:0002657
+glyma.Zhang_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G131700	root fresh weight	TO:0000578
+glyma.Zhang_Li_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.02G131700	root length	TO:0000227
+glyma.Zhang_Liu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G205800	salt response	TO:0000429
+glyma.Zhang_Liu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G205800	fungal disease response	TO:0000439
+glyma.Zhang_Liu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G205800	iron content trait	TO:0020089
+glyma.Zhang_Liu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.18G205800	pod number trait	TO:0001125
+glyma.Zhang_Luo_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.12G014300	Metabolic process	GO:000815
+glyma.Zhang_Luo_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.12G014300	Methyltransferase activity	GO:0008168
+glyma.Zhang_Luo_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.12G014300	Positive regulation of vitamin E biosynthetic process	GO:1904966
+glyma.Zhang_Luo_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.12G014300	Alpha Tocopherol Measurement	NCIT:C103349
+glyma.Zhang_Luo_2013.yml	glyma.Wm82.gnm4.ann1.Glyma.12G014300	Gamma Tocopherol Measurement	NCIT:C116211
+glyma.Zhang_Qiao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G230900	drought tolerance	TO:0000276
+glyma.Zhang_Qiao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G230900	root nodule number	TO:0000900
+glyma.Zhang_Qiao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.05G230900	oxidative stress response	TO:0002657
+glyma.Zhang_Qiao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.12G129600	drought tolerance	TO:0000276
+glyma.Zhang_Qiao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.12G129600	root nodule number	TO:0000900
+glyma.Zhang_Qiao_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.12G129600	oxidative stress response	TO:0002657
+glyma.Zhang_Sun_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.13G241700	regulation of seed growth	GO:0080113
+glyma.Zhang_Sun_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.13G241700	seed development	GO:0048316
+glyma.Zhang_Sun_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.13G241700	fat and essential oil content	TO:0000604
+glyma.Zhang_Sun_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.13G241700	seed coat luster	TO:0000888
+glyma.Zhang_Wang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G076900	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Zhang_Wang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G076900	nodulation	GO:0009877
+glyma.Zhang_Wang_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.02G076900	negatively regulates	null
+glyma.Zhang_Yang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.02G304700	shoot axis internode length	TO:0000145
+glyma.Zhang_Yang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.02G304700	flowering time trait	TO:0002616
+glyma.Zhang_Yang_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.02G304700	phytochrome chromophore biosynthetic process	GO:0048543
+glyma.Zhang_Yang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.11G108300	isoflavonoid biosynthetic process	GO:0009717
+glyma.Zhang_Yu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.04G044900	salt tolerance	TO:0006001
+glyma.Zhang_Yu_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.04G044900	salt response	TO:0000429
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.13G106100	fat and essential oil content	TO:0000604
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.13G106100	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.13G106100	seed development	GO:0048316
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.17G053300	fat and essential oil content	TO:0000604
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.17G053300	temperature response trait	TO:0000432
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.09G065300	fat and essential oil content	TO:0000604
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.01G156000	temperature response trait	TO:0000432
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.01G156000	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Zhao_Bi_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.01G156000	seed development	GO:0048316
+glyma.Zhao_Jiang_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.12G075000	phosphorus content	TO:0001024
+glyma.Zhao_Jiang_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.12G075000	phosphorus concentration	TO:0006045
+glyma.Zhao_Jiang_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.12G075000	plant growth and development trait	TO:0000357
+glyma.Zhao_Jiang_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.12G075000	phosphorus utilization	GO:0006794
+glyma.Zhao_Li_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G008600	photoperiod-sensitive flowering time trait	TO:0002616
+glyma.Zhao_Li_2018.yml	glyma.Wm82.gnm4.ann1.Glyma.01G008600	days to maturity	TO:0000933
+glyma.Zhao_Li_2023.yml	glyma.Wm82.gnm4.ann1.Glyma.09G027700	Oomycete disease response	TO:0001144
+glyma.Zhao_Wang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.15G160600	drought tolerance	TO:0000276
+glyma.Zhao_Wang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.15G160600	regulation of stomatal movement	GO:0010119
+glyma.Zhao_Wang_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.15G160600	oxidative stress response	TO:0002657
+glyma.Zhao_Yin_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.10G016500	osmotic response sensitivity	TO:0000095
+glyma.Zhao_Yin_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.10G016500	hypocotyl morphology trait	TO:0000757
+glyma.Zhao_Yin_2019.yml	glyma.Wm82.gnm4.ann1.Glyma.10G016500	abiotic plant stress response trait	TO:0000168
+glyma.Zhao_Zheng_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.10G063200	drought tolerance	TO:0000276
+glyma.Zhao_Zheng_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.10G063200	negative regulation of gene expression	GO:0010629
+glyma.Zhao_Zheng_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.13G298600	drought tolerance	TO:0000276
+glyma.Zhao_Zheng_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.13G298600	positive regulation of gene expression	GO:0010628
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.20G005900	seed protein content	TO:0000490
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.20G005900	seed oilbody biogenesis	GO:0010344
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.20G005900	seed weight	TO:0000181
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.07G158200	seed protein content	TO:0000490
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.07G158200	seed oilbody biogenesis	GO:0010344
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.07G158200	seed weight	TO:0000181
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G049200	fatty acid content trait	TO:0001170
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G049200	sugar content	TO:0000333
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G049200	seed oilbody biogenesis	GO:0010344
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.15G049200	seed protein content	TO:0000490
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.08G183500	fatty acid content trait	TO:0001170
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.08G183500	sugar content	TO:0000333
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.08G183500	seed oilbody biogenesis	GO:0010344
+glyma.Zheng_Feng_2025.yml	glyma.Wm82.gnm4.ann1.Glyma.08G183500	seed protein content	TO:0000490
+glyma.Zhou_He_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G187600	soybean mosaic virus	NCBITaxon:12222
+glyma.Zhou_He_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G187600	viral disease resistance	TO:0000148
+glyma.Zhou_He_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G187600	mineral and ion transportation	TO:0020096
+glyma.Zhou_He_2014.yml	glyma.Wm82.gnm4.ann1.Glyma.08G187600	postassium ion concentration	TO:0000513
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G167300	lipid metabolic process	GO:0006629
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G167300	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G167300	fat and essential oil content	TO:0000604
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.18G167300	seed development	GO:0048316
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.05G012300	lipid metabolic process	GO:0006629
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.05G012300	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.05G012300	fat and essential oil content	TO:0000604
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.05G012300	seed development	GO:0048316
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.17G120400	lipid metabolic process	GO:0006629
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.17G120400	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.17G120400	fat and essential oil content	TO:0000604
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.17G120400	seed development	GO:0048316
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G211300	lipid metabolic process	GO:0006629
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G211300	regulation of triglyceride biosynthetic process	GO:0010866
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G211300	fat and essential oil content	TO:0000604
+glyma.Zhou_Lakhssassi_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G211300	seed development	GO:0048316
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.03G214100	root fresh weight	TO:0000578
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.03G214100	phosphate content	TO:0020102
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.03G214100	nitrogen sensitivity	TO:0000011
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.10G018800	root fresh weight	TO:0000578
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.10G018800	phosphate content	TO:0020102
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.19G210900	root fresh weight	TO:0000578
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.19G210900	phosphate content	TO:0020102
+glyma.Zhou_Li_2022.yml	glyma.Wm82.gnm4.ann1.Glyma.19G210900	nitrogen sensitivity	TO:0000011
+glyma.Zhu_Hu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.20G070100	phosphate content	TO:0020102
+glyma.Zhu_Hu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.20G070100	root development	GO:0048364
+glyma.Zhu_Hu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.06G024100	phosphate content	TO:0020102
+glyma.Zhu_Hu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.06G024100	root development	GO:0048364
+glyma.Zhu_Hu_2024.yml	glyma.Wm82.gnm4.ann1.Glyma.06G024100	root hair	GO:0035618
+glyma.Zhuang_Xue_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.10G261900	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Zhuang_Xue_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.10G261900	nodulation	GO:0009877
+glyma.Zhuang_Xue_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.10G261900	positively regulates	RO:0002213
+glyma.Zhuang_Xue_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G169600	DNA-binding transcription factor activity	GO:0003700
+glyma.Zhuang_Xue_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G169600	regulation of biological process involved in symbiotic interaction	GO:0043903
+glyma.Zhuang_Xue_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G169600	nodulation	GO:0009877
+glyma.Zhuang_Xue_2021.yml	glyma.Wm82.gnm4.ann1.Glyma.06G169600	positively regulates	RO:0002213
+glyma.Zikun_Yu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.13G264000	cadmium content trait	TO:0006059
+glyma.Zikun_Yu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.13G264000	plant stress response trait	TO:0000164
+glyma.Zikun_Yu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.13G264000	root development trait	TO:0000656
+glyma.Zikun_Yu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G145900	cadmium content trait	TO:0006059
+glyma.Zikun_Yu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G145900	plant stress response trait	TO:0000164
+glyma.Zikun_Yu_2026.yml	glyma.Wm82.gnm4.ann1.Glyma.08G145900	root development trait	TO:0000656
+glyso.Jin_Sun_2021.yml	glyso.PI483463.gnm1.ann1.GlysoPI483463.11G164100	salt tolerance	TO:0006001
+glyso.Jin_Sun_2021.yml	glyso.PI483463.gnm1.ann1.GlysoPI483463.11G164100	positively regulates	RO:0002213
+glyso.Qi_Li_2014.yml	glyso.PI483463.gnm1.ann1.GlysoPI483463.03G135400	salt tolerance	TO:0006001
+glyso.Qi_Li_2014.yml	glyso.PI483463.gnm1.ann1.GlysoPI483463.03G135400	positively regulates	RO:0002213
+glyso.Sun_Yu_2026.yml	glyso.W05.gnm1.ann1.Glysoja.02G002639	salt tolerance	TO:0006001
+glyso.Sun_Yu_2026.yml	glyso.W05.gnm1.ann1.Glysoja.02G002639	oxidative stress response	TO:0002657
+glyso.Sun_Yu_2026.yml	glyso.W05.gnm1.ann1.Glysoja.02G002639	peroxidase activity	GO:0004601
+glyso.Sun_Yu_2026.yml	glyso.W05.gnm1.ann1.Glysoja.10G025790	salt tolerance	TO:0006001
+glyso.Sun_Yu_2026.yml	glyso.W05.gnm1.ann1.Glysoja.10G025790	oxidative stress response	TO:0002657
+glyso.Sun_Yu_2026.yml	glyso.W05.gnm1.ann1.Glysoja.10G025790	plant fresh weight	TO:0000442
+glyso.Sun_Yu_2026.yml	glyso.W05.gnm1.ann1.Glysoja.10G025790	leaf relative water content	TO:0000136
+glyso.Yang_Wu_2014.yml	glyso.PI483463.gnm1.ann1.GlysoPI483463.16G013700	low temperature stress response	TO:0000303
+lotja.Soyano_Hirakawa_2014.yml	lotja.MG20.gnm3.ann1.Lj2G3V3373110	regulation of biological process involved in symbiotic interaction	GO:0043903
+lotja.Soyano_Hirakawa_2014.yml	lotja.MG20.gnm3.ann1.Lj2G3V3373110	nodulation	GO:0009877
+lotja.Soyano_Hirakawa_2014.yml	lotja.MG20.gnm3.ann1.Lj2G3V3373110	negatively regulates	RO:0002212
+lotja.Soyano_Hirakawa_2014.yml	lotja.MG20.gnm3.ann1.Lj2G3V3373110	positively regulates	RO:0002213
+lotja.Tian_Liu_2022.yml	lotja.MG20.gnm3.ann1.Lj4g3v0937820	root nodule morphology trait	TO:0000898
+lotja.Tian_Liu_2022.yml	lotja.MG20.gnm3.ann1.Lj4g3v0937820	bacteroid-containing symbiosome	GO:0043660
+lotja.Tian_Liu_2022.yml	lotja.MG20.gnm3.ann1.Lj4g3v0937820	plant organ senescence	GO:0090693
+lotja.Tian_Liu_2022.yml	lotja.MG20.gnm3.ann1.Lj4g3v0937820	nitrogen fixation	GO:0009399
+lupan.Nelson_Ksiazkiewicz_2017.yml	lupan.Tanjil.gnm1.ann1.Lup015264	days to flowering	TO:0000344
+lupan.Nelson_Ksiazkiewicz_2017.yml	lupan.Tanjil.gnm1.ann1.Lup015264	regulation of vernalization response	GO:0010219
+medsa.Guo_Sun_2025.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene015639	salt tolerance	TO:0006001
+medsa.Guo_Sun_2025.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene015639	alkali sensitivity	TO:0000481
+medsa.Guo_Sun_2025.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene015639	oxidative stress response	TO:0002657
+medsa.Guo_Sun_2025.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene015639	hydrogen peroxide content	TO:0000605
+medsa.Guo_Sun_2025.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene015639	trehalose biosynthetic process	GO:0005992
+medsa.Li_Long_2017.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene028516	drought tolerance	TO:0000276
+medsa.Li_Long_2017.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene028516	abscisic acid sensitivity	TO:0000615
+medsa.Song_Sun_2024.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene39535	bacterial disease response	TO:0000315
+medsa.Song_Sun_2024.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene39535	isoflavonoid biosynthetic process	GO:0009717
+medsa.Song_Sun_2024.yml	medsa.XinJiangDaYe.gnm1.ann1.MS.gene39535	shade avoidance	GO:0009641
+medtr.Bourcy_Brocard_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g085800	nitrogen content	TO:0020093
+medtr.Bourcy_Brocard_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g085800	root nodule number	TO:0000900
+medtr.Bourcy_Brocard_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g085800	nitrogen fixation	GO:0009399
+medtr.Bourcy_Brocard_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g085800	host bacteroid-containing symbiosome	GO:0043663
+medtr.Campalans_Kondorosi_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g034835	carotene content	TO:0000289
+medtr.Campalans_Kondorosi_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g034835	root	PO:0009005
+medtr.Carelli_Biazzi_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g021350	plant structure growth and development trait	TO:0000928
+medtr.Carelli_Biazzi_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g021350	whole plant	PO:0000003
+medtr.Castro-Rodríguez_Abreu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g092090	root nitrogen content	TO:0003074
+medtr.Castro-Rodríguez_Abreu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g092090	root system iron content	TO:1000034
+medtr.Castro-Rodríguez_Abreu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g092090	nitrogen fixation	GO:0009399
+medtr.Chen_Liu_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g056530	root nodule morphology trait	TO:0000898
+medtr.Chen_Liu_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g056530	root nodule	PO:0003023
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g016630	secondary branching of inflorescence	TO:0000142
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g016630	inflorescence morphology trait	TO:0000373
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g104460	primary branching of inflorescence	TO:0000052
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g104460	shoot meristem development	TO:0002638
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g104460	inflorescence morphology trait	TO:0000373
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g066260	compound leaf morphology trait	TO:0001121
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g066260	floral meristem determinacy	GO:0010582
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g066260	inflorescence morphology trait	TO:0000373
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g098560	floral organ identity	TO:0006019
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g098560	floral meristem determinacy	GO:0010582
+medtr.Cheng_Li_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g098560	inflorescence morphology trait	TO:0000373
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022870	flowering time trait	TO:0002616
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022870	days to flowering trait	TO:0000344
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022870	secondary branching of inflorescence	TO:0000142
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022870	floral meristem determinacy	GO:0010582
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022870	inflorescence development	GO:0010229
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g084970	flowering time trait	TO:0002616
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g084970	days to flowering trait	TO:0000344
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g084970	vernalization response	TO:0002616
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g084970	positive regulation of long-day photoperiodism, flowering	GO:0048578
+medtr.Cheng_Li_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g084970	inflorescence development	GO:0010229
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	shoot apical meristem development	TO:0006020
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	carpel morphology trait	TO:0006012
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	trichome morphology trait	TO:0000911
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	cotyledon morphology trait	TO:0000749
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	male sterility	TO:0000437
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	vascular leaf morphology trait	TO:0000419
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	female sterility	TO:0000358
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	stamen morphology trait	TO:0000215
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	embryo shape	TO:0000193
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	carpel trichome	PO:0025208
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	reproductive shoot system	PO:0025082
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	leaflet	PO:0020049
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	cotyledon	PO:0020030
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	plant ovule	PO:0020003
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	flower	PO:0009046
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	carpel	PO:0009030
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	stamen	PO:0009029
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	plant embryo	PO:0009009
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	fruit	PO:0009001
+medtr.Cheng_Peng_2012.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g078700	juvenile vascular leaf	PO:0006339
+medtr.Couzigou_Magne_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090020	root development trait	TO:0000656
+medtr.Couzigou_Magne_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090020	fruit senescing quality trait	TO:0002729
+medtr.Couzigou_Magne_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090020	fruit abscission	GO:0060867
+medtr.Couzigou_Magne_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090020	floral organ abscission	GO:0010227
+medtr.Couzigou_Magne_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090020	root radial pattern formation	GO:0090057
+medtr.Couzigou_Magne_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090020	primary root development	GO:0080022
+medtr.Crook_Schnabel_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g079550	root nodule number	TO:0000900
+medtr.Crook_Schnabel_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g079550	shoot axis internode length	TO:0000145
+medtr.Crook_Schnabel_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g020850	root nodule number	TO:0000900
+medtr.Crook_Schnabel_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g020850	root meristem development	TO:0002692
+medtr.Crook_Schnabel_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g020850	floral organ number	TO:0006038
+medtr.Crook_Schnabel_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g020850	floral organ size	TO:0002600
+medtr.Crook_Schnabel_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr4g0035451	root nodule number	TO:0000900
+medtr.Crook_Schnabel_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr4g0035451	root length	TO:0000227
+medtr.Cui_Wang_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g111680	root nodule weight	TO:0000899
+medtr.Cui_Wang_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g111680	plant dry weight	TO:0000352
+medtr.Cui_Wang_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g111680	nodulation	GO:0009877
+medtr.Dong_Song_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g073170	salt tolerance	TO:0006001
+medtr.Dong_Song_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g073170	root length	TO:0000227
+medtr.Dong_Song_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g073170	response to osmotic stress	GO:0006970
+medtr.Du_Lu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g077240	leaf shattering	TO:0000108
+medtr.Du_Lu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g077240	leaf abscission	GO:0060866
+medtr.Du_Lu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g077240	pulvinus	PO:0009000
+medtr.Du_Lu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g077240	leaf abscission zone	PO:0006501
+medtr.Gargantini_Gonzalez-Rizzo_2006.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g051770	root nodule number	TO:0000900
+medtr.Gargantini_Gonzalez-Rizzo_2006.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g051770	root system	PO:0025025
+medtr.Gargantini_Gonzalez-Rizzo_2006.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g051770	root nodule	PO:0003023
+medtr.Gaudioso-Pedraza_Beck_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g083580	root nodule number	TO:0000900
+medtr.Gaudioso-Pedraza_Beck_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g083580	root development	GO:0048364
+medtr.Gaudioso-Pedraza_Beck_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g083580	nodulation	GO:0009877
+medtr.Gaudioso-Pedraza_Beck_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g083580	cell wall modification	GO:0042545
+medtr.Gaudioso-Pedraza_Beck_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g083580	(1->3)-beta-D-glucan catabolic process	GO:0006076
+medtr.Godiard_Lepage_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099620	vascular bundle development trait	TO:0020109
+medtr.Godiard_Lepage_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099620	plant organ growth and development trait	TO:0000927
+medtr.Godiard_Lepage_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099620	shoot system	PO:0009006
+medtr.Godiard_Lepage_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099620	vascular bundle	PO:0005020
+medtr.Godiard_Lepage_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099620	root nodule	PO:0003023
+medtr.Herrbach_Chirinos_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g086130	root nodule number	TO:0000900
+medtr.Herrbach_Chirinos_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g086130	root system	PO:0025025
+medtr.Herrbach_Chirinos_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g086130	root nodule	PO:0003023
+medtr.Herrbach_Chirinos_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g086120	root nodule number	TO:0000900
+medtr.Herrbach_Chirinos_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g086120	root system	PO:0025025
+medtr.Herrbach_Chirinos_2017.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g086120	root nodule	PO:0003023
+medtr.Huault_Laffont_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr3g0140861	root nodule number	TO:0000900
+medtr.Huault_Laffont_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr3g0140861	root morphology trait	TO:0000043
+medtr.Huault_Laffont_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr3g0140861	negative regulation of lateral root development	GO:1901332
+medtr.Isayenkov_Mrosk_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g417750	root system	PO:0025025
+medtr.Isayenkov_Mrosk_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g417750	root	PO:0009005
+medtr.Ivashuta_Liu_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022030	root cortical cell length	TO:0020108
+medtr.Ivashuta_Liu_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022030	root hair length	TO:0002665
+medtr.Ivashuta_Liu_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022030	root nodule morphology trait	TO:0000898
+medtr.Ivashuta_Liu_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022030	root system	PO:0025025
+medtr.Ivashuta_Liu_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022030	root nodule	PO:0003023
+medtr.Ivashuta_Liu_2005.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g022030	root hair cell	PO:0000256
+medtr.Jiao_Wang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g014400	petiole length	TO:0000766
+medtr.Jiao_Wang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g014400	leaf morphology trait	TO:0000748
+medtr.Jiao_Wang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g014400	leaf	PO:0025034
+medtr.Jiao_Wang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g014400	leaf rachis	PO:0020055
+medtr.Jiao_Wang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g014400	petiole	PO:0020038
+medtr.Jun_Liu_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g011250	anthocyanin content	TO:0000071
+medtr.Jun_Liu_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g011250	leaf	PO:0025034
+medtr.Jun_Liu_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g011250	seed	PO:0009010
+medtr.Kevei_Lougnon_2007.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g030920	root nodule number	TO:0000900
+medtr.Kevei_Lougnon_2007.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g030920	root system	PO:0025025
+medtr.Kevei_Lougnon_2007.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g030920	root nodule	PO:0003023
+medtr.Kuppusamy_Ivashuta_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g058380	root nodule morphology trait	TO:0000898
+medtr.Kuppusamy_Ivashuta_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g058380	auxin sensitivity	TO:0000163
+medtr.Kuppusamy_Ivashuta_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g058380	root system	PO:0025025
+medtr.Kuppusamy_Ivashuta_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g058380	lateral root	PO:0020121
+medtr.Kuppusamy_Ivashuta_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g058380	root	PO:0009005
+medtr.Kuppusamy_Ivashuta_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g058380	root nodule	PO:0003023
+medtr.Lace_Su_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g090320	root nodule	PO:0003023
+medtr.Laurie_Diwadkar_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g085040	flower development trait	TO:0000622
+medtr.Li_Li_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g116360	root nodule number	TO:0000900
+medtr.Li_Li_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g116360	nodulation	GO:0009877
+medtr.Li_Liu_2019.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr6g0484671	drought tolerance	TO:0000276
+medtr.Li_Ma_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g102070	stem internode morphology trait	TO:0000756
+medtr.Li_Ma_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g102070	stem elongation	TO:0006036
+medtr.Li_Ma_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g102070	shoot axis internode length	TO:0000145
+medtr.Li_Ma_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g102070	plant cell length	TO:0020107
+medtr.Li_Ma_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g102070	gibberellin biosynthetic process	GO:0009686
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g055440	root nodule number	TO:0000900
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g055440	root meristem development	TO:0002692
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g055440	nodulation	GO:0009877
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g084815	root nodule number	TO:0000900
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g084815	root meristem development	TO:0002692
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g084815	nodulation	GO:0009877
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g069135	root nodule number	TO:0000900
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g069135	root meristem development	TO:0002692
+medtr.Li_Schilderink_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g069135	nodulation	GO:0009877
+medtr.Li_Song_2026.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr4g0073021	plant height	TO:0000207
+medtr.Li_Song_2026.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr4g0073021	flowering time trait	TO:0002616
+medtr.Li_Song_2026.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr4g0073021	seed size	TO:0000391
+medtr.Li_Song_2026.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr4g0073021	seed morphology trait	TO:0000184
+medtr.Liu_Breakspear_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g026850	root nodule morphology trait	TO:0000898
+medtr.Liu_Breakspear_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g026850	root system	PO:0025025
+medtr.Liu_Lin_2022.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g005870	root nodule number	TO:0000900
+medtr.Liu_Lin_2022.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g005870	root system	PO:0025025
+medtr.Liu_Lin_2022.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g005870	root nodule	PO:0003023
+medtr.Liu_Zhang_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0150281	salt tolerance	TO:0006001
+medtr.Liu_Zhang_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0150281	drought tolerance	TO:0000276
+medtr.Mao_Zhou_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g114900	Seed size	TO:0000391
+medtr.Mao_Zhou_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g114900	Leaf size	TO:0002637
+medtr.Mao_Zhou_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g114900	anther development	GO:0048653
+medtr.Mitra_Gleason_2004.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g043970	root nodule number	TO:0000900
+medtr.Mitra_Gleason_2004.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g043970	root system	PO:0025025
+medtr.Mitra_Gleason_2004.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g043970	root nodule	PO:0003023
+medtr.Miyahara_Richens_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084140	root nodule number	TO:0000900
+medtr.Miyahara_Richens_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084140	root nodule morphology trait	TO:0000898
+medtr.Miyahara_Richens_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084140	enzyme activity trait	TO:0000599
+medtr.Miyahara_Richens_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084140	root system	PO:0025025
+medtr.Miyahara_Richens_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084140	root nodule	PO:0003023
+medtr.Miyahara_Richens_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084140	root hair cell	PO:0000256
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g101290	root nodule number	TO:0000900
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g101290	root nodule morphology trait	TO:0000898
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g101290	negative regulation of lateral root development	GO:1901332
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g101290	nodulation	GO:0009877
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g101290	cytokinin biosynthetic process	GO:0009691
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g064260	root nodule number	TO:0000900
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g064260	root nodule morphology trait	TO:0000898
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g064260	nodulation	GO:0009877
+medtr.Mortier_Wasson_2014.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g064260	cytokinin biosynthetic process	GO:0009691
+medtr.Pecrix_Staton_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g101600	salt tolerance	TO:0006001
+medtr.Pecrix_Staton_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g101600	root length	TO:0000227
+medtr.Pecrix_Staton_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g101600	primary root	PO:0020127
+medtr.Pecrix_Staton_2018.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g101600	whole plant	PO:0000003
+medtr.Peng_Yu_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g071190	petiole length	TO:0000766
+medtr.Peng_Yu_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g071190	vascular leaf morphology trait	TO:0000419
+medtr.Peng_Yu_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g071190	leaf rachis	PO:0020055
+medtr.Peng_Yu_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g071190	leaflet	PO:0020049
+medtr.Peng_Yu_2011.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g071190	petiole	PO:0020038
+medtr.Pislariu_Sinharoy_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g103303	root nodule morphology trait	TO:0000898
+medtr.Pislariu_Sinharoy_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g103303	nodulation	GO:0009877
+medtr.Pislariu_Sinharoy_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g103303	nitrogen fixation	GO:0009399
+medtr.Pislariu_Sinharoy_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g103303	bacteroid-containing symbiosome	GO:0043660
+medtr.Pumplin_Mondo_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g027840	root nodule number	TO:0000900
+medtr.Pumplin_Mondo_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g027840	root system	PO:0025025
+medtr.Pumplin_Mondo_2009.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g027840	root nodule	PO:0003023
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106420	lateral root length	TO:0001012
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106420	root nodule number	TO:0000900
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106420	seminal root length	TO:0000586
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106420	root system	PO:0025025
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106420	primary root	PO:0020127
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106420	lateral root	PO:0020121
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106420	root nodule	PO:0003023
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106480	root weight	TO:0000279
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106480	root length	TO:0000227
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106480	root	PO:0009005
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106430	root nodule number	TO:0000900
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106430	root number	TO:0000084
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106430	root system	PO:0025025
+medtr.Qiao_Pingault_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g106430	root nodule	PO:0003023
+medtr.Rey_Nars_2013.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g019040	root nodule	PO:0003023
+medtr.Ribeiro_Lacchini_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g035020	plant structure growth and development trait	TO:0000928
+medtr.Ribeiro_Lacchini_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g035020	germination rate	TO:0000430
+medtr.Ribeiro_Lacchini_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g035020	root branching	TO:0000257
+medtr.Ribeiro_Lacchini_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g035020	root length	TO:0000227
+medtr.Ribeiro_Lacchini_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g035020	root	PO:0009005
+medtr.Ribeiro_Lacchini_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g035020	whole plant	PO:0000003
+medtr.Salzer_Bonanomi_2000.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g055940	root system	PO:0025025
+medtr.Seabra_Vieria_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g021242	seed maturation	TO:0002661
+medtr.Seabra_Vieria_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g021242	glutamine catabolic process	GO:0006543
+medtr.Seabra_Vieria_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g021255	seed maturation	TO:0002661
+medtr.Seabra_Vieria_2010.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g021255	glutamine catabolic process	GO:0006543
+medtr.Serwatowska_Roque_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr2g0284911	floral organ identity	TO:0006019
+medtr.Serwatowska_Roque_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr2g0284911	stamen development	GO:0048443
+medtr.Serwatowska_Roque_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr2g0284911	carpel development	GO:0048440
+medtr.Serwatowska_Roque_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr8g0380021	floral organ identity	TO:0006019
+medtr.Serwatowska_Roque_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr8g0380021	stamen development	GO:0048443
+medtr.Serwatowska_Roque_2014.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr8g0380021	carpel development	GO:0048440
+medtr.Shen_Wu_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g066020	low temperature stress response	TO:0000303
+medtr.Shen_Wu_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g066020	temperature compensation of the circadian clock	GO:0010378
+medtr.Sinharoy_Liu_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g052300	root nodule morphology trait	TO:0000898
+medtr.Sinharoy_Liu_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g052300	nodulation	GO:0009877
+medtr.Sinharoy_Liu_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g052300	nitrogen fixation	GO:0009399
+medtr.Sinharoy_Liu_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g052300	positive regulation of endocytosis	GO:0045807
+medtr.Sinharoy_Liu_2016.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g052300	biological process involved in interaction with symbiont	GO:0051702
+medtr.Su_Zheng_2024.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g111935	Plant Height	TO:0000207
+medtr.Su_Zheng_2024.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g111935	Axillary bud morphology trait	TO:0000790
+medtr.Su_Zheng_2024.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g111935	Primary Branch number	TO:0000547
+medtr.Sun_Huang_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090450	low temperature stress response	TO:0000303
+medtr.Sun_Huang_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g090450	flowering time trait	TO:0002616
+medtr.Valdés-López_Jayaraman_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099200	root nodule morphology trait	TO:0000898
+medtr.Valdés-López_Jayaraman_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099200	nodulation	GO:0009877
+medtr.Valdés-López_Jayaraman_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g099200	root hair	GO:0035618
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g106150	root nodule number	TO:0000900
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g106150	cytokinin sensitivity	TO:0000167
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g106150	root number	TO:0000084
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g106150	root system	PO:0025025
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g106150	lateral root	PO:0020121
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g106150	root nodule	PO:0003023
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr7g085810	root nodule	PO:0003023
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr6g029180	root nodule	PO:0003023
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g102450	root nodule	PO:0003023
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g099060	root nodule	PO:0003023
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g085850	root nodule	PO:0003023
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g020840	root nodule	PO:0003023
+medtr.Vernie_Kim_2015.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g036480	root nodule	PO:0003023
+medtr.Wang_Guo_2021.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0213701	whole plant size	TO:1000012
+medtr.Wang_Guo_2021.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0213701	secondary shoot axis branch number	TO:0020019
+medtr.Wang_Guo_2021.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0213701	salt tolerance	TO:0006001
+medtr.Wang_Guo_2021.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0213701	flowering time trait	TO:0002616
+medtr.Wang_Guo_2021.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0213701	floral organ size	TO:0002600
+medtr.Wang_Guo_2021.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0213701	gibberellin biosynthesis trait	TO:0000992
+medtr.Wang_Guo_2025.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0198661	plant morphology trait	TO:0000017
+medtr.Wang_Guo_2025.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0198661	plant organ morphology trait	TO:0000736
+medtr.Wang_Guo_2025.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0198661	flowering time trait	TO:0002616
+medtr.Wang_Guo_2025.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0198661	seed size	TO:0000391
+medtr.Wang_Guo_2025.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0198661	stem branch number	TO:0020020
+medtr.Wang_Huang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g116930	nitrate uptake	TO:0020100
+medtr.Wang_Huang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g116930	root nodule morphology trait	TO:0000898
+medtr.Wang_Huang_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g116930	nitrogenase activity	GO:0016163
+medtr.Wang_Ji_2020.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0229101	anthocyanin content	TO:0000071
+medtr.Wang_Ji_2020.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0229101	positive regulation of anthocyanin biosynthetic process	GO:0031542
+medtr.Wang_Ji_2020.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0229131	anthocyanin content	TO:0000071
+medtr.Wang_Ji_2020.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0229131	negative regulation of anthocyanin biosynthetic process	GO:0031541
+medtr.Wang_Lu_2022.MtGSTF7.yml	medtr.A17_HM341.gnm4.ann2.Medtr3g064700	anthocyanin-containing compound metabolic process	GO:0009718
+medtr.Wang_Yu_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0222521	root nodule morphology trait	TO:0000898
+medtr.Wang_Yu_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0222521	nitrogen content	TO:0020093
+medtr.Wang_Yu_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0222521	nodulation	GO:0009877
+medtr.Wang_Yu_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0222521	biological process involved in symbiotic interaction	GO:0044403
+medtr.Wang_Yu_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0222521	bacterial disease response	TO:0000315
+medtr.Wang_Yu_2016.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0222521	plant-type hypersensitive response	GO:0009626
+medtr.Wang_Zhang_2013.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0149571	drought stress response trait	TO:0000394
+medtr.Wang_Zhang_2013.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0149571	salt response	TO:0000429
+medtr.Wang_Zhang_2013.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr1g0149571	oxidative stress response	TO:0002657
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	gravity response trait	TO:0002693
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	root hair length	TO:0002665
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	root nodule number	TO:0000900
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	hypocotyl morphology trait	TO:0000757
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	seedling cotyledon size	TO:0000752
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	root development trait	TO:0000656
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	root system	PO:0025025
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	hypocotyl	PO:0020100
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	cotyledon	PO:0020030
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	root	PO:0009005
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	non-hair root epidermal cell	PO:0000263
+medtr.Weller_Foo_2015.yml	medtr.A17.gnm5.ann1_6.MtrunA17Chr7g0264231	apical hook	PO:0000012
+medtr.Xing_Weng_2024.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g070860	Leaf senescence duration	TO:0012012
+medtr.Xing_Weng_2024.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g070860	negative regulation of leaf senescence	GO:1900056
+medtr.Yuan_Long_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g033220	flowering time trait	TO:0002616
+medtr.Yuan_Long_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g033220	plant structure growth and development trait	TO:0000928
+medtr.Yuan_Long_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g033220	seed growth and development trait	TO:0000653
+medtr.Yuan_Long_2023.yml	medtr.A17_HM341.gnm4.ann2.Medtr8g033220	abscisic acid-activated signaling pathway	GO:0009738
+medtr.Zhang_He_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g102570	axillary bud morphology trait	TO:0000790
+medtr.Zhang_He_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g102570	plant height	TO:0000207
+medtr.Zhang_He_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g102570	gibberellin biosynthetic process	GO:0009686
+medtr.Zhang_He_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g102570	shoot axis branching	TO:0002639
+medtr.Zhang_He_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr2g102570	plant cell length	TO:0020107
+medtr.Zhang_He_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g011580	gibberellin biosynthetic process	GO:0009686
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084870	petiole length	TO:0000766
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084870	leaf size	TO:0002637
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084870	auxin sensitivity	TO:0000163
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084870	chlorophyll content	TO:0000495
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g084870	auxin content	TO:0002672
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g030890	petiole length	TO:0000766
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g030890	leaf size	TO:0002637
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g030890	auxin sensitivity	TO:0000163
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g030890	chlorophyll content	TO:0000495
+medtr.Zhang_Liu_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g030890	auxin content	TO:0002672
+medtr.Zhao_Chai_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g039430	petiole shape	TO:0000767
+medtr.Zhao_Chai_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g039430	stem shape	TO:0000893
+medtr.Zhao_Chai_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g039430	stem length	TO:0000576
+medtr.Zhao_Chai_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g039430	exocarp texture	TO:0002624
+medtr.Zhao_Chai_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g039430	auxin transport	GO:0060918
+medtr.Zhao_Liu_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr0007s0220	floral organ identity	TO:0006019
+medtr.Zhao_Liu_2019.yml	medtr.A17_HM341.gnm4.ann2.Medtr0007s0220	floral organ development	GO:0048437
+medtr.Zhou_Yang_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g097060	Pulvinus size	TO:0001075
+medtr.Zhou_Yang_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g097060	Floral organ size	TO:0002600
+medtr.Zhou_Yang_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr5g097060	Leaf size	TO:0002637
+medtr.Zhou_Yang_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g102900	Floral organ size	TO:0002600
+medtr.Zhou_Yang_2021.yml	medtr.A17_HM341.gnm4.ann2.Medtr1g102900	Leaf size	TO:0002637
+medtr.Zinsmeister_Berriri_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g126070	seed dormancy	TO:0000253
+medtr.Zinsmeister_Berriri_2020.yml	medtr.A17_HM341.gnm4.ann2.Medtr4g126070	seed dormancy process	GO:0010162
+phavu.Davila-Delgado_Flores-Canul_2023.yml	phavu.G19833.gnm2.ann1.Phvul.002G143400	biological process involved in symbiotic interaction	GO:0044403
+phavu.Davila-Delgado_Flores-Canul_2023.yml	phavu.G19833.gnm2.ann1.Phvul.002G143400	kinase activity	GO:0016301
+phavu.Davila-Delgado_Flores-Canul_2023.yml	phavu.G19833.gnm2.ann1.Phvul.002G143400	positive regulation of receptor-mediated endocytosis	GO:0048260
+phavu.Davila-Delgado_Flores-Canul_2023.yml	phavu.G19833.gnm2.ann1.Phvul.002G143400	nodulation	GO:0009877
+phavu.Galeou_Roussis_2018.yml	phavu.G19833.gnm2.ann1.Phvul.009G185500	regulation of circadian rhythm	GO:0042752
+phavu.Galeou_Roussis_2018.yml	phavu.G19833.gnm2.ann1.Phvul.009G185500	negative regulation of DNA-templated transcription	GO:0045892
+phavu.Islam_Bett_2020.yml	phavu.G19833.gnm2.ann1.Phvul.007G171333	seed coat color	TO:0000190
+phavu.Islam_Bett_2020.yml	phavu.G19833.gnm2.ann1.Phvul.007G171333	regulation of proanthocyanidin biosynthetic process	GO:2000029
+phavu.Islam_Bett_2020.yml	phavu.G19833.gnm2.ann1.Phvul.007G171333	bHLH transcription factor binding	GO:0043425
+phavu.Islam_Bett_2020.yml	phavu.G19833.gnm2.ann1.Phvul.007G171333	positively regulates	RO:0002213
+phavu.McClean_Lee_2022.yml	phavu.G19833.gnm2.ann1.Phvul.006G018800	flavonoid content	TO:0000290
+phavu.McClean_Lee_2022.yml	phavu.G19833.gnm2.ann1.Phvul.006G018800	anthocyanin content	TO:0000071
+phavu.McClean_Lee_2022.yml	phavu.G19833.gnm2.ann1.Phvul.006G018800	seed coat color	TO:0000190
+phavu.McClean_Lee_2022.yml	phavu.G19833.gnm2.ann1.Phvul.006G018800	flower color	TO:0000537
+phavu.McClean_Lee_2022.yml	phavu.G19833.gnm2.ann1.Phvul.006G018800	pericarp color	TO:0000707
+phavu.Repinski_Kwak_2012.yml	phavu.G19833.gnm2.ann1.Phvul.001G189200	vegetative to reproductive phase transition trait	TO:0006021
+phavu.Repinski_Kwak_2012.yml	phavu.G19833.gnm2.ann1.Phvul.001G189200	regulation of inflorescence meristem growth	GO:0010081
+phavu.Repinski_Kwak_2012.yml	phavu.G19833.gnm2.ann1.Phvul.001G189200	maintenance of inflorescence meristem identity	GO:0010077
+phavu.Weller_VanderSchoor_2019.yml	phavu.G19833.gnm2.ann1.Phvul.001G221100	days to flowering trait	TO:0000344
+phavu.Weller_VanderSchoor_2019.yml	phavu.G19833.gnm2.ann1.Phvul.001G221100	negative regulation of short-day photoperiodism, flowering	GO:0048577
+phavu.vonSteimker_Bulut_2026.yml	phavu.G19833.gnm2.ann1.Phvul.006G171800	seed size	TO:0000391
+phavu.vonSteimker_Bulut_2026.yml	phavu.G19833.gnm2.ann1.Phvul.006G171800	seed width	TO:0000149
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat3g126440	Chlorophyll content	TO:0000495
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat3g034640	Seed coat texture	TO:0000903
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat2g181040	Seedling cotyledon color	TO:0000750
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat2g181040	chlorophyll catabolic process	GO:0015996
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat2g181040	positive regulation of chlorophyll catabolic process	GO:1903648
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat2g181040	plant embryo cotyledon color	TO:0000980
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat2g181040	leaf senescence trait	TO:0000249
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat6g060480	Flower color	TO:0000537
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat5g299720	Stem internode morphology trait	TO:0000756
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat1g151160	sclerenchyma	PO:0005427
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat1g151160	plant structure growth and development trait	TO:0000928
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat0s2289g0040	Shoot apical meristem development	TO:0006020
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat0s2289g0040	apical meristem	PO:0020144
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat5g291560	plant structure growth and development trait	TO:0000928
+pissa.Feng_Chen_2025.yml	pissa.Cameor.gnm1.ann1.Psat5g291560	sclerenchyma	PO:0005427
+vicfa.Jayakodi_Golicz_2023.yml	vicfa.Hedin2.gnm1.ann1.4g051440	seed size	TO:0000391
+vicfa.Jayakodi_Golicz_2023.yml	vicfa.Tiffany.gnm1.ann1.1g391400	hilum color	TO:0000968
+vigra.Chen_Xing_2026.yml	vigra.ZL19.gnm1.ann1.Vr06g21880	flavonoid content	TO:0000290
+vigra.Chen_Xing_2026.yml	vigra.ZL19.gnm1.ann1.Vr04g09850	insect damage response trait	TO:0000261
+vigra.Liu_Zhang_2022.yml	vigra.VC1973A.gnm6.ann1.Vradi05g00310	transcription factor binding	GO:0008134
+vigra.Liu_Zhang_2022.yml	vigra.VC1973A.gnm6.ann1.Vradi05g00310	photoperiod-sensitive flowering time trait	TO:0000934
+vigra.Xue_Liu_2024.yml	vigra.VC1973A.gnm6.ann1.Vradi01g09590	photoperiod-sensitive flowering time trait	TO:0000934
+vigra.Xue_Liu_2024.yml	vigra.VC1973A.gnm6.ann1.Vradi01g09590	short-day photoperiodism, flowering	GO:0048575
