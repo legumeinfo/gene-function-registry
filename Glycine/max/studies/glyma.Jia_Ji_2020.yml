@@ -1,0 +1,111 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmDCL2a
+gene_symbol_long: DICER-LIKE 2a
+gene_model_pub_name: Glyma.09G025300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G025300
+confidence: 4
+curators:
+  - David Payne
+comments:
+  - GmDCL2a and GmDCL2b are adjacent tandem duplicated genes with over 80%
+    protein sequence similarity.
+  - GmDCL2a/GmDCL2b trigger the production of 22nt sRNAs, which in turn trigger
+    secondary siRNAs.
+  - The article speculates that GmDCL2a/b favor long inverted repeats as a
+    substrate, although this was not fully confirmed.
+  - Simultaneous frameshift mutants of GmDCL2a and GmDCL2b in Tianlong1, which
+    typically displays yellow seed coat color, resulted in brown seed coat color
+    and a slight dwarf phenotype.
+  - The aforementioned GmDCL2a/GmDCL2b double mutants had substantial decreases
+    in 22nt siRNA abundance in the seed coat, although 22nt siRNAs resulting
+    from microRNA-like structures were an exception.
+  - While many GmDCL2a/b-dependent siRNAs are predicted to target transposable
+    elements (TEs), TE levels were not elevated in these mutations, nor were the
+    methylation levels of the TE loci significantly altered in leaves.
+  - In Tianlong1, a chimeric transcript for antisense CHS1 and sense CHS3 at the
+    I locus forms long inverted repeats that produce 22nt siRNAs in a
+    GmDCL2a/GmDCL2b dependent manner.
+  - 21nt siRNAs derived from the chalcone synthase (CHS) genes CHS2, CHS7, and
+    CHS8 were decreased in the GmDCL2a/b mutant. This suggests that the
+    GmDCL2a/GmDCL2b dependent 22nt siRNAs from the CHS1/CHS3 long inverted
+    repeat target CHS2/7/8, resulting in the production of 21nt secondary
+    siRNAs.
+  - In the GmDCL2a/GmDCL2b Tianlong1 mutants, the CHS2/7/8 transcripts had
+    higher accumulation levels, as well as additional genes outside the CHS
+    family.
+  - Only double mutants were used in this study, so the effects of single
+    mutation of GmDCL2a is unknown, leaving it unclear as to whether GmDCL2a and
+    GmDCL2b truly have redundant function.
+phenotype_synopsis: GmDCL2a/b potentially use the long inverted repeats produced
+  by a chimeric transcript of antisense CHS1 and sense CHS3 from the I locus to
+  create 22nt siRNAs targeting chalcone synthase transcripts and producing 21nt
+  secondary siRNAs that may engage in further CHS silencing. Simultaneous
+  mutation of GmDCL2a and GmDCL2b alters the default yellow seed coat color of
+  Tianlong1 soybean to a brown color.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Plant height
+    entity: TO:0000207
+references:
+  - citation: Jia, Ji et al., 2020
+    doi: 10.1105/tpc.20.00562
+    pmid: 33077493
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmDCL2b
+gene_symbol_long: DICER-LIKE 2b
+gene_model_pub_name: Glyma.09G025400
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G025400
+confidence: 4
+curators:
+  - David Payne
+comments:
+  - GmDCL2a and GmDCL2b are adjacent tandem duplicated genes with over 80%
+    protein sequence similarity.
+  - GmDCL2a/GmDCL2b trigger the production of 22nt sRNAs, which in turn trigger
+    secondary siRNAs.
+  - The article speculates that GmDCL2a/b favor long inverted repeats as a
+    substrate, although this was not fully confirmed.
+  - Simultaneous frameshift mutants of GmDCL2a and GmDCL2b in Tianlong1, which
+    typically displays yellow seed coat color, resulted in brown seed coat color
+    and a slight dwarf phenotype.
+  - The aforementioned GmDCL2a/GmDCL2b double mutants had substantial decreases
+    in 22nt siRNA abundance in the seed coat, although 22nt siRNAs resulting
+    from microRNA-like structures were an exception.
+  - While many GmDCL2a/b-dependent siRNAs are predicted to target transposable
+    elements (TEs), TE levels were not elevated in these mutations, nor were the
+    methylation levels of the TE loci significantly altered in leaves.
+  - In Tianlong1, a chimeric transcript for antisense CHS1 and sense CHS3 at the
+    I locus forms long inverted repeats that produce 22nt siRNAs in a
+    GmDCL2a/GmDCL2b dependent manner.
+  - 21nt siRNAs derived from the chalcone synthase (CHS) genes CHS2, CHS7, and
+    CHS8 were decreased in the GmDCL2a/b mutant. This suggests that the
+    GmDCL2a/GmDCL2b dependent 22nt siRNAs from the CHS1/CHS3 long inverted
+    repeat target CHS2/7/8, resulting in the production of 21nt secondary
+    siRNAs.
+  - In the GmDCL2a/GmDCL2b Tianlong1 mutants, the CHS2/7/8 transcripts had
+    higher accumulation levels, as well as additional genes outside the CHS
+    family.
+  - Only double mutants were used in this study, so the effects of single
+    mutation of GmDCL2b is unknown, leaving it unclear as to whether GmDCL2a and
+    GmDCL2b truly have redundant function.
+phenotype_synopsis: GmDCL2a/b potentially use the long inverted repeats produced
+  by a chimeric transcript of antisense CHS1 and sense CHS3 from the I locus to
+  create 22nt siRNAs targeting chalcone synthase transcripts and producing 21nt
+  secondary siRNAs that may engage in further CHS silencing. Simultaneous
+  mutation of GmDCL2a and GmDCL2b alters the default yellow seed coat color of
+  Tianlong1 soybean to a brown color.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Plant height
+    entity: TO:0000207
+references:
+  - citation: Jia, Ji et al., 2020
+    doi: 10.1105/tpc.20.00562
+    pmid: 33077493
