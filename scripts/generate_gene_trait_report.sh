@@ -55,13 +55,13 @@ while IFS= read -r -d '' yaml_file; do
             )
         ) |
         @tsv
-    ' "$yaml_file" >> "$TEMP_FILE"
+    ' "$yaml_file" | awk 'NF > 0' >> "$TEMP_FILE"
 
 done < <(
     find "$REPO_ROOT" -type f \
         -path '*/studies/*' \
         \( -name '*.yml' -o -name '*.yaml' \) \
-        -print0
+        -print0 | LC_ALL=C sort -z
 )
 
 # Replace the previous report after successful extraction
