@@ -30,11 +30,11 @@ phenotype_synopsis: GmANR1 (Glyma08g06630) produces brown seed coat color
   (-)-epicatechin, a monomer used to build flavonoid proanthocyanidins.
 traits:
   - entity_name: Seed coat color
-  - entity: TO:0000190
+    entity: TO:0000190
   - entity_name: Flavonoid metabolic process
-  - entity: GO:0009812
+    entity: GO:0009812
   - entity_name: Anthocyanidin reductase activity
-  - entity: GO:0033729
+    entity: GO:0033729
 references:
   - citation: Kovinich, Saleem et al., 2012
     doi: 10.1021/jf2033939
@@ -59,7 +59,7 @@ phenotype_synopsis: An anthocyanidin reductase of undetermined significance that
   is found in many tissues.
 traits:
   - entity_name: Flavonoid metabolic process
-  - entity: GO:0009812
+    entity: GO:0009812
 references:
   - citation: Kovinich, Saleem et al., 2012
     doi: 10.1021/jf2033939
