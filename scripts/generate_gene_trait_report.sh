@@ -1,5 +1,47 @@
 #!/usr/bin/env bash
 
+# Script: generate_gene_trait_report.sh
+#
+# Purpose:
+#   Generate a tab-separated report of gene models and their associated
+#   trait ontology terms from all YAML files in the studies directories
+#   of the Gene Function Registry.
+#
+# Usage:
+#   From the root of the gene-function-registry repository, run:
+#
+#       ./scripts/generate_gene_trait_report.sh
+#
+# Requirements:
+#   - Bash
+#   - Mike Farah's yq (v4; tested with v4.54.3)
+#   - Standard command-line utilities, including find, sort, and awk
+#
+# Output:
+#   Stats/gene_trait_report.tsv
+#
+#   The report contains four tab-separated columns:
+#       Filename
+#       gene_model_full_id
+#       entity_name
+#       entity
+#
+# Report behavior:
+#   - Processes both .yml and .yaml files within studies directories.
+#   - Processes each document independently in multi-document YAML files.
+#   - Generates a separate row for each trait associated with a gene model.
+#   - Includes relation_name and relation pairs as separate rows in the
+#     entity_name and entity columns, respectively.
+#   - Retains missing ontology accessions as null values to facilitate
+#     identification of potential registry curation issues.
+#   - Processes files in a consistent, alphabetical path order to ensure
+#     reproducible output.
+#   - Replaces the existing report upon successful completion.
+#
+# The resulting report can be used to summarize gene-trait associations,
+# evaluate ontology term usage, and identify potential annotation or
+# formatting inconsistencies within the Gene Function Registry.
+
 set -euo pipefail
 
 # Determine the repository root relative to this script
