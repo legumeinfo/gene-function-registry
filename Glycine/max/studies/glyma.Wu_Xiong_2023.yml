@@ -1,0 +1,76 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNLP7a
+gene_symbol_long: NIN-LIKE PROTEIN 7a
+gene_model_pub_name: Glyma.09G137000
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G137000
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - Negative regulator of soybean nodulation located in the nucleus
+  - High concentration of nitrate increases gene activity, which signals to plant to reduce nodule formation
+  - Interacts with GmNIN1a through its PB1 domain
+  - Reduces the expression of GmNIN1a and GmENOD40-1, genes invovled in nodulation
+  - Function determined through RNAi, qRT-PCR, yeast-two hybrid assays, and BiFC.
+phenotype_synopsis:  overexpression results in reduced nodule number
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: root nodule number
+    entity: TO:0000900
+references:
+  - citation: Wu, Xiong et al., 2023
+    doi: 10.1016/j.cj.2023.03.016
+    pmid: 
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNIN1a
+gene_symbol_long: Nodule inception 1a
+gene_model_pub_name: 
+gene_model_full_id: 
+confidence: 4
+curators:
+  - Olivia Wall
+comments:
+  - Interacts with GmNLP7a through its PB1 domain
+  - Promotes rhizobial infection and nodule initiation, downregulated by NLP7a
+  - Transcriptional activator that regulates expression of other genes in nodule development, including ENOD40-1
+  - Function determined through qRT-PCR, overexpression, yeast-two hybrid, and BiFC
+phenotype_synopsis: increased GmNIN1a increases soybean nodulation and reduced GmNIN1a activity results in decreased nodule formation
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+references:
+  - citation: Wu, Xiong et al., 2023
+    doi: 10.1016/j.cj.2023.03.016
+    pmid: 
+  - citation: Wang, Sun et al., 2019
+    doi: 10.1016/j.molp.2019.06.002
+    pmid: 31201867
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmENOD40-1
+gene_symbol_long: Early nodulin 40-1
+gene_model_pub_name: 
+gene_model_full_id: 
+confidence: 4
+curators:
+  - Olivia Wall
+comments:
+  - downregulated by GmNLP7a, involved in early stages of nodule development
+  - expression induced by rhizobial infection
+  - expression regulated by NIN1a, a transcription factor that promotes nodulation
+  - function determined through qRT-PCR
+phenotype_synopsis: increased ENOD40-1 increases soybean nodulation and reduced ENOD40-1 activity results in decreased nodule formation
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+references:
+  - citation: Wu, Xiong et al., 2023
+    doi: 10.1016/j.cj.2023.03.016
+    pmid: 
+    
