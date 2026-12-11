@@ -1,0 +1,34 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmTT8b
+gene_symbol_long: TRANSPARENT TESTA 8b
+gene_model_pub_name: Glyma.10G026000
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.10G026000
+confidence: 5
+curators:
+  - David Payne
+comments:
+  - GmTT8b is categorized as a bHLH transcription factor homologous to the
+    Arabidopsis gene AtTT8, which regulates seed coat color by affecting the
+    expression of DFR, a flavonoid biosynthesis gene.
+  - The authors predicted GmTT8b to regulate seed coat color in soybean by
+    constructing a transcriptional regulatory network. Specifically, GmTT8b was
+    predicted to regulate the anthocyanin biosynthesis genes GmCHI04, GmF3H,
+    GmF3’H, GmDFR1/GmDFR2, and GmANS1/GmANS2.
+  - Overexpression of GmTT8b in Wm82 soybeans led to increased seed coat
+    pigmentation, although it resulted in patchy brown or grey coloration rather
+    than the black seed coat color that would be typical in G. soja.
+phenotype_synopsis: GmTT8b overexpression led to increased seed coat
+  pigmentation, likely by promoting the transcription of several genes involved
+  in various steps of anthocyanin biosynthesis.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+references:
+  - citation: Jiao, Wang et al., 2024
+    doi: 10.1186/s13059-024-03454-w
+    pmid: 39695844
+  - citation: Nesi, Debeaujon et al., 2000
+    doi: 10.1105/tpc.12.10.1863
+    pmid: 11041882
