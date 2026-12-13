@@ -1,20 +1,42 @@
 ---
 scientific_name: Glycine max
 gene_symbols:
-  - 
-gene_symbol_long: 
-gene_model_pub_name: 
-gene_model_full_id: 
+  - GmMAX2a
+gene_symbol_long: MORE AXILLARY GROWTH 2a
+gene_model_pub_name: Glyma.12G153600
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.12G153600
 confidence: 
 curators:
   - Olivia Wall
 comments:
-  - 
+  - gene model pub name was found in figure S2a of supplemental information.
+  -
 phenotype_synopsis: 
 traits:
   - entity_name: 
     entity: 
 references:
-  - citation: Wang, Wang et al., 2022
-    doi: 10.1016/j.cj.2021.03.019
+  - citation: Ahmad, Rehman et al., 2019
+    doi: 10.1111/tpj.14545
+    pmid:
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmD14a
+gene_symbol_long: DWARF 14a
+gene_model_pub_name: Glyma.17G35360
+gene_model_full_id: 
+confidence: 
+curators:
+  - Olivia Wall
+comments:
+  - gene model pub name was found in figure S2a of supplemental information.
+  -
+phenotype_synopsis: 
+traits:
+  - entity_name: 
+    entity: 
+references:
+  - citation: Ahmad, Rehman et al., 2019
+    doi: 10.1111/tpj.14545
     pmid:
