@@ -9,7 +9,7 @@ confidence:
 curators:
   - Olivia Wall
 comments:
-  - gene model pub name was found in figure S2a of supplemental information.
+  - gene model pub name was found in figure S2 a) of supplemental information.
   -
 phenotype_synopsis: 
 traits:
@@ -30,7 +30,29 @@ confidence:
 curators:
   - Olivia Wall
 comments:
-  - gene model pub name was found in figure S2a of supplemental information.
+  - gene model pub name was found in figure S2 a) of supplemental information.
+  -
+phenotype_synopsis: 
+traits:
+  - entity_name: 
+    entity: 
+references:
+  - citation: Ahmad, Rehman et al., 2019
+    doi: 10.1111/tpj.14545
+    pmid:
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmKAIa
+gene_symbol_long: KARRIKIN INSENSITIVE a
+gene_model_pub_name: Glyma.05G102800
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.05G102800
+confidence: 
+curators:
+  - Olivia Wall
+comments:
+  - gene model pub name was found in figure S8 d) of supplemental information.
   -
 phenotype_synopsis: 
 traits:
