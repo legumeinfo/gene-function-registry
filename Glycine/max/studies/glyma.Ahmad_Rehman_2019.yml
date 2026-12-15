@@ -5,20 +5,25 @@ gene_symbols:
 gene_symbol_long: MORE AXILLARY GROWTH 2a
 gene_model_pub_name: Glyma.12G153600
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.12G153600
-confidence: 
+confidence: 5
 curators:
   - Olivia Wall
 comments:
-  - gene model pub name was found in figure S2 a) of supplemental information.
-  -
-phenotype_synopsis: 
+  - Gene model pub name was found in figure S2 a) of supplemental information.
+  - Strigolactone (SL) and karrikin (KAR) pathway signaling gene activated by rhizobia infection
+  - Physically interacts with D14 and KAI receptors to form a SCF ubiquitin ligase complex to activate D53/SMAX1 degradation
+  - Degradation of D53 and SMAX1 repressors result in SL/KAR signaling to proceed
+  - Function determined using RNAi, BiFC, and qRT-PCR assays
+phenotype_synopsis: Overexpression results in increased root hair number and root hair length
 traits:
-  - entity_name: 
-    entity: 
+  - entity_name: root nodule number
+    entity: TO:0000900
+  - entity_name: root hair length
+    entity: TO:0002665
 references:
   - citation: Ahmad, Rehman et al., 2019
     doi: 10.1111/tpj.14545
-    pmid:
+    pmid: 31559658
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -39,7 +44,7 @@ traits:
 references:
   - citation: Ahmad, Rehman et al., 2019
     doi: 10.1111/tpj.14545
-    pmid:
+    pmid: 31559658
 
 ---
 scientific_name: Glycine max
@@ -61,4 +66,4 @@ traits:
 references:
   - citation: Ahmad, Rehman et al., 2019
     doi: 10.1111/tpj.14545
-    pmid:
+    pmid: 31559658
