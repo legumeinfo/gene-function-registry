@@ -9,12 +9,15 @@ confidence: 5
 curators:
   - Olivia Wall
 comments:
-  - Gene model pub name was found in figure S2 a) of supplemental information.
-  - Strigolactone (SL) and karrikin (KAR) pathway signaling gene activated by rhizobia infection
-  - Physically interacts with D14 and KAI receptors to form a SCF ubiquitin ligase complex to activate D53/SMAX1 degradation
+  - Gene model pub name was found in figure S2 of supplemental information.
+  - Strigolactone (SL) and karrikin (KAR) pathway signaling gene activated by
+    rhizobia infection
+  - Physically interacts with D14 and KAI receptors to form a SCF ubiquitin
+    ligase complex to activate D53/SMAX1 degradation
   - Degradation of D53 and SMAX1 repressors result in SL/KAR signaling to proceed
   - Function determined using RNAi, BiFC, and qRT-PCR assays
-phenotype_synopsis: Overexpression results in increased root hair number and root hair length
+phenotype_synopsis: Overexpression results in increased root hair number, root
+  hair length, and nodulation
 traits:
   - entity_name: root nodule number
     entity: TO:0000900
@@ -24,23 +27,29 @@ references:
   - citation: Ahmad, Rehman et al., 2019
     doi: 10.1111/tpj.14545
     pmid: 31559658
+
 ---
 scientific_name: Glycine max
 gene_symbols:
   - GmD14a
 gene_symbol_long: DWARF 14a
-gene_model_pub_name: Glyma.17G35360
-gene_model_full_id: 
-confidence: 
+gene_model_pub_name: Glyma.17G235300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G235300
+confidence: 5
 curators:
   - Olivia Wall
 comments:
-  - gene model pub name was found in figure S2 a) of supplemental information.
-  -
-phenotype_synopsis: 
+  - Gene model pub name was found in figure S8 of supplemental information.
+  - SL receptor, interacts with MAX2a
+  - Contributes to nodulation through SL signaling pathway
+  - Function determined through qRT-PCR, RNAi, and BiFC assays
+phenotype_synopsis: Overexpression results in increased root hair number, root
+  hair length, and nodulation
 traits:
-  - entity_name: 
-    entity: 
+  - entity_name: root nodule number
+    entity: TO:0000900
+  - entity_name: root hair length
+    entity: TO:0002665
 references:
   - citation: Ahmad, Rehman et al., 2019
     doi: 10.1111/tpj.14545
@@ -53,16 +62,102 @@ gene_symbols:
 gene_symbol_long: KARRIKIN INSENSITIVE a
 gene_model_pub_name: Glyma.05G102800
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.05G102800
-confidence: 
+confidence: 5
 curators:
   - Olivia Wall
 comments:
-  - gene model pub name was found in figure S8 d) of supplemental information.
-  -
-phenotype_synopsis: 
+  - Gene model pub name was found in figure S8 of supplemental information.
+  - KAR receptor, interacts with MAX2a
+  - Contributes to nodulation through KAR signaling pathway
+  - Function determined through qRT-PCR, RNAi, and BiFC assays
+phenotype_synopsis: Overexpression results in increased root hair number, root
+  hair length, and nodulation
 traits:
-  - entity_name: 
-    entity: 
+  - entity_name: root nodule number
+    entity: TO:0000900
+  - entity_name: root hair length
+    entity: TO:0002665
+references:
+  - citation: Ahmad, Rehman et al., 2019
+    doi: 10.1111/tpj.14545
+    pmid: 31559658
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmSMAX1a
+gene_symbol_long: SUPPRESSOR OF MAX2 1a
+gene_model_pub_name: Glyma.17G067700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G067700
+confidence: 4
+curators:
+  - Olivia Wall
+comments:
+  - Gene model pub name was found in figure S8 of supplemental information.
+  - Negative regulator of the KAR signaling pathway
+  - Targeted for ubiquitination and degradation by the GmKAI–GmMAX2a–SCF complex
+  - Function determined through qRT-PCR and compared expression in GmMAX2a-OE
+    and GmMAX2a-KD soybean hairy roots
+phenotype_synopsis: reduces nodulation and root development
+traits:
+  - entity_name: root nodule number
+    entity: TO:0000900
+  - entity_name: root hair length
+    entity: TO:0002665
+references:
+  - citation: Ahmad, Rehman et al., 2019
+    doi: 10.1111/tpj.14545
+    pmid: 31559658
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmSMAX1b
+gene_symbol_long: SUPPRESSOR OF MAX2 1b
+gene_model_pub_name: Glyma.13G092700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.13G092700
+confidence: 4
+curators:
+  - Olivia Wall
+comments:
+  - Gene model pub name was found in figure S8 of supplemental information.
+  - Negative regulator of the KAR signaling pathway
+  - Targeted for ubiquitination and degradation by the GmKAI–GmMAX2a–SCF complex
+  - Function determined through qRT-PCR and compared expression in GmMAX2a-OE
+    and GmMAX2a-KD soybean hairy roots
+phenotype_synopsis: reduces nodulation and root development
+traits:
+  - entity_name: root nodule number
+    entity: TO:0000900
+  - entity_name: root hair length
+    entity: TO:0002665
+references:
+  - citation: Ahmad, Rehman et al., 2019
+    doi: 10.1111/tpj.14545
+    pmid: 31559658
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmD53a
+gene_symbol_long: DWARF 53a
+gene_model_pub_name: Glyma.11G230700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G230700
+confidence: 4
+curators:
+  - Olivia Wall
+comments:
+  - Gene model pub name was found in figure S8 of supplemental information.
+  - Negative regulator of the SL signaling pathway
+  - Targeted for ubiquitination and degradation by the GmD14–GmMAX2a–SCF complex
+  - Function determined through qRT-PCR and comparing expression in GmMAX2a-OE
+    and GmMAX2a-KD in soybean roots
+phenotype_synopsis: reduces nodulation and root development
+traits:
+  - entity_name: root nodule number
+    entity: TO:0000900
+  - entity_name: root hair length
+    entity: TO:0002665
 references:
   - citation: Ahmad, Rehman et al., 2019
     doi: 10.1111/tpj.14545
