@@ -3,17 +3,21 @@ scientific_name: Glycine max
 gene_symbols:
   - GmJAZ3
 gene_symbol_long: JASMONATE-ZIM DOMAIN 3
-gene_model_pub_name: 
-gene_model_full_id: 
+gene_model_pub_name: Glyma.09G123600
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G123600
 confidence: 
 curators:
   - Olivia Wall
 comments:
-  -  # Use if needed
-phenotype_synopsis:  # REQUIRED - Brief free-text phenotype description, e.g. "Seed raffinose concentration" or "photoperiod insensitivity to short day conditions"
-traits:  # REQUIRED - at least one "entity" ontology accession; other ontology types are optional.
-  - entity_name: flowering time trait  # Short descriptive name of the ontology accession
-    entity: TO:0002616  # Prefer terms from the Plant Trait Ontology, https://www.ebi.ac.uk/ols/ontologies/to or browser.planteome.org
+  - Positive regulator of seed size and weight in the jasmonic acid (JA) signaling pathway
+  - Interacts with GmRR18a and GmMYC2a, inhibiting their ability to activate GmCKX genes
+  - 
+phenotype_synopsis: Increases seed size and weight
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
 references:
   - citation: Hu, Liu et al., 2023
     doi: 10.1111/jipb.13494
