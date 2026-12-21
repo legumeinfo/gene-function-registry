@@ -1,0 +1,38 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmMADS17
+gene_symbol_long: MADS-box transcription factor 17
+gene_model_pub_name: Glyma.10G240900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.10G240900
+confidence: 5
+curators:
+  - Molly Hardacre
+comments:
+  - GmMADS17 is a MADS-box transcription factor identified as a promoter of
+    flowering time in soybean through transcriptome analysis of recombinant
+    inbred lines with contrasting flowering phenotypes
+  - Overexpression of GmMADS17 accelerates flowering and maturation, while
+    CRISPR/Cas9-mediated knockout delays flowering, confirming its positive
+    regulatory role in soybean flowering
+  - GmMADS17 localizes exclusively to the nucleus and belongs to the AGL6
+    subfamily of MIKC-type MADS-box proteins, showing high conservation in the
+    MADS-box and K domains
+  - GmMADS17 physically interacts with three GmAP1 proteins (GmAP1a, GmAP1c, and
+    GmAP1d) suggesting it functions through these floral meristem regulators
+  - Population genetic analyses revealed strong selection at the GmMADS17 locus
+    during soybean domestication, with the Hap2 allele associated with early
+    flowering becoming nearly fixed in cultivated varieties, facilitating
+    adaptation to diverse environments
+phenotype_synopsis: GmMADS17 promotes early flowering and maturation in soybean,
+  with overexpression leading to accelerated reproductive development and
+  loss-of-function mutations causing delayed flowering and maturation
+traits:
+  - entity_name: flowering time trait
+    entity: TO:0002616
+  - entity_name: flowering development trait
+    entity: TO:0000622
+references:
+  - citation: Liu, Wang, Xu et al., 2026
+    doi: 10.1186/s12870-026-09476-9
+    pmid: 42432503
