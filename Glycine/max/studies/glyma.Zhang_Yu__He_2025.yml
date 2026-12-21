@@ -34,6 +34,6 @@ traits:
   - entity_name: salkali sensitivity
     entity: TO:0000481
 references:
-  - citation: Zhang, Yu et al., 2025
+  - citation: Zhang, Yu, He et al., 2025
     doi: 10.1007/s00122-025-04982-0
     pmid: 40906041
