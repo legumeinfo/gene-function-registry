@@ -4,7 +4,7 @@ gene_symbols:
   - GsPRX9
 gene_symbol_long: Peroxidase 9
 gene_model_pub_name: Glyma.14g070800
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.14G070800
+gene_model_full_id: glyso.PI483463.gnm1.ann1.GlysoPI483463.14G062700
 confidence: 3
 curators:
   - Molly Hardacre
