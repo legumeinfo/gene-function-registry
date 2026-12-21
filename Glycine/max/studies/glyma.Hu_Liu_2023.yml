@@ -5,14 +5,87 @@ gene_symbols:
 gene_symbol_long: JASMONATE-ZIM DOMAIN 3
 gene_model_pub_name: Glyma.09G123600
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G123600
-confidence: 
+confidence: 5
 curators:
   - Olivia Wall
 comments:
   - Positive regulator of seed size and weight in the jasmonic acid (JA) signaling pathway
   - Interacts with GmRR18a and GmMYC2a, inhibiting their ability to activate GmCKX genes
-  - 
+  - larger seed size and weight due to increased cell proliferation
+  - function determined through CRISPR/Cas9 knockout strains, overexpression, and qRT-PCR
 phenotype_synopsis: Increases seed size and weight
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
+references:
+  - citation: Hu, Liu et al., 2023
+    doi: 10.1111/jipb.13494
+    pmid: 37066995
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmRR18a
+gene_symbol_long: RESPONSE REGULATOR 18a
+gene_model_pub_name: Glyma.04G062500
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G062500
+confidence: 4
+curators:
+  - Olivia Wall
+comments:
+  - transcriptional regulator that activates cytokinin oxidase gene expression (specifically GmCKX3-4)
+  - binds to the promoter of GmMYC2a and activates gene expression
+  - interacts with JAZ3 which inhibits it's transcriptional activation activity
+  - function determined through yeast two-hybrid, co-immunoprecipitation, BiFC, and dual luciferase assays
+phenotype_synopsis: Increases seed size and weight
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
+references:
+  - citation: Hu, Liu et al., 2023
+    doi: 10.1111/jipb.13494
+    pmid: 37066995
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmMYC2a
+gene_symbol_long: 
+gene_model_pub_name: Glyma.01G096600
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G096600
+confidence: 
+curators:
+  - Olivia Wall
+comments:
+  -
+phenotype_synopsis: 
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
+references:
+  - citation: Hu, Liu et al., 2023
+    doi: 10.1111/jipb.13494
+    pmid: 37066995
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmCKX3-4
+gene_symbol_long: 
+gene_model_pub_name: Glyma.17G054500
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G054500
+confidence: 
+curators:
+  - Olivia Wall
+comments:
+  -
+phenotype_synopsis: 
 traits:
   - entity_name: seed size
     entity: TO:0000391
