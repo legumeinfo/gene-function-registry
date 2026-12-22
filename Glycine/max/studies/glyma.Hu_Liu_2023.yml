@@ -9,10 +9,13 @@ confidence: 5
 curators:
   - Olivia Wall
 comments:
-  - Positive regulator of seed size and weight in the jasmonic acid (JA) signaling pathway
-  - Interacts with GmRR18a and GmMYC2a, inhibiting their ability to activate GmCKX genes
+  - Positive regulator of seed size and weight in the jasmonic acid (JA)
+    signaling pathway
+  - Interacts with GmRR18a and GmMYC2a, inhibiting their ability to activate
+    GmCKX genes
   - larger seed size and weight due to increased cell proliferation
-  - function determined through CRISPR/Cas9 knockout strains, overexpression, and qRT-PCR
+  - function determined through CRISPR/Cas9 knockout strains, overexpression,
+    and qRT-PCR
 phenotype_synopsis: Increases seed size and weight
 traits:
   - entity_name: seed size
@@ -35,11 +38,13 @@ confidence: 4
 curators:
   - Olivia Wall
 comments:
-  - transcriptional regulator that activates cytokinin oxidase gene expression (specifically GmCKX3-4)
+  - transcriptional regulator that activates cytokinin oxidase gene expression
+    (specifically GmCKX3-4)
   - binds to the promoter of GmMYC2a and activates gene expression
   - interacts with JAZ3 which inhibits it's transcriptional activation activity
-  - function determined through yeast two-hybrid, co-immunoprecipitation, BiFC, and dual luciferase assays
-phenotype_synopsis: Increases seed size and weight
+  - function determined through yeast two-hybrid, co-immunoprecipitation, BiFC,
+    and dual luciferase assays
+phenotype_synopsis: decreases seed size and weight
 traits:
   - entity_name: seed size
     entity: TO:0000391
@@ -54,15 +59,21 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmMYC2a
-gene_symbol_long: 
+gene_symbol_long: myelocytomatosis 2a
 gene_model_pub_name: Glyma.01G096600
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G096600
-confidence: 
+confidence: 4
 curators:
   - Olivia Wall
 comments:
-  -
-phenotype_synopsis: 
+  - transcription factor involved in jasmonic acid signaling pathway
+  - expression is activated by RR18a and interacts with JAZ3 to suppress its
+    transcriptional activation activity
+  - activates GmCKX3-4 promoter activity and enhances its gene expression in
+    soybean
+  - function determined through yeast two-hybrid, co-immunoprecipitation, BiFC,
+    and dual luciferase assays
+phenotype_synopsis: decreases seed size and weight
 traits:
   - entity_name: seed size
     entity: TO:0000391
@@ -77,15 +88,19 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmCKX3-4
-gene_symbol_long: 
+gene_symbol_long: CYTOKININ OXIDASE 3-4
 gene_model_pub_name: Glyma.17G054500
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G054500
-confidence: 
+confidence: 4
 curators:
   - Olivia Wall
 comments:
-  -
-phenotype_synopsis: 
+  - Encode cytokinin oxidase enzymes to break down cytokinin
+  - in JAZ3 overexpression in soybean, expression of CKX3-4 was largely inhibited
+  - reduced expression of CKXs leads to larger seeds or higher yield traits
+  - function determined through qRT-PCR, overexpression experiments, and
+    promoter luciferase assays
+phenotype_synopsis: decreases seed size and weight
 traits:
   - entity_name: seed size
     entity: TO:0000391
