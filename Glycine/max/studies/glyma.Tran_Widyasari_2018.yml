@@ -79,7 +79,7 @@ phenotype_synopsis: Glyma.14G204700, based on soybean gene expression, gene
 traits:
   - entity_name: viral disease response trait
     entity: TO:0000148
-  - enitity_name: defense response to virus
+  - entity_name: defense response to virus
     entity: GO:0051607
   - entity_name: soybean mosaic virus disease
     entity: PSO:0002065
