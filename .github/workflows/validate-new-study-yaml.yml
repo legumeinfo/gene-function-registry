@@ -1,0 +1,49 @@
+name: Validate new study YAML
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-new-study-yaml:
+    name: Validate new study YAML
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate newly added study YAML files
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+
+          git diff --name-only --diff-filter=AR -z "$PR_BASE_SHA...$PR_HEAD_SHA" > "$RUNNER_TEMP/added-files"
+
+          study_files=()
+          while IFS= read -r -d '' file; do
+            if [[ "$file" =~ ^[^/]+/[^/]+/studies/[^/]+\.ya?ml$ ]]; then
+              study_files+=("$file")
+            fi
+          done < "$RUNNER_TEMP/added-files"
+
+          if (( ${#study_files[@]} == 0 )); then
+            echo "No new study YAML files to validate."
+            exit 0
+          fi
+
+          npm install --global ajv-cli@5.0.0
+          curl --fail --location --silent --show-error \
+            https://github.com/mikefarah/yq/releases/download/v4.44.3/yq_linux_amd64 \
+            --output "$RUNNER_TEMP/yq"
+          chmod +x "$RUNNER_TEMP/yq"
+          export PATH="$RUNNER_TEMP:$PATH"
+
+          for file in "${study_files[@]}"; do
+            bash scripts/validate_gfr.sh "$file"
+          done

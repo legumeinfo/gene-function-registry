@@ -41,6 +41,7 @@ Because the curation process for this type of data involves close reading and re
  Usage: ./scripts/validate_gfr.sh <path_to_yaml_file>
  Example: ./scripts/validate_gfr.sh Pisum/sativum/studies/pissa.Feng_Chen_2024.yml
 ```
+New YAML files added to a `Genus/species/studies/` directory are also validated automatically in pull requests targeting `main`.
 
 After review and revision if needed, new gene records (as yaml documents) will be added to the appropriate gensp.traits.yml file in the Data Store. Draft curation work will go into the <a href="https://github.com/legumeinfo/gene-function-registry" target="_blank">gene-function-registry</a> repository, and then go into the Data Store file system -- and from there, into the <a href="https://github.com/legumeinfo/datastore-metadata" target="_blank">datastore-metadata</a> repository.
 
