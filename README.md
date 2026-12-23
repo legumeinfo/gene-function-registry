@@ -47,7 +47,7 @@ After review and revision if needed, new gene records (as yaml documents) will b
 Protocols for the curation process will be maintained at the <a href="https://github.com/legumeinfo/datastore-specifications" target="_blank">datastore-specifications</a> repository -- specifically, in <a href="https://github.com/legumeinfo/datastore-specifications/tree/main/PROTOCOLS/gene_functions" target="_blank">PROTOCOLS/gene_functions</a>. The other relevant working document is the <a href="https://docs.google.com/spreadsheets/d/1hjBq1RSRtmjMVbzEEuKSQ1ArI8ydmVFBBkiA9ymWDrg/edit" target="_blank">tracking spreadsheet</a>., where we'll note who is working on what manuscripts, and their status. 
 
 ## Content of the ***gensp.traits.yml*** file
-There are ten top-level keys - four of which contain an array of key-value pairs. Note that if a value is not available for a (non-required) key, the key should simply be omitted (i.e. don't include the key without a value or with a blank or null in the value field).
+There are twelve top-level keys, of which ten are required; `classical_locus` and `comments` are optional. Required keys must be present even when their value is an empty array. The `validate_gfr.sh` script also checks that the number of YAML document markers (`---`) matches the number of `gene_model_pub_name` entries in the file.
 
 ```
 ---
@@ -89,9 +89,9 @@ The **scientific_name** block is required. It holds the genus and species epithe
 
 The **classical_locus** block is optional. It holds the name of a locus that has been defined in literature about this species, typically naming a mapped phenotype. For example, in soybean, the "E2" locus is one of several named "earliness" loci. In pea, the "I" locus was used by Mendel to name the yellow-or-green seed-color locus ("I" indicating  yellow and "i" indicating green). This block holds a single value.
 
-The ***gene_symbols*** block is optional. It holds the name of a locus as described in literature about a mapped trait. This block may hold multiple values, since it is not uncommon for different publications to use different locus names. The first listed name will be considered "preferred."
+The ***gene_symbols*** block is required. It holds the name of a locus as described in literature about a mapped trait. This block may hold multiple values, since it is not uncommon for different publications to use different locus names. The first listed name will be considered "preferred."
 
-The ***gene_symbol_long*** block is optional. It holds the "spelled out" or descriptive name of the gene symbol.
+The ***gene_symbol_long*** block is required. It holds the "spelled out" or descriptive name of the gene symbol.
 
 The ***gene_model_pub_names*** block is required. It holds the name of a gene as identified in the first citation from the "references" section. This gene name may be from any annotation. It will typically be "bare," without indication of assembly or annotation versions.
 

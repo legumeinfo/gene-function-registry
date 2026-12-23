@@ -122,7 +122,8 @@
         }
       }
   },
-  "required": [ "scientific_name", "gene_symbols", "gene_model_pub_name", "gene_model_full_id", 
-                "confidence", "phenotype_synopsis", "traits", "references" ],
+  "required": [ "confidence", "curators", "gene_model_full_id",
+                "gene_model_pub_name", "gene_symbol_long", "gene_symbols",
+                "phenotype_synopsis", "references", "scientific_name", "traits" ],
   "additionalProperties": false
 }

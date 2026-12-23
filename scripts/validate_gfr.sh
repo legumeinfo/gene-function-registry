@@ -53,8 +53,18 @@ if [ $? -ne 0 ]; then
     exit 1
 fi
 
+NUM_DOC_MARKERS=$(awk '/^---/ { count++ } END { print count+0 }' "$YML_FILE")
+NUM_GENE_MODEL_PUB_NAMES=$(yq eval-all 'select(has("gene_model_pub_name")) | "record"' "$YML_FILE" | wc -l)
+if [ "$NUM_DOC_MARKERS" -ne "$NUM_GENE_MODEL_PUB_NAMES" ]; then
+    echo "Error: Found $NUM_DOC_MARKERS YAML document markers but $NUM_GENE_MODEL_PUB_NAMES gene_model_pub_name entries in $YML_FILE."
+    FILE_HAS_ERRORS=true
+fi
+
 if [ "$NUM_DOCS" -eq 0 ]; then
     echo "Warning: No YAML documents found in $YML_FILE. Nothing to validate."
+    if [ "$FILE_HAS_ERRORS" = true ]; then
+        exit 1
+    fi
     exit 0
 fi
 
