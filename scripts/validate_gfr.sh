@@ -54,9 +54,14 @@ if [ $? -ne 0 ]; then
 fi
 
 NUM_DOC_MARKERS=$(awk '/^---/ { count++ } END { print count+0 }' "$YML_FILE")
-NUM_GENE_MODEL_PUB_NAMES=$(yq eval-all 'select(has("gene_model_pub_name")) | "record"' "$YML_FILE" | wc -l)
+NUM_GENE_MODEL_PUB_NAMES=$(awk '/^gene_model_pub_name[[:space:]]*:/ { count++ } END { print count+0 }' "$YML_FILE")
 if [ "$NUM_DOC_MARKERS" -ne "$NUM_GENE_MODEL_PUB_NAMES" ]; then
-    echo "Error: Found $NUM_DOC_MARKERS YAML document markers but $NUM_GENE_MODEL_PUB_NAMES gene_model_pub_name entries in $YML_FILE."
+    if [ "$NUM_DOC_MARKERS" -lt "$NUM_GENE_MODEL_PUB_NAMES" ]; then
+        echo "Error: Missing YAML document signifier ('---') before one or more records in $YML_FILE."
+        echo "Found $NUM_DOC_MARKERS document signifier(s) for $NUM_GENE_MODEL_PUB_NAMES gene_model_pub_name entries; add '---' on its own line at the start of each document."
+    else
+        echo "Error: Found $NUM_DOC_MARKERS YAML document signifiers but only $NUM_GENE_MODEL_PUB_NAMES gene_model_pub_name entries in $YML_FILE."
+    fi
     FILE_HAS_ERRORS=true
 fi
 
