@@ -2,6 +2,7 @@
 scientific_name: Glycine max
 gene_symbols:
   - GmVSPβ
+gene_symbol_long: Glycine max Vegetative Storage Protein beta
 gene_model_pub_name: Glyma08g21410
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.08G200100
 confidence: 3
@@ -21,6 +22,7 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmN:IFR
+gene_symbol_long: Glycine max Nodule Isoflavone Reductase
 gene_model_pub_name: Glyma01g37810
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G172600
 confidence: 3

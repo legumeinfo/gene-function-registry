@@ -97,6 +97,7 @@ scientific_name: Pisum sativum
 classical_locus: A
 gene_symbols:
   - PsbHLH
+gene_symbol_long: basic helix-loop-helix
 gene_model_pub_name: Psat06G0169800
 gene_model_full_id: pissa.Cameor.gnm1.ann1.Psat6g060480
 confidence: 5
@@ -140,6 +141,7 @@ scientific_name: Pisum sativum
 classical_locus: P
 gene_symbols:
   - PsCLE41
+gene_symbol_long: CLAVATA3/EMBRYO SURROUNDING REGION-related 41
 gene_model_pub_name: Psat01G0420500
 gene_model_full_id: pissa.Cameor.gnm1.ann1.Psat1g151160
 confidence: 5

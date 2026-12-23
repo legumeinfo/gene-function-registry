@@ -3,48 +3,58 @@ scientific_name: Glycine max
 classical_locus: D1
 gene_symbols:
   - GmD1
+  - GmSGR
+gene_symbol_long: STAY-GREEN
 gene_model_pub_name: Glyma01g42390
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G214600
 confidence: 5
 curators:
   - William Hardison
-phenotype_synopsis: chlorophyll retention in mature tissues
+  - Steven Cannon
+  - AI Curation Assistant
+comments:
+  - D1 is a paralogous nuclear gene homologous to STAY-GREEN (SGR) genes.
+  - Involved in chlorophyll degradation and early stages of tissue senescence.
+  - Double-recessive mutant d1d1d2d2 results in a stay-green phenotype with chlorophyll retention.
+phenotype_synopsis: The d1d1d2d2 double-recessive mutant exhibits a 'stay-green' phenotype characterized by chlorophyll retention and suppressed chlorophyll degradation and programmed cell death during senescence.
 traits:
+  - entity_name: stay green trait
+    entity: TO:0002712
   - entity_name: negative regulation of chlorophyll catabolic process
     entity: GO:1903647
-
+  - entity_name: gerontoplast
+    entity: GO:0034400
 references:
   - citation: Fang, Li et al., 2014
     doi: 10.1111/tpj.12419
     pmid: 24372721
-  - citation: Schmutz, Cannon et al., 2010
-    doi: 10.1038/nature08670
-    pmid: 20075913
-  - citation: Chao, Liu et al., 1995
-    doi: 10.1104/pp.107.1.253
-    pmid: 12228359
-
 ---
 scientific_name: Glycine max
 classical_locus: D2
 gene_symbols:
   - GmD2
+  - GmSGR
+gene_symbol_long: STAY-GREEN
 gene_model_pub_name: Glyma11g02980
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G027400
-confidence: 4
+confidence: 5
 curators:
   - William Hardison
-phenotype_synopsis: chlorophyll retention in mature tissues
+  - Steven Cannon
+  - AI Curation Assistant
+comments:
+  - D2 is a paralogous nuclear gene homologous to STAY-GREEN (SGR) genes, duplicated via the most recent WGD in soybean.
+  - The d2 mutation is caused by the insertion of a long terminal repeat retrotransposon, GmD2IN.
+  - Works redundantly with D1 to regulate chlorophyll degradation during early tissue senescence.
+phenotype_synopsis: Mutation in D2 combined with d1 results in a 'stay-green' phenotype with failure of normal chlorophyll degradation in older tissues.
 traits:
+  - entity_name: stay green trait
+    entity: TO:0002712
   - entity_name: negative regulation of chlorophyll catabolic process
     entity: GO:1903647
+  - entity_name: gerontoplast
+    entity: GO:0034400
 references:
   - citation: Fang, Li et al., 2014
     doi: 10.1111/tpj.12419
     pmid: 24372721
-  - citation: Schmutz, Cannon et al., 2010
-    doi: 10.1038/nature08670
-    pmid: 20075913
-  - citation: Chao, Liu et al., 1995
-    doi: 10.1104/pp.107.1.253
-    pmid: 12228359

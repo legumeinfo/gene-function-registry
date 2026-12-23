@@ -2,6 +2,7 @@
 scientific_name: Vicia faba
 gene_symbols:
   - VfCYP78A
+gene_symbol_long: Cytochrome P450, family 78, subfamily A
 gene_model_pub_name: Vfaba.Hedin2.R1.4g051440
 gene_model_full_id: vicfa.Hedin2.gnm1.ann1.4g051440
 confidence: 4
