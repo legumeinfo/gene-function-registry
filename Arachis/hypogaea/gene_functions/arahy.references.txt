@@ -685,7 +685,7 @@ PMID- 38378864
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20240315
-LR  - 20261010
+LR  - 20261124
 IS  - 1546-1718 (Electronic)
 IS  - 1061-4036 (Linking)
 VI  - 56
@@ -814,6 +814,7 @@ LA  - eng
 GR  - 32172051/National Natural Science Foundation of China (National Science 
       Foundation of China)/
 PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
 DEP - 20240220
 PL  - United States
 TA  - Nat Genet

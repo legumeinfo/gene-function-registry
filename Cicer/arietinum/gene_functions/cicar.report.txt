@@ -1,11 +1,11 @@
 
-Status for Cicer arietinum (cicar) as of 2026-11-12:
+Status for Cicer arietinum (cicar) as of 2026-12-22:
 
 Count  gene_symbols; Summary for cicar
   --------------------------------------------------
    1	CaFTa1
    1	CaFTc
-   1	KNOTTED1-like (KNOX)
+   1	CaKNOX
 Total for gene_symbols: 3
   --------------------------------------------------
 
@@ -21,7 +21,7 @@ Count  Primary symbol   gene_model_full_id ; Summary for cicar
   --------------------------------------------------
    1	CaFTa1	cicar.CDCFrontier.gnm3.ann1.Ca3g148300
    1	CaFTc	cicar.CDCFrontier.gnm3.ann1.Ca3g147900
-   1	KNOTTED1-like (KNOX)	cicar.CDCFrontier.gnm2.ann1.Ca_24443.1
+   1	CaKNOX	cicar.CDCFrontier.gnm2.ann1.Ca_24443.1
 Total for Primary symbol: 3
   --------------------------------------------------
 
