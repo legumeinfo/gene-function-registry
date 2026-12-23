@@ -25476,4 +25476,1808 @@ MH  - Nucleocytoplasmic Transport Proteins/genetics/*metabolism
 MH  - Phosphorylation
 MH  - Plant Growth Regulators/pharmacology
 MH  - Plant Proteins/genetics/*metabolism
-MH  - Root Nodules, Plant/genetics/*growth & dev
+MH  - Root Nodules, Plant/genetics/*growth & development/metabolism
+MH  - Signal Transduction
+MH  - Glycine max/drug effects/genetics/*growth & development/metabolism
+MH  - Triazoles/pharmacology
+PMC - PMC5955893
+COIS- The authors declare no competing interests.
+EDAT- 2018/05/18 06:00
+MHDA- 2019/10/24 06:00
+PMCR- 2018/05/16
+CRDT- 2018/05/18 06:00
+PHST- 2017/11/30 00:00 [received]
+PHST- 2018/04/05 00:00 [accepted]
+PHST- 2018/05/18 06:00 [entrez]
+PHST- 2018/05/18 06:00 [pubmed]
+PHST- 2019/10/24 06:00 [medline]
+PHST- 2018/05/16 00:00 [pmc-release]
+AID - 10.1038/s41598-018-25910-x [pii]
+AID - 25910 [pii]
+AID - 10.1038/s41598-018-25910-x [doi]
+PST - epublish
+SO  - Sci Rep. 2018 May 16;8(1):7614. doi: 10.1038/s41598-018-25910-x.
+
+
+##### PUB RECORD #####
+## 10.1016/j.stress.2026.101386  null  Yang, Chen et al., 2026  WARNING Citation not reported, given DOI only. Title: Overexpression of GmEXLB1, an expansin-like B Gene, enhances salt tolerance in soybean (Glycine max) ##
+## Skipping retrieval of this record because there is no pubmed ID ##
+
+##### PUB RECORD #####
+## 10.1016/j.xplc.2025.101678  41408752  Yang, Ding et al., 2025  Yang YL, Ding XY, Chen SY, Chang S, Yang WC, Li HJ. Knockout of a cytokinin oxidase/dehydrogenase boosts soybean yield. Plant Commun. 2026 Apr 13;7(4):101678. doi: 10.1016/j.xplc.2025.101678. Epub 2025 Dec 16. PMID: 41408752; PMCID: PMC13084079. ##
+
+PMID- 41408752
+OWN - NLM
+STAT- In-Process
+LR  - 20260813
+IS  - 2590-3462 (Electronic)
+IS  - 2590-3462 (Linking)
+VI  - 7
+IP  - 4
+DP  - 2026 Apr 13
+TI  - Knockout of a cytokinin oxidase/dehydrogenase boosts soybean yield.
+PG  - 101678
+LID - S2590-3462(25)00440-7 [pii]
+LID - 10.1016/j.xplc.2025.101678 [doi]
+LID - 101678
+FAU - Yang, Yi-Lin
+AU  - Yang YL
+AD  - Institute of Genetics and Developmental Biology, Chinese Academy of Sciences, 
+      Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, 
+      China.
+FAU - Ding, Xiao-Yang
+AU  - Ding XY
+AD  - Soybean Research Institute, Jilin Academy of Agricultural Sciences (Northeast 
+      Agricultural Research Center of China), Changchun 130033, China.
+FAU - Chen, Shu-Yan
+AU  - Chen SY
+AD  - State Key Laboratory of Seed Innovation, Institute of Genetics and Developmental 
+      Biology, Chinese Academy of Sciences, Beijing 100101, China.
+FAU - Chang, Shu
+AU  - Chang S
+AD  - State Key Laboratory of Seed Innovation, Institute of Genetics and Developmental 
+      Biology, Chinese Academy of Sciences, Beijing 100101, China.
+FAU - Yang, Wei-Cai
+AU  - Yang WC
+AD  - Institute of Genetics and Developmental Biology, Chinese Academy of Sciences, 
+      Beijing 100101, China; Yazhouwan National Laboratory, Sanya 572024, China. 
+      Electronic address: wcyang@genetics.ac.cn.
+FAU - Li, Hong-Ju
+AU  - Li HJ
+AD  - State Key Laboratory of Seed Innovation, Institute of Genetics and Developmental 
+      Biology, Chinese Academy of Sciences, Beijing 100101, China; University of 
+      Chinese Academy of Sciences, Beijing 100049, China. Electronic address: 
+      hjli@genetics.ac.cn.
+LA  - eng
+PT  - Journal Article
+DEP - 20251216
+PL  - China
+TA  - Plant Commun
+JT  - Plant communications
+JID - 101769147
+SB  - IM
+PMC - PMC13084079
+EDAT- 2025/12/18 07:19
+MHDA- 2025/12/18 07:19
+PMCR- 2025/12/16
+CRDT- 2025/12/18 01:36
+PHST- 2025/07/25 00:00 [received]
+PHST- 2025/08/15 00:00 [revised]
+PHST- 2025/12/12 00:00 [accepted]
+PHST- 2025/12/18 07:19 [pubmed]
+PHST- 2025/12/18 07:19 [medline]
+PHST- 2025/12/18 01:36 [entrez]
+PHST- 2025/12/16 00:00 [pmc-release]
+AID - S2590-3462(25)00440-7 [pii]
+AID - 101678 [pii]
+AID - 10.1016/j.xplc.2025.101678 [doi]
+PST - ppublish
+SO  - Plant Commun. 2026 Apr 13;7(4):101678. doi: 10.1016/j.xplc.2025.101678. Epub 2025 
+      Dec 16.
+
+
+##### PUB RECORD #####
+## 10.1093/jhered/esq078  20584753  Yang, Jeong et al., 2010  Yang K, Jeong N, Moon JK, Lee YH, Lee SH, Kim HM, Hwang CH, Back K, Palmer RG, Jeong SC. Genetic analysis of genes controlling natural variation of seed coat and flower colors in soybean. J Hered. 2010 Nov-Dec;101(6):757-68. doi: 10.1093/jhered/esq078. Epub 2010 Jun 27. PMID: 20584753. ##
+
+PMID- 20584753
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20110131
+LR  - 20231213
+IS  - 1465-7333 (Electronic)
+IS  - 0022-1503 (Linking)
+VI  - 101
+IP  - 6
+DP  - 2010 Nov-Dec
+TI  - Genetic analysis of genes controlling natural variation of seed coat and flower 
+      colors in soybean.
+PG  - 757-68
+LID - 10.1093/jhered/esq078 [doi]
+AB  - Soybean exhibits natural variation in flower and seed coat colors via the 
+      deposition of various anthocyanin pigments in the respective tissues. Although 
+      pigmentation in seeds or flowers has been well dissected at molecular level in 
+      several plant species, the genes controlling natural variation in anthocyanin 
+      traits in the soybean are not completely understood. To evaluate the genetic 
+      correlation between genetic loci and genes, 8 enzyme-encoding gene families and a 
+      transcription factor were localized in a soybean genome-wide genetic map. Among 
+      the seed coat color-controlling loci, the genetic location of the gene encoding 
+      for W1 was substantiated in the context of the current soybean molecular genetic 
+      map and O was postulated to correspond to anthocyanidin reductase. Among the 
+      genetic loci that regulate flower pigmentation, the genetic locations of the 
+      genes encoding for W1, W4, and Wp were identified, W3 was mapped on soybean 
+      linkage group B2 (chromosome 14), and W2 was postulated to correspond to an MYB 
+      transcription factor. Correlation studies between the developed markers and 3 
+      color-controlling loci provided important empirical data that should prove useful 
+      in the design of marker-assisted breeding schemes as well as future association 
+      studies involving soybean.
+FAU - Yang, Kiwoung
+AU  - Yang K
+AD  - Bio-Evaluation Center, Korea Research Institute of Bioscience and Biotechnology, 
+      Cheongwon, Chungbuk 363-883, Republic of Korea.
+FAU - Jeong, Namhee
+AU  - Jeong N
+FAU - Moon, Jung-Kyung
+AU  - Moon JK
+FAU - Lee, Yeong-Ho
+AU  - Lee YH
+FAU - Lee, Suk-Ha
+AU  - Lee SH
+FAU - Kim, Hwan Mook
+AU  - Kim HM
+FAU - Hwang, Cheol Ho
+AU  - Hwang CH
+FAU - Back, Kyoungwhan
+AU  - Back K
+FAU - Palmer, Reid G
+AU  - Palmer RG
+FAU - Jeong, Soon-Chun
+AU  - Jeong SC
+LA  - eng
+SI  - GENBANK/FI978199
+SI  - GENBANK/FI978200
+SI  - GENBANK/FI978201
+SI  - GENBANK/FI978202
+SI  - GENBANK/FI978203
+SI  - GENBANK/FI978204
+SI  - GENBANK/FI978205
+SI  - GENBANK/FI978206
+SI  - GENBANK/FI978207
+SI  - GENBANK/FI978208
+SI  - GENBANK/FI978209
+SI  - GENBANK/FI978210
+SI  - GENBANK/FI978211
+SI  - GENBANK/FI978212
+SI  - GENBANK/FI978213
+SI  - GENBANK/FI978214
+SI  - GENBANK/FI978215
+SI  - GENBANK/FI978216
+SI  - GENBANK/FI978217
+SI  - GENBANK/FI978218
+SI  - GENBANK/FI978219
+SI  - GENBANK/FI978220
+SI  - GENBANK/FI978221
+SI  - GENBANK/FI978222
+SI  - GENBANK/FI978223
+SI  - GENBANK/FI978224
+SI  - GENBANK/FI978225
+SI  - GENBANK/FI978226
+SI  - GENBANK/FI978227
+SI  - GENBANK/FI978228
+SI  - GENBANK/FI978229
+SI  - GENBANK/FI978230
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20100627
+PL  - United States
+TA  - J Hered
+JT  - The Journal of heredity
+JID - 0375373
+RN  - 0 (Anthocyanins)
+RN  - 0 (Flavonoids)
+RN  - 0 (Genetic Markers)
+RN  - 0 (Transcription Factors)
+RN  - EC 1.13.- (Oxygenases)
+RN  - EC 1.14.11.- (leucoanthocyanidin dioxygenase)
+RN  - EC 2.4.- (Glycosyltransferases)
+SB  - IM
+MH  - Anthocyanins/biosynthesis/genetics/metabolism
+MH  - Chromosome Mapping
+MH  - Chromosomes, Plant
+MH  - Flavonoids/analysis
+MH  - *Flowers/chemistry/genetics/physiology
+MH  - Genes, Plant
+MH  - Genetic Association Studies
+MH  - Genetic Linkage
+MH  - Genetic Markers
+MH  - Genetic Variation
+MH  - Glycosyltransferases/genetics
+MH  - Molecular Sequence Data
+MH  - Oxygenases/genetics
+MH  - Pigmentation/*genetics/physiology
+MH  - *Seeds/anatomy & histology/genetics/physiology
+MH  - Glycine max/*genetics/*physiology
+MH  - Transcription Factors
+EDAT- 2010/06/30 06:00
+MHDA- 2011/02/01 06:00
+CRDT- 2010/06/30 06:00
+PHST- 2010/06/30 06:00 [entrez]
+PHST- 2010/06/30 06:00 [pubmed]
+PHST- 2011/02/01 06:00 [medline]
+AID - esq078 [pii]
+AID - 10.1093/jhered/esq078 [doi]
+PST - ppublish
+SO  - J Hered. 2010 Nov-Dec;101(6):757-68. doi: 10.1093/jhered/esq078. Epub 2010 Jun 
+      27.
+
+
+##### PUB RECORD #####
+## 10.1111/jipb.13207  34962095  Yang, Lan et al., 2022  Yang J, Lan L, Jin Y, Yu N, Wang D, Wang E. Mechanisms underlying legume-rhizobium symbioses. J Integr Plant Biol. 2022 Feb;64(2):244-267. doi: 10.1111/jipb.13207. PMID: 34962095. ##
+
+PMID- 34962095
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220404
+LR  - 20220405
+IS  - 1744-7909 (Electronic)
+IS  - 1672-9072 (Linking)
+VI  - 64
+IP  - 2
+DP  - 2022 Feb
+TI  - Mechanisms underlying legume-rhizobium symbioses.
+PG  - 244-267
+LID - 10.1111/jipb.13207 [doi]
+AB  - Legumes, unlike most land plants, can form symbiotic root nodules with 
+      nitrogen-fixing bacteria to secure nitrogen for growth. The formation of 
+      nitrogen-fixing nodules on legume roots requires the coordination of rhizobial 
+      infection at the root epidermis with cell division in the cortex. The nodules 
+      house the nitrogen-fixing rhizobia in organelle-like structures known as 
+      symbiosomes, which enable nitrogen fixation and facilitate the exchange of 
+      metabolites between the host and symbionts. In addition to this beneficial 
+      interaction, legumes are continuously exposed to would-be pathogenic microbes; 
+      therefore the ability to discriminate pathogens from symbionts is a major 
+      determinant of plant survival under natural conditions. Here, we summarize recent 
+      advances in the understanding of root nodule symbiosis signaling, transcriptional 
+      regulation, and regulation of plant immunity during legume-rhizobium symbiosis. 
+      In addition, we propose several important questions to be addressed and provide 
+      insights into the potential for engineering the capacity to fix nitrogen in 
+      legume and non-legume plants.
+CI  - (c) 2022 Institute of Botany, Chinese Academy of Sciences.
+FAU - Yang, Jun
+AU  - Yang J
+AD  - National Key Laboratory of Plant Molecular Genetics, CAS Center for Excellence in 
+      Molecular Plant Sciences, Institute of Plant Physiology and Ecology, Shanghai 
+      Institutes for Biological Sciences, the Chinese Academy of Sciences, Shanghai, 
+      200234, China.
+FAU - Lan, Liying
+AU  - Lan L
+AD  - National Key Laboratory of Plant Molecular Genetics, CAS Center for Excellence in 
+      Molecular Plant Sciences, Institute of Plant Physiology and Ecology, Shanghai 
+      Institutes for Biological Sciences, the Chinese Academy of Sciences, Shanghai, 
+      200234, China.
+FAU - Jin, Yue
+AU  - Jin Y
+AD  - Shanghai Key Laboratory of Plant Molecular Sciences, College of Life Sciences, 
+      Shanghai Normal University, Shanghai, 200234, China.
+FAU - Yu, Nan
+AU  - Yu N
+AD  - Shanghai Key Laboratory of Plant Molecular Sciences, College of Life Sciences, 
+      Shanghai Normal University, Shanghai, 200234, China.
+FAU - Wang, Dong
+AU  - Wang D
+AD  - Department of Biochemistry and Molecular Biology, University of Massachusetts, 
+      Amherst, 01003, USA.
+FAU - Wang, Ertao
+AU  - Wang E
+AD  - National Key Laboratory of Plant Molecular Genetics, CAS Center for Excellence in 
+      Molecular Plant Sciences, Institute of Plant Physiology and Ecology, Shanghai 
+      Institutes for Biological Sciences, the Chinese Academy of Sciences, Shanghai, 
+      200234, China.
+LA  - eng
+GR  - National Natural Science Foundation of China/
+PT  - Journal Article
+PT  - Review
+PL  - China (Republic : 1949- )
+TA  - J Integr Plant Biol
+JT  - Journal of integrative plant biology
+JID - 101250502
+RN  - N762921K75 (Nitrogen)
+SB  - IM
+MH  - *Fabaceae/metabolism
+MH  - Nitrogen/metabolism
+MH  - Nitrogen Fixation
+MH  - *Rhizobium/physiology
+MH  - Root Nodules, Plant/microbiology
+MH  - Symbiosis
+OTO - NOTNLM
+OT  - nodule organogenesis
+OT  - plant immunity
+OT  - root nodule symbiosis
+EDAT- 2021/12/29 06:00
+MHDA- 2022/04/05 06:00
+CRDT- 2021/12/28 06:57
+PHST- 2021/11/15 00:00 [received]
+PHST- 2022/12/27 00:00 [accepted]
+PHST- 2021/12/29 06:00 [pubmed]
+PHST- 2022/04/05 06:00 [medline]
+PHST- 2021/12/28 06:57 [entrez]
+AID - 10.1111/jipb.13207 [doi]
+PST - ppublish
+SO  - J Integr Plant Biol. 2022 Feb;64(2):244-267. doi: 10.1111/jipb.13207.
+
+
+##### PUB RECORD #####
+## 10.1016/j.plaphy.2026.111163  41775167  Yang, Liu et al., 2026  Yang G, Liu J, Liu M, Zhai H, Fan C, Liang W, Di S, Lai Y, Ding G, Li W, Bi Y. GmAP1 delays flowering time and confers sensitivity to salt stress in soybean. Plant Physiol Biochem. 2026 Mar;232:111163. doi: 10.1016/j.plaphy.2026.111163. Epub 2026 Feb 28. PMID: 41775167. ##
+
+PMID- 41775167
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20260710
+LR  - 20260710
+IS  - 1873-2690 (Electronic)
+IS  - 0981-9428 (Linking)
+VI  - 232
+DP  - 2026 Mar
+TI  - GmAP1 delays flowering time and confers sensitivity to salt stress in soybean.
+PG  - 111163
+LID - S0981-9428(26)00149-X [pii]
+LID - 10.1016/j.plaphy.2026.111163 [doi]
+AB  - Aspartic proteases represent a class of proteolytic enzymes widely implicated in 
+      plant growth regulation and abiotic stress responses. Our previous work 
+      identified an aspartic protease, GmAP1, whose expression is strongly correlated 
+      with flowering time in wild soybean populations. In this study, we further 
+      demonstrated that GmAP1 overexpression (OE) significantly delays flowering, 
+      whereas CRISPR/Cas9-mediated knockout (CR) accelerates this process. 
+      Specifically, OE lines exhibited suppressed expression of CONSTANS (CO) and 
+      FLOWERING LOCUS T (FT), along with elevated transcript levels of FLOWERING LOCUS 
+      C (FLC). Subcellular localization assays confirmed that GmAP1 is targeted to 
+      chloroplasts, where it downregulates the PHD-type transcription factor gene PTM 
+      without affecting GOLDEN2-LIKE 1/2 (GLK1/2). Notably, GmAP1 expression was 
+      strongly induced by salt stress. GmAP1-OE lines exposed to salt stress showed 
+      chlorophyll degradation and reduced net photosynthetic rate (Pn). Both in vivo 
+      and in vitro biochemical assays verified that GmAP1 interacts with and degrades 
+      the Rubisco large subunit (rbcL), a process correlating with decreased Pn and 
+      delayed flowering in OE lines under salt stress. Collectively, our findings 
+      reveal that GmAP1 coordinates photosynthetic energy supply and reproductive 
+      transition in soybean. Precise modulation of this gene holds substantial 
+      practical value for developing early-maturing, salt-tolerant soybean varieties 
+      well adapted to saline-alkali environments.
+CI  - Copyright (c) 2026 The Authors. Published by Elsevier Masson SAS.. All rights 
+      reserved.
+FAU - Yang, Guang
+AU  - Yang G
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China.
+FAU - Liu, Jianxin
+AU  - Liu J
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China.
+FAU - Liu, Miao
+AU  - Liu M
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China.
+FAU - Zhai, Hong
+AU  - Zhai H
+AD  - Key Laboratory of Soybean Molecular Design Breeding, Northeast Institute of 
+      Geography and Agroecology, The Innovative Academy of Seed Design, Chinese Academy 
+      of Sciences, Harbin, 150081, China.
+FAU - Fan, Chao
+AU  - Fan C
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China.
+FAU - Liang, Wenwei
+AU  - Liang W
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China.
+FAU - Di, Shufeng
+AU  - Di S
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China.
+FAU - Lai, Yongcai
+AU  - Lai Y
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China.
+FAU - Ding, Guohua
+AU  - Ding G
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China. Electronic address: hucheng229@163.com.
+FAU - Li, Wei
+AU  - Li W
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China. Electronic address: nuio-3@163.com.
+FAU - Bi, Yingdong
+AU  - Bi Y
+AD  - Institute of Crop Cultivation and Tillage, Heilongjiang Academy of Agricultural 
+      Sciences, Harbin, 150028, China. Electronic address: ydbi309@163.com.
+LA  - eng
+PT  - Journal Article
+DEP - 20260228
+PL  - France
+TA  - Plant Physiol Biochem
+JT  - Plant physiology and biochemistry : PPB
+JID - 9882449
+RN  - 0 (Plant Proteins)
+RN  - EC 3.4.- (Aspartic Acid Proteases)
+SB  - IM
+MH  - *Glycine max/genetics/physiology/metabolism
+MH  - *Flowers/physiology/genetics/metabolism
+MH  - *Plant Proteins/metabolism/genetics
+MH  - *Salt Stress/physiology/genetics
+MH  - Gene Expression Regulation, Plant/drug effects
+MH  - *Aspartic Acid Proteases/metabolism/genetics
+MH  - Plants, Genetically Modified
+MH  - Photosynthesis
+OTO - NOTNLM
+OT  - Aspartic proteases
+OT  - Flowering time
+OT  - Rubisco large subunit
+OT  - Salt stress
+OT  - Soybean
+COIS- Declaration of competing interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2026/03/04 01:17
+MHDA- 2026/03/25 07:09
+CRDT- 2026/03/03 18:07
+PHST- 2025/04/29 00:00 [received]
+PHST- 2026/01/21 00:00 [revised]
+PHST- 2026/02/23 00:00 [accepted]
+PHST- 2026/03/25 07:09 [medline]
+PHST- 2026/03/04 01:17 [pubmed]
+PHST- 2026/03/03 18:07 [entrez]
+AID - S0981-9428(26)00149-X [pii]
+AID - 10.1016/j.plaphy.2026.111163 [doi]
+PST - ppublish
+SO  - Plant Physiol Biochem. 2026 Mar;232:111163. doi: 10.1016/j.plaphy.2026.111163. 
+      Epub 2026 Feb 28.
+
+
+##### PUB RECORD #####
+## 10.1016/j.plantsci.2025.112680  40716498  Yang, Shen et al., 2025  Yang Y, Shen A, Zou L, Guan X, Wang Y, Wang L, Zhang J, Xu X, Huang Z. Overexpression of GmSCAMP4 enhances the tolerance of soybeans to low phosphorus stress. Plant Sci. 2025 Oct;359:112680. doi: 10.1016/j.plantsci.2025.112680. Epub 2025 Jul 25. PMID: 40716498. ##
+
+PMID- 40716498
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250812
+LR  - 20250812
+IS  - 1873-2259 (Electronic)
+IS  - 0168-9452 (Linking)
+VI  - 359
+DP  - 2025 Oct
+TI  - Overexpression of GmSCAMP4 enhances the tolerance of soybeans to low phosphorus 
+      stress.
+PG  - 112680
+LID - S0168-9452(25)00298-5 [pii]
+LID - 10.1016/j.plantsci.2025.112680 [doi]
+AB  - The secretory carrier membrane proteins (SCAMPs), which are an evolutionarily 
+      conserved transmembrane protein family ubiquitously present in plants and 
+      animals, are implicated in various abiotic stress responses. However, their 
+      functional roles in plant adaptation to phosphate limitation remain unexplored. 
+      Through systematic genomic and transcriptomic analyses of soybean under 
+      low-phosphate (LP) stress, we identified GmSCAMP4 as a key LP-responsive 
+      candidate, exhibiting root-predominant expression and strong transcriptional 
+      induction under phosphorus deprivation. Functional validation revealed that 
+      GmSCAMP4 overexpression in soybean hairy roots significantly enhanced LP 
+      tolerance, marked by optimized root architecture, elevated biomass production, 
+      and increased phosphorus accumulation. Conversely, RNAi-mediated knockdown of 
+      GmSCAMP4 exacerbated LP sensitivity, mirroring inverse phenotypic trends. 
+      Molecular investigations demonstrated that GmSCAMP4 orchestrates the expression 
+      of important LP-responsive genes and physically interacts with GmZFP2, modulating 
+      its transcription level during phosphate stress. These findings collectively 
+      establish GmSCAMP4 as a central regulator of soybean's phosphate starvation 
+      response, driving adaptive root remodeling to enhance phosphorus acquisition 
+      efficiency. This study not only elucidates a novel molecular mechanism underlying 
+      LP adaptation but also positions GmSCAMP4 as a strategic genetic target for 
+      breeding phosphorus-efficient soybean varieties.
+CI  - Copyright (c) 2025 Elsevier B.V. All rights reserved.
+FAU - Yang, Yuming
+AU  - Yang Y
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China. Electronic address: 15195881737@163.com.
+FAU - Shen, Ao
+AU  - Shen A
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China.
+FAU - Zou, Liying
+AU  - Zou L
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China.
+FAU - Guan, Xiaoli
+AU  - Guan X
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China.
+FAU - Wang, Yanhong
+AU  - Wang Y
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China.
+FAU - Wang, Li
+AU  - Wang L
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China.
+FAU - Zhang, Jinyu
+AU  - Zhang J
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China.
+FAU - Xu, Xinjuan
+AU  - Xu X
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China.
+FAU - Huang, Zhongwen
+AU  - Huang Z
+AD  - School of Agriculture, State Key Laboratory of Wheat-Maize Double Cropping and 
+      High-Efficiency Production, Modern Biological Breeding Collaborative Innovation 
+      Center of Henan Province, Henan Crop Genome Editing Engineering Technology 
+      Research Center, Henan Institute of Science and Technology, Xinxiang 453003, 
+      China. Electronic address: huangdou373@126.com.
+LA  - eng
+PT  - Journal Article
+DEP - 20250725
+PL  - Ireland
+TA  - Plant Sci
+JT  - Plant science : an international journal of experimental plant biology
+JID - 9882015
+RN  - 27YLU75U4W (Phosphorus)
+RN  - 0 (Plant Proteins)
+RN  - 0 (Phosphates)
+SB  - IM
+MH  - *Glycine max/genetics/physiology/metabolism
+MH  - *Phosphorus/metabolism/deficiency
+MH  - *Plant Proteins/metabolism/genetics
+MH  - Stress, Physiological
+MH  - Plant Roots/metabolism/physiology/genetics
+MH  - Gene Expression Regulation, Plant
+MH  - Plants, Genetically Modified
+MH  - Adaptation, Physiological/genetics
+MH  - Phosphates/metabolism/deficiency
+OTO - NOTNLM
+OT  - GmSCAMP4
+OT  - Low phosphorus stress
+OT  - Root architecture
+OT  - Soybean
+COIS- Declaration of Competing Interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this article.
+EDAT- 2025/07/29 04:06
+MHDA- 2025/08/12 06:27
+CRDT- 2025/07/27 19:33
+PHST- 2025/05/13 00:00 [received]
+PHST- 2025/07/21 00:00 [revised]
+PHST- 2025/07/23 00:00 [accepted]
+PHST- 2025/08/12 06:27 [medline]
+PHST- 2025/07/29 04:06 [pubmed]
+PHST- 2025/07/27 19:33 [entrez]
+AID - S0168-9452(25)00298-5 [pii]
+AID - 10.1016/j.plantsci.2025.112680 [doi]
+PST - ppublish
+SO  - Plant Sci. 2025 Oct;359:112680. doi: 10.1016/j.plantsci.2025.112680. Epub 2025 
+      Jul 25.
+
+
+##### PUB RECORD #####
+## 10.3389/fpls.2021.629069  33841461  Yang, Zhang et al., 2021  Yang X, Zhang Y, Shan J, Sun J, Li D, Zhang X, Li W, Zhao L. <i>GmIDD</i> Is Induced by Short Days in Soybean and May Accelerate Flowering When Overexpressed in <i>Arabidopsis</i> via Inhibiting <i>AGAMOUS-LIKE 18</i>. Front Plant Sci. 2021 Feb 26;12:629069. doi: 10.3389/fpls.2021.629069. PMID: 33841461; PMCID: PMC8029582. ##
+
+PMID- 33841461
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210413
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 12
+DP  - 2021
+TI  - GmIDD Is Induced by Short Days in Soybean and May Accelerate Flowering When 
+      Overexpressed in Arabidopsis via Inhibiting AGAMOUS-LIKE 18.
+PG  - 629069
+LID - 10.3389/fpls.2021.629069 [doi]
+LID - 629069
+AB  - Photoperiod is one of the main climatic factors that determine flowering time and 
+      yield. Some members of the INDETERMINATE DOMAIN (IDD) transcription factor family 
+      have been reported to be involved in regulation of flowering time in Arabidopsis, 
+      maize, and rice. In this study, the domain analysis showed that GmIDD had a 
+      typical ID domain and was a member of the soybean IDD transcription factor 
+      family. Quantitative real-time PCR analysis showed that GmIDD was induced by 
+      short day conditions in leaves and regulated by circadian clock. Under long day 
+      conditions, transgenic Arabidopsis overexpressing GmIDD flowered earlier than 
+      wild-type, and idd mutants flowered later, while the overexpression of GmIDD 
+      rescued the late-flowering phenotype of idd mutants. Chromatin 
+      immunoprecipitation sequencing assays of GmIDD binding sites in 
+      GmIDD-overexpression (GmIDD-ox) Arabidopsis further identified potential direct 
+      targets, including a transcription factor, AGAMOUS-like 18 (AGL18). GmIDD might 
+      inhibit the transcriptional activity of flower repressor AGL18 by binding to the 
+      TTTTGGTCC motif of AGL18 promoter. Furthermore, the results also showed that 
+      GmIDD overexpression increased the transcription levels of flowering time-related 
+      genes FLOWERING LOCUS T (FT), SUPPRESSOR OF OVEREXPRESSION OF CONSTANS1 (SOC1), 
+      LEAFY (LFY) and APETALA1 (AP1) in Arabidopsis. Taken together, GmIDD appeared to 
+      inhibit the transcriptional activity of AGL18 and induced the expression of FT 
+      gene to promote Arabidopsis flowering.
+CI  - Copyright (c) 2021 Yang, Zhang, Shan, Sun, Li, Zhang, Li and Zhao.
+FAU - Yang, Xue
+AU  - Yang X
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+FAU - Zhang, Yuntong
+AU  - Zhang Y
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+FAU - Shan, Jinming
+AU  - Shan J
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+FAU - Sun, Jingzhe
+AU  - Sun J
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+FAU - Li, Dongmei
+AU  - Li D
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+FAU - Zhang, Xiaoming
+AU  - Zhang X
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+FAU - Li, Wenbin
+AU  - Li W
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+FAU - Zhao, Lin
+AU  - Zhao L
+AD  - Key Laboratory of Soybean Biology of Ministry of Education, China (Key Laboratory 
+      of Biology and Genetics and Breeding for Soybean in Northeast China), Northeast 
+      Agricultural University, Harbin, China.
+LA  - eng
+PT  - Journal Article
+DEP - 20210226
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC8029582
+OTO - NOTNLM
+OT  - AGL18
+OT  - GmIDD
+OT  - flowering
+OT  - photoperiod
+OT  - soybean
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2021/04/13 06:00
+MHDA- 2021/04/13 06:01
+PMCR- 2021/01/01
+CRDT- 2021/04/12 06:17
+PHST- 2020/12/07 00:00 [received]
+PHST- 2021/01/22 00:00 [accepted]
+PHST- 2021/04/12 06:17 [entrez]
+PHST- 2021/04/13 06:00 [pubmed]
+PHST- 2021/04/13 06:01 [medline]
+PHST- 2021/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2021.629069 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2021 Feb 26;12:629069. doi: 10.3389/fpls.2021.629069. 
+      eCollection 2021.
+
+
+##### PUB RECORD #####
+## 10.1007/s11105-010-0235-8  null  Yang, Zhao et al., 2011  WARNING Citation not reported, given DOI only. Title: Isolation and Functional Characterization of a SERK Gene from Soybean (Glycine max (L.) Merr.) ##
+## Skipping retrieval of this record because there is no pubmed ID ##
+
+##### PUB RECORD #####
+## 10.3389/fpls.2023.1190503  37384360  Yang, Zhao et al., 2023  Yang Y, Zhao T, Wang F, Liu L, Liu B, Zhang K, Qin J, Yang C, Qiao Y. Identification of candidate genes for soybean seed coat-related traits using QTL mapping and GWAS. Front Plant Sci. 2023 Jun 13;14:1190503. doi: 10.3389/fpls.2023.1190503. PMID: 37384360; PMCID: PMC10293793. ##
+
+PMID- 37384360
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230703
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 14
+DP  - 2023
+TI  - Identification of candidate genes for soybean seed coat-related traits using QTL 
+      mapping and GWAS.
+PG  - 1190503
+LID - 10.3389/fpls.2023.1190503 [doi]
+LID - 1190503
+AB  - Seed coat color is a typical morphological trait that can be used to reveal the 
+      evolution of soybean. The study of seed coat color-related traits in soybeans is 
+      of great significance for both evolutionary theory and breeding practices. In 
+      this study, 180 F(10) recombinant inbred lines (RILs) derived from the cross 
+      between the yellow-seed coat cultivar Jidou12 (ZDD23040, JD12) and the wild 
+      black-seed coat accession Y9 (ZYD02739) were used as materials. Three methods, 
+      single-marker analysis (SMA), interval mapping (IM), and inclusive composite 
+      interval mapping (ICIM), were used to identify quantitative trait loci (QTLs) 
+      controlling seed coat color and seed hilum color. Simultaneously, two genome-wide 
+      association study (GWAS) models, the generalized linear model (GLM) and mixed 
+      linear model (MLM), were used to jointly identify seed coat color and seed hilum 
+      color QTLs in 250 natural populations. By integrating the results from QTL 
+      mapping and GWAS analysis, we identified two stable QTLs (qSCC02 and qSCC08) 
+      associated with seed coat color and one stable QTL (qSHC08) related to seed hilum 
+      color. By combining the results of linkage analysis and association analysis, two 
+      stable QTLs (qSCC02, qSCC08) for seed coat color and one stable QTL (qSHC08) for 
+      seed hilum color were identified. Upon further investigation using Kyoto 
+      Encyclopedia of Genes and Genomes (KEGG) analysis, we validated the previous 
+      findings that two candidate genes (CHS3C and CHS4A) reside within the qSCC08 
+      region and identified a new QTL, qSCC02. There were a total of 28 candidate genes 
+      in the interval, among which Glyma.02G024600, Glyma.02G024700, and 
+      Glyma.02G024800 were mapped to the glutathione metabolic pathway, which is 
+      related to the transport or accumulation of anthocyanin. We considered the three 
+      genes as potential candidate genes for soybean seed coat-related traits. The QTLs 
+      and candidate genes detected in this study provide a foundation for further 
+      understanding the genetic mechanisms underlying soybean seed coat color and seed 
+      hilum color and are of significant value in marker-assisted breeding.
+CI  - Copyright (c) 2023 Yang, Zhao, Wang, Liu, Liu, Zhang, Qin, Yang and Qiao.
+FAU - Yang, Yue
+AU  - Yang Y
+AD  - College of Agronomy and Biotechnology, Hebei Normal University of Science and 
+      Technology, Qinhuangdao, China.
+AD  - Hebei Laboratory of Crop Genetics and Breeding, National Soybean Improvement 
+      Center Shijiazhuang Sub-Center, Huang-Huai-Hai Key Laboratory of Biology and 
+      Genetic Improvement of Soybean, Ministry of Agriculture and Rural Affairs, 
+      Institute of Cereal and Oil Crops, Hebei Academy of Agricultural and Forestry 
+      Sciences, Shijiazhuang, Hebei, China.
+FAU - Zhao, Tiantian
+AU  - Zhao T
+AD  - Hebei Laboratory of Crop Genetics and Breeding, National Soybean Improvement 
+      Center Shijiazhuang Sub-Center, Huang-Huai-Hai Key Laboratory of Biology and 
+      Genetic Improvement of Soybean, Ministry of Agriculture and Rural Affairs, 
+      Institute of Cereal and Oil Crops, Hebei Academy of Agricultural and Forestry 
+      Sciences, Shijiazhuang, Hebei, China.
+AD  - Hebei Key Laboratory of Molecular and Cellular Biology, Key Laboratory of 
+      Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration 
+      Innovation Center for Cell Signaling, College of Life Science, Hebei Normal 
+      University, Shijiazhuang, China.
+FAU - Wang, Fengmin
+AU  - Wang F
+AD  - Hebei Laboratory of Crop Genetics and Breeding, National Soybean Improvement 
+      Center Shijiazhuang Sub-Center, Huang-Huai-Hai Key Laboratory of Biology and 
+      Genetic Improvement of Soybean, Ministry of Agriculture and Rural Affairs, 
+      Institute of Cereal and Oil Crops, Hebei Academy of Agricultural and Forestry 
+      Sciences, Shijiazhuang, Hebei, China.
+AD  - Hebei Key Laboratory of Molecular and Cellular Biology, Key Laboratory of 
+      Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration 
+      Innovation Center for Cell Signaling, College of Life Science, Hebei Normal 
+      University, Shijiazhuang, China.
+FAU - Liu, Luping
+AU  - Liu L
+AD  - Hebei Laboratory of Crop Genetics and Breeding, National Soybean Improvement 
+      Center Shijiazhuang Sub-Center, Huang-Huai-Hai Key Laboratory of Biology and 
+      Genetic Improvement of Soybean, Ministry of Agriculture and Rural Affairs, 
+      Institute of Cereal and Oil Crops, Hebei Academy of Agricultural and Forestry 
+      Sciences, Shijiazhuang, Hebei, China.
+FAU - Liu, Bingqiang
+AU  - Liu B
+AD  - Hebei Laboratory of Crop Genetics and Breeding, National Soybean Improvement 
+      Center Shijiazhuang Sub-Center, Huang-Huai-Hai Key Laboratory of Biology and 
+      Genetic Improvement of Soybean, Ministry of Agriculture and Rural Affairs, 
+      Institute of Cereal and Oil Crops, Hebei Academy of Agricultural and Forestry 
+      Sciences, Shijiazhuang, Hebei, China.
+FAU - Zhang, Kai
+AU  - Zhang K
+AD  - College of Agronomy and Biotechnology, Hebei Normal University of Science and 
+      Technology, Qinhuangdao, China.
+FAU - Qin, Jun
+AU  - Qin J
+AD  - Hebei Laboratory of Crop Genetics and Breeding, National Soybean Improvement 
+      Center Shijiazhuang Sub-Center, Huang-Huai-Hai Key Laboratory of Biology and 
+      Genetic Improvement of Soybean, Ministry of Agriculture and Rural Affairs, 
+      Institute of Cereal and Oil Crops, Hebei Academy of Agricultural and Forestry 
+      Sciences, Shijiazhuang, Hebei, China.
+FAU - Yang, Chunyan
+AU  - Yang C
+AD  - Hebei Laboratory of Crop Genetics and Breeding, National Soybean Improvement 
+      Center Shijiazhuang Sub-Center, Huang-Huai-Hai Key Laboratory of Biology and 
+      Genetic Improvement of Soybean, Ministry of Agriculture and Rural Affairs, 
+      Institute of Cereal and Oil Crops, Hebei Academy of Agricultural and Forestry 
+      Sciences, Shijiazhuang, Hebei, China.
+FAU - Qiao, Yake
+AU  - Qiao Y
+AD  - College of Agronomy and Biotechnology, Hebei Normal University of Science and 
+      Technology, Qinhuangdao, China.
+LA  - eng
+PT  - Journal Article
+DEP - 20230613
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC10293793
+OTO - NOTNLM
+OT  - QTL
+OT  - association analysis
+OT  - glutathione-s-transferase
+OT  - seed coat color
+OT  - soybean
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2023/06/29 13:42
+MHDA- 2023/06/29 13:43
+PMCR- 2023/01/01
+CRDT- 2023/06/29 12:06
+PHST- 2023/03/21 00:00 [received]
+PHST- 2023/04/17 00:00 [accepted]
+PHST- 2023/06/29 13:43 [medline]
+PHST- 2023/06/29 13:42 [pubmed]
+PHST- 2023/06/29 12:06 [entrez]
+PHST- 2023/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2023.1190503 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2023 Jun 13;14:1190503. doi: 10.3389/fpls.2023.1190503. 
+      eCollection 2023.
+
+
+##### PUB RECORD #####
+## 10.3390/plants14030343  39942905  Yao, Humphries et al., 2025  Yao X, Humphries J, Johnson KL, Chen J, Ma Y. Function of WAKs in Regulating Cell Wall Development and Responses to Abiotic Stress. Plants (Basel). 2025 Jan 23;14(3):343. doi: 10.3390/plants14030343. PMID: 39942905; PMCID: PMC11820136. ##
+
+PMID- 39942905
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250215
+IS  - 2223-7747 (Print)
+IS  - 2223-7747 (Electronic)
+IS  - 2223-7747 (Linking)
+VI  - 14
+IP  - 3
+DP  - 2025 Jan 23
+TI  - Function of WAKs in Regulating Cell Wall Development and Responses to Abiotic 
+      Stress.
+LID - 10.3390/plants14030343 [doi]
+LID - 343
+AB  - Receptor-like kinases (RLKs) are instrumental in regulating plant cell surface 
+      sensing and vascular tissue differentiation. Wall-associated kinases (WAKs) are a 
+      unique group of RLKs that have been identified as key cell wall integrity (CWI) 
+      sensors. WAK signaling is suggested to be activated during growth in response to 
+      cell expansion or when the cell wall is damaged, for example, during pathogen 
+      attack. WAKs are proposed to interact with pectins or pectin fragments that are 
+      enriched in primary walls. Secondary walls have low levels of pectins, yet recent 
+      studies have shown important functions of WAKs during secondary wall development. 
+      Several wak mutants show defects in secondary wall thickening of the xylem 
+      vessels and fibers or the development of vascular bundles. This review will 
+      discuss the recent advances in our understanding of WAK functions during plant 
+      development and responses to abiotic stresses and the regulation of vascular 
+      tissue secondary wall development.
+FAU - Yao, Xiaocui
+AU  - Yao X
+AD  - State Key Laboratory of Tree Genetics and Breeding, Co-Innovation Center for 
+      Sustainable Forestry in Southern China, Key Laboratory of Forest Genetics & 
+      Biotechnology of Ministry of Education, International Joint Laboratory on Forest 
+      Genetics and Germplasm Innovation, Nanjing Forestry University, Nanjing 210037, 
+      China.
+FAU - Humphries, John
+AU  - Humphries J
+AD  - La Trobe Institute for Sustainable Agriculture & Food, Department of Animal, 
+      Plant and Soil Science, AgriBio Building, La Trobe University, Bundoora, VIC 
+      3086, Australia.
+FAU - Johnson, Kim L
+AU  - Johnson KL
+AUID- ORCID: 0000-0001-6917-7742
+AD  - La Trobe Institute for Sustainable Agriculture & Food, Department of Animal, 
+      Plant and Soil Science, AgriBio Building, La Trobe University, Bundoora, VIC 
+      3086, Australia.
+FAU - Chen, Jinhui
+AU  - Chen J
+AD  - State Key Laboratory of Tree Genetics and Breeding, Co-Innovation Center for 
+      Sustainable Forestry in Southern China, Key Laboratory of Forest Genetics & 
+      Biotechnology of Ministry of Education, International Joint Laboratory on Forest 
+      Genetics and Germplasm Innovation, Nanjing Forestry University, Nanjing 210037, 
+      China.
+FAU - Ma, Yingxuan
+AU  - Ma Y
+AUID- ORCID: 0000-0002-0625-4242
+AD  - State Key Laboratory of Tree Genetics and Breeding, Co-Innovation Center for 
+      Sustainable Forestry in Southern China, Key Laboratory of Forest Genetics & 
+      Biotechnology of Ministry of Education, International Joint Laboratory on Forest 
+      Genetics and Germplasm Innovation, Nanjing Forestry University, Nanjing 210037, 
+      China.
+LA  - eng
+GR  - BK20230391/Natural Science Foundation of Jiangsu Province/
+PT  - Journal Article
+PT  - Review
+DEP - 20250123
+PL  - Switzerland
+TA  - Plants (Basel)
+JT  - Plants (Basel, Switzerland)
+JID - 101596181
+PMC - PMC11820136
+OTO - NOTNLM
+OT  - cell wall integrity (CWI)
+OT  - oligogalacturonides
+OT  - pectin
+OT  - primary cell wall (PCW)
+OT  - secondary cell wall (SCW)
+OT  - wall-associated kinase (WAK)
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/02/13 11:01
+MHDA- 2025/02/13 11:02
+PMCR- 2025/01/23
+CRDT- 2025/02/13 01:15
+PHST- 2024/12/23 00:00 [received]
+PHST- 2025/01/21 00:00 [revised]
+PHST- 2025/01/21 00:00 [accepted]
+PHST- 2025/02/13 11:02 [medline]
+PHST- 2025/02/13 11:01 [pubmed]
+PHST- 2025/02/13 01:15 [entrez]
+PHST- 2025/01/23 00:00 [pmc-release]
+AID - plants14030343 [pii]
+AID - plants-14-00343 [pii]
+AID - 10.3390/plants14030343 [doi]
+PST - epublish
+SO  - Plants (Basel). 2025 Jan 23;14(3):343. doi: 10.3390/plants14030343.
+
+
+##### PUB RECORD #####
+## 10.1093/aob/mcu147  25074550  Yao, Tian et al., 2014  Yao Z, Tian J, Liao H. Comparative characterization of GmSPX members reveals that GmSPX3 is involved in phosphate homeostasis in soybean. Ann Bot. 2014 Sep;114(3):477-88. doi: 10.1093/aob/mcu147. Epub 2014 Jul 29. PMID: 25074550; PMCID: PMC4204674. ##
+
+PMID- 25074550
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20150408
+LR  - 20240321
+IS  - 1095-8290 (Electronic)
+IS  - 0305-7364 (Print)
+IS  - 0305-7364 (Linking)
+VI  - 114
+IP  - 3
+DP  - 2014 Sep
+TI  - Comparative characterization of GmSPX members reveals that GmSPX3 is involved in 
+      phosphate homeostasis in soybean.
+PG  - 477-88
+LID - 10.1093/aob/mcu147 [doi]
+AB  - BACKGROUND AND AIMS: Proteins containing the SPX (SYG1/Pho81/XPR1) domain are 
+      vital components in the phosphorus (P) signalling pathway, and regulate phosphate 
+      (Pi) homeostasis in plants. However, the characteristics and functions of GmSPX 
+      members in soybean (Glycine max) remain largely unknown. METHODS: BLAST searching 
+      revealed nine GmSPX members in the soybean genome. Subsequently, expression 
+      patterns of GmSPX members were investigated in various tissues of soybean grown 
+      in nutrient solution or sand culture through quantitative real-time PCR (qPCR) 
+      analysis. Sub-cellular localization of GmSPX was examined via transient 
+      expression of 35S:GmSPX-GFP in epidermal cells of onion (Allium cepa). Finally, 
+      soybean transgenic composite plants were generated to study GmSPX3 functions. KEY 
+      RESULTS: Nine GmSPX members were identified, which were classified into three 
+      groups based on phylogenetic analysis. Diverse responses of GmSPX members to 
+      deficiencies of nutrients (nitrogen, phosphorus, potassium and iron) or 
+      inoculation of arbuscular mycorrhizal fungi and rhizobia were observed in 
+      soybean. In addition, variations of sub-cellular localization of GmSPX members 
+      were found. Among them, GmSPX3, GmSPX7 and GmSPX8 were localized in the nuclei, 
+      and the other GmSPX members were confined to the nuclei and cytoplasm. The 
+      nuclear-localized and Pi starvation responsive-gene, GmSPX3, was functionally 
+      analysed in soybean transgenic composite plants. Overexpression of GmSPX3 led to 
+      increased P concentrations in both shoots and roots in the high-P treatment, and 
+      increased transcription of seven Pi starvation-responsive genes in soybean hairy 
+      roots. CONCLUSIONS: Taken together, the results suggest that GmSPX3 is a positive 
+      regulator in the P signalling network, and controls Pi homeostasis in soybean.
+CI  - (c) The Author 2014. Published by Oxford University Press on behalf of the Annals 
+      of Botany Company. All rights reserved. For Permissions, please email: 
+      journals.permissions@oup.com.
+FAU - Yao, Zhufang
+AU  - Yao Z
+AD  - State Key Laboratory for Conservation and Utilization of Subtropical 
+      Agro-bioresources, Root Biology Center, South China Agricultural University, 
+      Guangzhou 510642, PR China.
+FAU - Tian, Jiang
+AU  - Tian J
+AD  - State Key Laboratory for Conservation and Utilization of Subtropical 
+      Agro-bioresources, Root Biology Center, South China Agricultural University, 
+      Guangzhou 510642, PR China jtian@scau.edu.cn.
+FAU - Liao, Hong
+AU  - Liao H
+AD  - State Key Laboratory for Conservation and Utilization of Subtropical 
+      Agro-bioresources, Root Biology Center, South China Agricultural University, 
+      Guangzhou 510642, PR China.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20140729
+PL  - England
+TA  - Ann Bot
+JT  - Annals of botany
+JID - 0372347
+RN  - 0 (Phosphates)
+RN  - 0 (Plant Proteins)
+SB  - IM
+MH  - *Gene Expression Regulation, Plant
+MH  - *Homeostasis
+MH  - Molecular Sequence Data
+MH  - Phosphates/*metabolism
+MH  - Phylogeny
+MH  - Plant Proteins/*genetics/metabolism
+MH  - Plant Roots/metabolism
+MH  - Plant Shoots/metabolism
+MH  - Plants, Genetically Modified/metabolism/physiology
+MH  - Real-Time Polymerase Chain Reaction
+MH  - Sequence Analysis, DNA
+MH  - Glycine max/metabolism/*physiology
+PMC - PMC4204674
+OTO - NOTNLM
+OT  - Expression pattern
+OT  - Glycine max
+OT  - GmSPX members
+OT  - Pi homeostasis
+OT  - SPX domain
+OT  - phosphate starvation
+OT  - phosporus signalling
+OT  - soybean
+EDAT- 2014/07/31 06:00
+MHDA- 2015/04/09 06:00
+PMCR- 2015/09/01
+CRDT- 2014/07/31 06:00
+PHST- 2014/07/31 06:00 [entrez]
+PHST- 2014/07/31 06:00 [pubmed]
+PHST- 2015/04/09 06:00 [medline]
+PHST- 2015/09/01 00:00 [pmc-release]
+AID - mcu147 [pii]
+AID - 10.1093/aob/mcu147 [doi]
+PST - ppublish
+SO  - Ann Bot. 2014 Sep;114(3):477-88. doi: 10.1093/aob/mcu147. Epub 2014 Jul 29.
+
+
+##### PUB RECORD #####
+## 10.1111/j.1365-313x.2010.04214.x  20345602  Yi, Jinxin et al., 2010  Yi J, Derynck MR, Li X, Telmer P, Marsolais F, Dhaubhadel S. A single-repeat MYB transcription factor, GmMYB176, regulates CHS8 gene expression and affects isoflavonoid biosynthesis in soybean. Plant J. 2010 Jun 1;62(6):1019-34. doi: 10.1111/j.1365-313X.2010.04214.x. Epub 2010 Mar 25. PMID: 20345602. ##
+
+PMID- 20345602
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20100927
+LR  - 20231213
+IS  - 1365-313X (Electronic)
+IS  - 0960-7412 (Linking)
+VI  - 62
+IP  - 6
+DP  - 2010 Jun 1
+TI  - A single-repeat MYB transcription factor, GmMYB176, regulates CHS8 gene 
+      expression and affects isoflavonoid biosynthesis in soybean.
+PG  - 1019-34
+LID - 10.1111/j.1365-313X.2010.04214.x [doi]
+AB  - Here we demonstrate that GmMYB176 regulates CHS8 expression and affects 
+      isoflavonoid synthesis in soybean. We previously established that CHS8 expression 
+      determines the isoflavonoid level in soybean seeds by comparing the transcript 
+      profiles of cultivars with different isoflavonoid contents. In the present study, 
+      a functional genomic approach was used to identify the factor that regulates CHS8 
+      expression and isoflavonoid synthesis. Candidate genes were cloned, and 
+      co-transfection assays were performed in Arabidopsis leaf protoplasts. The 
+      results showed that GmMYB176 can trans-activate the CHS8 promoter with maximum 
+      activity. Transient expression of GmMYB176 in soybean embryo protoplasts 
+      increased endogenous CHS8 transcript levels up to 169-fold after 48 h. GmMYB176 
+      encodes an R1 MYB protein, and is expressed in soybean seed during maturation. 
+      Furthermore, GmMYB176 recognizes a 23 bp motif containing a TAGT(T/A)(A/T) 
+      sequence within the CHS8 promoter. A subcellular localization study confirmed 
+      nuclear localization of GmMYB176. A predicted pST binding site for 14-3-3 protein 
+      is required for subcellular localization of GmMYB176. RNAi silencing of GmMYB176 
+      in hairy roots resulted in reduced levels of isoflavonoids, showing that GmMYB176 
+      is necessary for isoflavonoid biosynthesis. However, over-expression of GmMYB176 
+      was not sufficient to increase CHS8 transcript and isoflavonoid levels in hairy 
+      roots. We conclude that an R1 MYB transcription factor, GmMYB176, regulates CHS8 
+      expression and isoflavonoid synthesis in soybean.
+FAU - Yi, Jinxin
+AU  - Yi J
+AD  - Southern Crop Protection and Food Research Center, Agriculture and Agri-Food 
+      Canada, London, Ontario, N5V 4T3, Canada.
+FAU - Derynck, Michael R
+AU  - Derynck MR
+FAU - Li, Xuyan
+AU  - Li X
+FAU - Telmer, Patrick
+AU  - Telmer P
+FAU - Marsolais, Frederic
+AU  - Marsolais F
+FAU - Dhaubhadel, Sangeeta
+AU  - Dhaubhadel S
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20100325
+PL  - England
+TA  - Plant J
+JT  - The Plant journal : for cell and molecular biology
+JID - 9207397
+RN  - 0 (Flavonoids)
+RN  - 0 (Plant Proteins)
+RN  - 0 (RNA, Plant)
+RN  - 0 (Transcription Factors)
+SB  - IM
+CIN - Plant Signal Behav. 2010 Jul;5(7):921-3. doi: 10.4161/psb.5.7.12133. PMID: 
+      20622511
+MH  - Amino Acid Sequence
+MH  - Flavonoids/*biosynthesis
+MH  - Gene Expression Profiling
+MH  - Gene Expression Regulation, Plant
+MH  - Molecular Sequence Data
+MH  - Mutagenesis, Site-Directed
+MH  - Phylogeny
+MH  - Plant Proteins/genetics/*metabolism
+MH  - Plant Roots/metabolism
+MH  - Promoter Regions, Genetic
+MH  - RNA Interference
+MH  - RNA, Plant/genetics
+MH  - Seeds/*metabolism
+MH  - Sequence Alignment
+MH  - Sequence Analysis, DNA
+MH  - Glycine max/genetics/metabolism
+MH  - Transcription Factors/genetics/*metabolism
+EDAT- 2010/03/30 06:00
+MHDA- 2010/09/29 06:00
+CRDT- 2010/03/30 06:00
+PHST- 2010/03/30 06:00 [entrez]
+PHST- 2010/03/30 06:00 [pubmed]
+PHST- 2010/09/29 06:00 [medline]
+AID - TPJ4214 [pii]
+AID - 10.1111/j.1365-313X.2010.04214.x [doi]
+PST - ppublish
+SO  - Plant J. 2010 Jun 1;62(6):1019-34. doi: 10.1111/j.1365-313X.2010.04214.x. Epub 
+      2010 Mar 25.
+
+
+##### PUB RECORD #####
+## 10.1007/s00425-011-1445-5  21638036  Yin, Meng et al., 2011  Yin Z, Meng F, Song H, Wang X, Chao M, Zhang G, Xu X, Deng D, Yu D. GmFtsH9 expression correlates with in vivo photosystem II function: chlorophyll a fluorescence transient analysis and eQTL mapping in soybean. Planta. 2011 Oct;234(4):815-27. doi: 10.1007/s00425-011-1445-5. Epub 2011 Jun 3. PMID: 21638036. ##
+
+PMID- 21638036
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20130419
+LR  - 20231213
+IS  - 1432-2048 (Electronic)
+IS  - 0032-0935 (Linking)
+VI  - 234
+IP  - 4
+DP  - 2011 Oct
+TI  - GmFtsH9 expression correlates with in vivo photosystem II function: chlorophyll a 
+      fluorescence transient analysis and eQTL mapping in soybean.
+PG  - 815-27
+LID - 10.1007/s00425-011-1445-5 [doi]
+AB  - Filamentation temperature-sensitive H (FtsH) is an ATP-dependent zinc 
+      metalloprotease involved in diverse biological functions. There are 12 FtsH 
+      proteins in Arabidopsis, among which AtFtsH2 plays an important role in 
+      regulating the turnover of photosystem II (PSII) reaction center D1 protein and 
+      the development of the photosynthetic apparatus. Here, we have identified 11 FtsH 
+      genes in the soybean genome by a bioinformatics approach. These soybean FtsH 
+      genes corresponded to seven Arabidopsis FtsH genes, suggesting that the main 
+      characteristics of soybean FtsH genes were formed before the evolutionary split 
+      of soybean and Arabidopsis. Phylogenetic analyses allowed us to clone a soybean 
+      AtFtsH2-like gene designated as GmFtsH9. The predicted protein of GmFtsH9 
+      consists of 690 amino acids and contains three typical FtsH proteins conserved 
+      domains. The expression level of GmFtsH9 was determined in a soybean recombinant 
+      inbred line population under a pot experiment conducted for measuring chlorophyll 
+      a fluorescence transient parameters, photosynthetic CO(2) fixation rate (P (N)), 
+      and seed yield. Expression quantitative trait loci (eQTL) mapping revealed two 
+      trans-acting eQTLs for GmFtsH9. The significant correlation of gene expression 
+      level with chlorophyll a fluorescence transient parameters and the presence of 
+      overlapping eQTL (QTL) between gene expression level and chlorophyll a 
+      fluorescence transient parameters indicated that GmFtsH9 could be involved in 
+      regulating PSII function. These results further lead to the understanding of the 
+      mechanism underlying FtsH gene expression, and contribute to the development of 
+      marker-assisted selection breeding programs for modulating soybean FtsH gene 
+      expression.
+FAU - Yin, Zhitong
+AU  - Yin Z
+AD  - National Center for Soybean Improvement, National Key Laboratory of Crop Genetics 
+      and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 210095, 
+      China. ztyin@yzu.edu.cn
+FAU - Meng, Fanfan
+AU  - Meng F
+FAU - Song, Haina
+AU  - Song H
+FAU - Wang, Xiaolin
+AU  - Wang X
+FAU - Chao, Maoni
+AU  - Chao M
+FAU - Zhang, Guozheng
+AU  - Zhang G
+FAU - Xu, Xiaoming
+AU  - Xu X
+FAU - Deng, Dexiang
+AU  - Deng D
+FAU - Yu, Deyue
+AU  - Yu D
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20110603
+PL  - Germany
+TA  - Planta
+JT  - Planta
+JID - 1250576
+RN  - 0 (DNA, Plant)
+RN  - 0 (Membrane Proteins)
+RN  - 0 (Photosystem II Protein Complex)
+RN  - 0 (Plant Proteins)
+RN  - 0 (RNA, Plant)
+RN  - 1406-65-1 (Chlorophyll)
+RN  - EC 3.4.- (Metalloproteases)
+RN  - YF5Q9EJC8Y (Chlorophyll A)
+SB  - IM
+MH  - Amino Acid Sequence
+MH  - Base Sequence
+MH  - Carbon Cycle
+MH  - Chlorophyll/*metabolism
+MH  - Chlorophyll A
+MH  - Chromosome Mapping
+MH  - Cloning, Molecular
+MH  - Computational Biology
+MH  - Conserved Sequence
+MH  - DNA, Plant/genetics
+MH  - Fluorescence
+MH  - Genome, Plant/genetics
+MH  - Light
+MH  - Membrane Proteins/genetics/metabolism
+MH  - Metalloproteases/genetics/*metabolism
+MH  - Molecular Sequence Data
+MH  - Multigene Family
+MH  - Photosystem II Protein Complex/*metabolism
+MH  - Phylogeny
+MH  - Plant Proteins/genetics/*metabolism
+MH  - Plants, Genetically Modified
+MH  - Quantitative Trait Loci/*genetics
+MH  - RNA, Plant/genetics
+MH  - Seeds/enzymology/genetics/growth & development/metabolism
+MH  - Sequence Alignment
+MH  - Sequence Analysis, DNA
+MH  - Glycine max/*enzymology/genetics/growth & development/metabolism
+EDAT- 2011/06/04 06:00
+MHDA- 2013/04/23 06:00
+CRDT- 2011/06/04 06:00
+PHST- 2011/02/09 00:00 [received]
+PHST- 2011/05/17 00:00 [accepted]
+PHST- 2011/06/04 06:00 [entrez]
+PHST- 2011/06/04 06:00 [pubmed]
+PHST- 2013/04/23 06:00 [medline]
+AID - 10.1007/s00425-011-1445-5 [doi]
+PST - ppublish
+SO  - Planta. 2011 Oct;234(4):815-27. doi: 10.1007/s00425-011-1445-5. Epub 2011 Jun 3.
+
+
+##### PUB RECORD #####
+## 10.1007/s00122-024-04693-y  39134894  You, Jo et al., 2024  You HJ, Jo H, Kim JM, Kang ST, Luong NH, Kim YH, Lee S. Exploration and genetic analyses of canopy leaf pigmentation changes in soybean (Glycine max L.): unveiling a novel phenotype. Theor Appl Genet. 2024 Aug 13;137(9):202. doi: 10.1007/s00122-024-04693-y. PMID: 39134894; PMCID: PMC11319514. ##
+
+PMID- 39134894
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240813
+LR  - 20240914
+IS  - 1432-2242 (Electronic)
+IS  - 0040-5752 (Print)
+IS  - 0040-5752 (Linking)
+VI  - 137
+IP  - 9
+DP  - 2024 Aug 13
+TI  - Exploration and genetic analyses of canopy leaf pigmentation changes in soybean 
+      (Glycine max L.): unveiling a novel phenotype.
+PG  - 202
+LID - 10.1007/s00122-024-04693-y [doi]
+LID - 202
+AB  - Pigmentation changes in canopy leaves were first reported, and subsequent genetic 
+      analyses identified a major QTL associated with levels of pigmentation changes, 
+      suggesting Glyma.06G202300 as a candidate gene. An unexpected reddish-purple 
+      pigmentation in upper canopy leaves was discovered during the late reproductive 
+      stages in soybean (Glycine max L.) genotypes. Two sensitive genotypes, 'Uram' and 
+      PI 96983, exhibited anomalous canopy leaf pigmentation changes (CLPC), while 
+      'Daepung' did not. The objectives of this study were to: (i) characterize the 
+      physiological features of pigmented canopy leaves compared with non-pigmented 
+      leaves, (ii) evaluate phenotypic variation in a combined recombinant inbred line 
+      (RIL) population (N = 169 RILs) under field conditions, and (iii) genetically 
+      identify quantitative trait loci (QTL) for CLPC via joint population linkage 
+      analysis. Comparison between pigmented and normal leaves revealed different 
+      F(v)/F(m) of photosystem II, hyperspectral reflectance, and cellular properties, 
+      suggesting the pigmentation changes occur in response to an undefined abiotic 
+      stress. A highly significant QTL was identified on chromosome 6, explaining 
+      ~ 62.8% of phenotypic variance. Based on the QTL result, Glyma.06G202300 encoding 
+      flavonoid 3'-hydroxylase (F3'H) was identified as a candidate gene. In both Uram 
+      and PI 96983, a 1-bp deletion was confirmed in the third exon of Glyma.06G202300 
+      that results in a premature stop codon in both Uram and PI 96983 and a truncated 
+      F3'H protein lacking important domains. Additionally, gene expression analyses 
+      uncovered significant differences between pigmented and non-pigmented leaves. 
+      This is the first report of a novel symptom and an associated major QTL. These 
+      results will provide soybean geneticists and breeders with valuable knowledge 
+      regarding physiological changes that may affect soybean production. Further 
+      studies are required to elucidate the causal environmental stress and the 
+      underlying molecular mechanisms.
+CI  - (c) 2024. The Author(s).
+FAU - You, Hee Jin
+AU  - You HJ
+AD  - Department of Crop Science, College of Agriculture and Life Sciences, Chungnam 
+      National University, Daejeon, 34134, South Korea.
+FAU - Jo, Hyun
+AU  - Jo H
+AD  - Department of Applied Biosciences, College of Agriculture and Life Sciences, 
+      Kyungpook National University, Daegu, 41566, South Korea.
+FAU - Kim, Ji-Min
+AU  - Kim JM
+AD  - Department of Crop Science and Biotechnology, College of Bioresource Science, 
+      Dankook University, Cheonan, Chungnam, 31116, South Korea.
+FAU - Kang, Sung-Taeg
+AU  - Kang ST
+AD  - Department of Crop Science and Biotechnology, College of Bioresource Science, 
+      Dankook University, Cheonan, Chungnam, 31116, South Korea.
+FAU - Luong, Ngoc Ha
+AU  - Luong NH
+AD  - Department of Crop Science, College of Agriculture and Life Sciences, Chungnam 
+      National University, Daejeon, 34134, South Korea.
+FAU - Kim, Yeong-Ho
+AU  - Kim YH
+AD  - Department of Crop Science, College of Agriculture and Life Sciences, Chungnam 
+      National University, Daejeon, 34134, South Korea.
+FAU - Lee, Sungwoo
+AU  - Lee S
+AUID- ORCID: 0000-0003-3564-2364
+AD  - Department of Crop Science, College of Agriculture and Life Sciences, Chungnam 
+      National University, Daejeon, 34134, South Korea. sungwoolee@cnu.ac.kr.
+LA  - eng
+GR  - 2020R1C1C1013569/Ministry of Science, ICT and Future Planning/
+PT  - Journal Article
+DEP - 20240813
+PL  - Germany
+TA  - Theor Appl Genet
+JT  - TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik
+JID - 0145600
+SB  - IM
+MH  - *Glycine max/genetics/growth & development/physiology
+MH  - *Quantitative Trait Loci
+MH  - *Plant Leaves/genetics
+MH  - *Phenotype
+MH  - *Pigmentation/genetics
+MH  - *Chromosome Mapping
+MH  - *Genotype
+MH  - Genetic Linkage
+PMC - PMC11319514
+COIS- The authors have no relevant financial or non-financial interests to disclose.
+EDAT- 2024/08/13 00:42
+MHDA- 2024/08/13 06:42
+PMCR- 2024/08/13
+CRDT- 2024/08/12 23:34
+PHST- 2024/03/23 00:00 [received]
+PHST- 2024/07/04 00:00 [accepted]
+PHST- 2024/08/13 06:42 [medline]
+PHST- 2024/08/13 00:42 [pubmed]
+PHST- 2024/08/12 23:34 [entrez]
+PHST- 2024/08/13 00:00 [pmc-release]
+AID - 10.1007/s00122-024-04693-y [pii]
+AID - 4693 [pii]
+AID - 10.1007/s00122-024-04693-y [doi]
+PST - epublish
+SO  - Theor Appl Genet. 2024 Aug 13;137(9):202. doi: 10.1007/s00122-024-04693-y.
+
+
+##### PUB RECORD #####
+## 10.1105/tpc.17.00714  30670485  You, Sawikowska et al., 2019  You Y, Sawikowska A, Lee JE, Benstein RM, Neumann M, Krajewski P, Schmid M. Phloem Companion Cell-Specific Transcriptomic and Epigenomic Analyses Identify MRF1, a Regulator of Flowering. Plant Cell. 2019 Feb;31(2):325-345. doi: 10.1105/tpc.17.00714. Epub 2019 Jan 22. PMID: 30670485; PMCID: PMC6447005. ##
+
+PMID- 30670485
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200220
+LR  - 20200309
+IS  - 1532-298X (Electronic)
+IS  - 1040-4651 (Print)
+IS  - 1040-4651 (Linking)
+VI  - 31
+IP  - 2
+DP  - 2019 Feb
+TI  - Phloem Companion Cell-Specific Transcriptomic and Epigenomic Analyses Identify 
+      MRF1, a Regulator of Flowering.
+PG  - 325-345
+LID - 10.1105/tpc.17.00714 [doi]
+AB  - The phloem plays essential roles in the source-to-sink relationship and in 
+      long-distance communication, and thereby coordinates growth and development 
+      throughout the plant. Here we employed isolation of nuclei tagged in specific 
+      cell types coupled with low-input, high-throughput sequencing approaches to 
+      analyze the changes of the chromatin modifications H3K4me3 and H3K27me3 and their 
+      correlation with gene expression in the phloem companion cells (PCCs) of 
+      Arabidopsis(Arabidopsis thaliana) shoots in response to changes in photoperiod. 
+      We observed a positive correlation between changes in expression and H3K4me3 
+      levels of genes that are involved in essential PCC functions, including 
+      regulation of metabolism, circadian rhythm, development, and epigenetic 
+      modifications. By contrast, changes in H3K27me3 signal appeared to contribute 
+      little to gene expression changes. These genomic data illustrate the complex 
+      gene-regulatory networks that integrate plant developmental and physiological 
+      processes in the PCCs. Emphasizing the importance of cell-specific analyses, we 
+      identified a previously uncharacterized MORN-motif repeat protein, MORN-MOTIF 
+      REPEAT PROTEIN REGULATING FLOWERING1 (MRF1), that was strongly up-regulated in 
+      the PCCs in response to inductive photoperiod. The mrf1 mutation delayed 
+      flowering, whereas MRF1 overexpression had the opposite effect, indicating that 
+      MRF1 acts as a floral promoter.
+CI  - (c) 2019 American Society of Plant Biologists. All rights reserved.
+FAU - You, Yuan
+AU  - You Y
+AUID- ORCID: 0000-0001-5364-5185
+AD  - Max Planck Institute for Developmental Biology, Department of Molecular Biology, 
+      72076 Tubingen, Germany yuan.you@zmbp.uni-tuebingen.de markus.schmid@umu.se.
+AD  - Center for Plant Molecular Biology (ZMBP), Department of General Genetics, 
+      University Tubingen, 72076 Tubingen, Germany.
+FAU - Sawikowska, Aneta
+AU  - Sawikowska A
+AUID- ORCID: 0000-0001-5050-8513
+AD  - Department of Biometry and Bioinformatics, Institute of Plant Genetics, Polish 
+      Academy of Sciences, 60-479 Poznan, Poland.
+AD  - Department of Mathematical and Statistical Methods, Poznan University of Life 
+      Sciences, 60-637 Poznan, Poland.
+FAU - Lee, Joanne E
+AU  - Lee JE
+AUID- ORCID: 0000-0003-0333-3524
+AD  - Umea Plant Science Centre, Department of Plant Physiology, Umea University, 
+      SE-901 87 Umea, Sweden.
+FAU - Benstein, Ruben M
+AU  - Benstein RM
+AUID- ORCID: 0000-0002-5799-7572
+AD  - Umea Plant Science Centre, Department of Plant Physiology, Umea University, 
+      SE-901 87 Umea, Sweden.
+FAU - Neumann, Manuela
+AU  - Neumann M
+AUID- ORCID: 0000-0003-2778-3028
+AD  - Max Planck Institute for Developmental Biology, Department of Molecular Biology, 
+      72076 Tubingen, Germany.
+FAU - Krajewski, Pawel
+AU  - Krajewski P
+AUID- ORCID: 0000-0001-5318-9896
+AD  - Department of Biometry and Bioinformatics, Institute of Plant Genetics, Polish 
+      Academy of Sciences, 60-479 Poznan, Poland.
+FAU - Schmid, Markus
+AU  - Schmid M
+AUID- ORCID: 0000-0002-0068-2967
+AD  - Max Planck Institute for Developmental Biology, Department of Molecular Biology, 
+      72076 Tubingen, Germany yuan.you@zmbp.uni-tuebingen.de markus.schmid@umu.se.
+AD  - Umea Plant Science Centre, Department of Plant Physiology, Umea University, 
+      SE-901 87 Umea, Sweden.
+AD  - Beijing Advanced Innovation Centre for Tree Breeding by Molecular Design, Beijing 
+      Forestry University, Beijing 100083, People's Republic of China.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20190122
+PL  - England
+TA  - Plant Cell
+JT  - The Plant cell
+JID - 9208688
+RN  - 0 (Arabidopsis Proteins)
+SB  - IM
+MH  - Arabidopsis/genetics/*metabolism
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Epigenomics/methods
+MH  - Flowers/genetics/*metabolism
+MH  - Gene Expression Regulation, Plant/genetics/physiology
+MH  - Phloem/genetics/*metabolism
+MH  - Plants, Genetically Modified/genetics/*metabolism
+MH  - Promoter Regions, Genetic/*genetics
+MH  - Transcriptome/*genetics
+PMC - PMC6447005
+EDAT- 2019/01/24 06:00
+MHDA- 2020/02/23 06:00
+PMCR- 2019/01/23
+CRDT- 2019/01/24 06:00
+PHST- 2018/06/01 00:00 [received]
+PHST- 2019/01/14 00:00 [accepted]
+PHST- 2019/01/24 06:00 [pubmed]
+PHST- 2020/02/23 06:00 [medline]
+PHST- 2019/01/24 06:00 [entrez]
+PHST- 2019/01/23 00:00 [pmc-release]
+AID - tpc.17.00714 [pii]
+AID - 201700714DR1 [pii]
+AID - 10.1105/tpc.17.00714 [doi]
+PST - ppublish
+SO  - Plant Cell. 2019 Feb;31(2):325-345. doi: 10.1105/tpc.17.00714. Epub 2019 Jan 22.
+
+
+##### PUB RECORD #####
+## 10.3390/genes10120957  31766569  Yu, Chang et al., 2019  Yu Z, Chang F, Lv W, Sharmin RA, Wang Z, Kong J, Bhat JA, Zhao T. Identification of QTN and Candidate Gene for Seed-flooding Tolerance in Soybean [<i>Glycine max</i> (L.) Merr.] using Genome-Wide Association Study (GWAS). Genes (Basel). 2019 Nov 21;10(12):957. doi: 10.3390/genes10120957. PMID: 31766569; PMCID: PMC6947551. ##
+
+PMID- 31766569
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200512
+LR  - 20231213
+IS  - 2073-4425 (Electronic)
+IS  - 2073-4425 (Linking)
+VI  - 10
+IP  - 12
+DP  - 2019 Nov 21
+TI  - Identification of QTN and Candidate Gene for Seed-flooding Tolerance in Soybean 
+      [Glycine max (L.) Merr.] using Genome-Wide Association Study (GWAS).
+LID - 10.3390/genes10120957 [doi]
+LID - 957
+AB  - Seed-flooding stress is one of the major abiotic constraints severely affecting 
+      soybean yield and quality. Understanding the molecular mechanism and genetic 
+      basis underlying seed-flooding tolerance will be of greatly importance in soybean 
+      breeding. However, very limited information is available about the genetic basis 
+      of seed-flooding tolerance in soybean. The present study performed Genome-Wide 
+      Association Study (GWAS) to identify the quantitative trait nucleotides (QTNs) 
+      associated with three seed-flooding tolerance related traits, viz., germination 
+      rate (GR), normal seedling rate (NSR) and electric conductivity (EC), using a 
+      panel of 347 soybean lines and the genotypic data of 60,109 SNPs with MAF > 0.05. 
+      A total of 25 and 21 QTNs associated with all three traits were identified via 
+      mixed linear model (MLM) and multi-locus random-SNP-effect mixed linear model 
+      (mrMLM) in three different environments (JP14, HY15, and Combined). Among these 
+      QTNs, three major QTNs, viz., QTN13, qNSR-10 and qEC-7-2, were identified through 
+      both methods MLM and mrMLM. Interestingly, QTN13 located on Chr.13 has been 
+      consistently identified to be associated with all three studied traits in both 
+      methods and multiple environments. Within the 1.0 Mb physical interval 
+      surrounding the QTN13, nine candidate genes were screened for their involvement 
+      in seed-flooding tolerance based on gene annotation information and available 
+      literature. Based on the qRT-PCR and sequence analysis, only one gene designated 
+      as GmSFT (Glyma.13g248000) displayed significantly higher expression level in all 
+      tolerant genotypes compared to sensitive ones under flooding treatment, as well 
+      as revealed nonsynonymous mutation in tolerant genotypes, leading to amino acid 
+      change in the protein. Additionally, subcellular localization showed that GmSFT 
+      was localized in the nucleus and cell membrane. Hence, GmSFT was considered as 
+      the most likely candidate gene for seed-flooding tolerance in soybean. In 
+      conclusion, the findings of the present study not only increase our knowledge of 
+      the genetic control of seed-flooding tolerance in soybean, but will also be of 
+      great utility in marker-assisted selection and gene cloning to elucidate the 
+      mechanisms of seed-flooding tolerance.
+FAU - Yu, Zheping
+AU  - Yu Z
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+FAU - Chang, Fangguo
+AU  - Chang F
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+FAU - Lv, Wenhuan
+AU  - Lv W
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+FAU - Sharmin, Ripa Akter
+AU  - Sharmin RA
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+FAU - Wang, Zili
+AU  - Wang Z
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+AD  - Key Laboratory of Molecular Genetics, Guizhou Academy of Tobacco Science, Guiyang 
+      550081, China.
+FAU - Kong, Jiejie
+AU  - Kong J
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+FAU - Bhat, Javaid Akhter
+AU  - Bhat JA
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+FAU - Zhao, Tuanjie
+AU  - Zhao T
+AD  - National Center for Soybean Improvement, Key Laboratory of Biology and Genetics 
+      and Breeding for Soybean, Ministry of Agriculture, State Key Laboratory of Crop 
+      Genetics and Germplasm Enhancement, Nanjing Agricultural University, Nanjing 
+      210095, China.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20191121
+PL  - Switzerland
+TA  - Genes (Basel)
+JT  - Genes
+JID - 101551097
+RN  - 0 (Nucleotides)
+SB  - IM
+MH  - Adaptation, Physiological/*genetics
+MH  - *Floods
+MH  - Genes, Plant
+MH  - Genome-Wide Association Study
+MH  - Genotype
+MH  - *Nucleotides
+MH  - Quantitative Trait Loci
+MH  - *Seeds
+MH  - Glycine max/*genetics
+PMC - PMC6947551
+OTO - NOTNLM
+OT  - candidate gene
+OT  - genome-wide association study
+OT  - qRT-PCR
+OT  - seed-flooding tolerance
+OT  - soybean
+COIS- The authors declare no conflict of interest.
+EDAT- 2019/11/27 06:00
+MHDA- 2020/05/19 06:00
+PMCR- 2019/12/01
+CRDT- 2019/11/27 06:00
+PHST- 2019/09/30 00:00 [received]
+PHST- 2019/11/14 00:00 [revised]
+PHST- 2019/11/19 00:00 [accepted]
+PHST- 2019/11/27 06:00 [entrez]
+PHST- 2019/11/27 06:00 [pubmed]
+PHST- 2020/05/19 06:00 [medline]
+PHST- 2019/12/01 00:00 [pmc-release]
+AID - genes10120957 [pii]
+AID - genes-10-00957 [pii]
+AID - 10.3390/genes10120957 [doi]
+PST - epublish
+SO  - Genes (Basel). 2019 Nov 21;10(12):957. doi: 10.3390/genes10120957.
+
+
+##### PUB RECORD #####
+## 10.1111/pbi.14349  38600703  Yu, Hou et al., 2024  Yu TF, Hou ZH, Wang HL, Chang SY, Song XY, Zheng WJ, Zheng L, Wei JT, Lu ZW, Chen J, Zhou YB, Chen M, Sun SL, Jiang QY, Jin LG, Ma YZ, Xu ZS. Soybean steroids improve crop abiotic stress tolerance and increase yield. Plant Biotechnol J. 2024 Aug;22(8):2333-2347. doi: 10.1111/pbi.14349. Epub 2024 Apr 10. PMID: 38600703; PMCID: PMC11258977. ##
+
+PMID- 38600703
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240720
+LR  - 20261104
+IS  - 1467-7652 (Electronic)
+IS  - 1467-7644 (Print)
+IS  - 1467-7644 (Linking)
+VI  - 22
+IP  - 8
+DP  - 2024 Aug
+TI  - Soybean steroids improve crop abiotic stress tolerance and increase yield.
+PG  - 2333-2347
+LID - 10.1111/pbi.14349 [doi]
+AB  - Sterols have long been associated with diverse fields, such as cancer treatment, 
+      drug development, and plant growth; however, their underlying mechanisms and 
+      functions remain enigmatic. Here, we unveil a critical role played by a 
+      GmNF-YC9-mediated CCAAT-box transcription complex in modulating the steroid 
+      metabolism pathway within soybeans. Specifically, this complex directly activates 
+      squalene monooxygenase (GmSQE1), which is a rate-limiting enzyme in steroid 
+      synthesis. Our findings demonstrate that overexpression of either GmNF-YC9 or 
+      GmSQE1 significantly enhances soybean stress tolerance, while the inhibition of 
+      SQE weakens this tolerance. Field experiments conducted over two seasons further 
+      reveal increased yields per plant in both GmNF-YC9 and GmSQE1 overexpressing 
+      plants under drought stress conditions. This enhanced stress tolerance is 
+      attributed to the reduction of abiotic stress-induced cell oxidative damage. 
+      Transcriptome and metabolome analyses shed light on the upregulation of multiple 
+      sterol compounds, including fucosterol and soyasaponin II, in GmNF-YC9 and GmSQE1 
+      overexpressing soybean plants under stress conditions. Intriguingly, the 
+      application of soybean steroids, including fucosterol and soyasaponin II, 
+      significantly improves drought tolerance in soybean, wheat, foxtail millet, and 
+      maize. These findings underscore the pivotal role of soybean steroids in 
+      countering oxidative stress in plants and offer a new research strategy for 
+      enhancing crop stress tolerance and quality from gene regulation to chemical 
+      intervention.
+CI  - (c) 2024 The Authors. Plant Biotechnology Journal published by Society for 
+      Experimental Biology and The Association of Applied Biologists and John Wiley & 
+      Sons Ltd.
+FAU - Yu, Tai-Fei
+AU  - Yu TF
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Hou, Ze-Hao
+AU  - Hou ZH
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Wang, Hai-Long
+AU  - Wang HL
+AUID- ORCID: 0000-0003-4184-6689
+AD  - Beijing Key Laboratory of Agricultural Genetic Resources and Biotechnology, 
+      Institute of Biotechnology, Beijing Academy of Agriculture and Forestry Sciences, 
+      Beijing, China.
+FAU - Chang, Shi-Yang
+AU  - Chang SY
+AD  - Department of Histology and Embryology, Hebei Medical University, Shijiazhuang, 
+      Hebei, China.
+FAU - Song, Xin-Yuan
+AU  - Song XY
+AD  - Agro-biotechnology Research Institute, Jilin Academy of Agriculture Sciences, 
+      Changchun, China.
+FAU - Zheng, Wei-Jun
+AU  - Zheng WJ
+AD  - State Key Laboratory of Crop Stress Biology for Arid Areas/Northwest Agricultural 
+      and Forestry University, Yangling, China.
+FAU - Zheng, Lei
+AU  - Zheng L
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Wei, Ji-Tong
+AU  - Wei JT
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Lu, Zhi-Wei
+AU  - Lu ZW
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Chen, Jun
+AU  - Chen J
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Zhou, Yong-Bin
+AU  - Zhou YB
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Chen, Ming
+AU  - Chen M
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Sun, Su-Li
+AU  - Sun SL
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Jiang, Qi-Yan
+AU  - Jiang QY
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+AD  - College of Agronomy/College of Life Sciences, Jilin Agricultural University, 
+      Changchun, China.
+FAU - Jin, Long-Guo
+AU  - Jin LG
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+FAU - Ma, You-Zhi
+AU  - Ma YZ
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+AD  - College of Agronomy/College of Life Sciences, Jilin Agricultural University, 
+      Changchun, China.
+FAU - Xu, Zhao-Shi
+AU  - Xu ZS
+AUID- ORCID: 0000-0001-8028-6413
+AD  - State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop 
+      Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.
+AD  - College of Agronomy/College of Life Sciences, Jilin Agricultural University, 
+      Changchun, China.
+AD  - National Nanfan Research Institute (Sanya), Chinese Academy of Agricultural 
+      Sciences / Seed Industry Laboratory, Sanya, China.
+LA  - eng
+GR  - 2022YFF1001600/National Key Research and Development Program of China/
+GR  - 2022M720495/China Postdoctoral Science Foundation/
+GR  - 31900744/National Natural Science Foundation of China/
+GR  - 32372131/National Natural Science Foundation of China/
+GR  - B21HJ0215/Hainan Seed Industry Laboratory/
+GR  - 6234044/Beijing Natural Science Foundation/
+GR  - ZDYF2022XDNY135/Key Research and Development Program of Hainan Province/
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20240410
+PL  - England
+TA  - Plant Biotechnol J
+JT  - Plant biotechnology journal
+JID - 101201889
+RN  - 0 (Steroids)
+RN  - 0 (Plant Proteins)
+SB  - IM
+MH  - *Glycine max/genetics/physiology/metabolism
+MH  - *Stress, Physiological/genetics
+MH  - Gene Expression Regulation, Plant/drug effects
+MH  - Plants, Genetically Modified
+MH  - Steroids/metabolism
+MH  - Droughts
+MH  - Crops, Agricultural/genetics/metabolism
+MH  - Plant Proteins/metabolism/genetics
+PMC - PMC11258977
+OTO - NOTNLM
+OT  - abiotic stress
+OT  - plant steroid hormone
+OT  - regulated mechanism
+OT  - soybean (Glycine max)
+OT  - squalene monooxygenase
+COIS- The authors declare no conflicts of interest.
+EDAT- 2024/04/11 06:43
+MHDA-
