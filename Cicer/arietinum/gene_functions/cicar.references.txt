@@ -1,0 +1,123 @@
+##### PUB RECORD #####
+## 10.1007/s10681-015-1369-4  null  Ali, Azam et al., 2015  WARNING Citation not reported, given DOI only. Title: Detection of a new QTL/gene for growth habit in chickpea CaLG1 using wide and narrow crosses ##
+## Skipping retrieval of this record because there is no pubmed ID ##
+
+##### PUB RECORD #####
+## 10.1016/j.fcr.2008.11.006  null  Cobos, Winter et al., 2009  WARNING Citation not reported, given DOI only. Title: Genetic analysis of agronomic traits in a wide cross of chickpea ##
+## Skipping retrieval of this record because there is no pubmed ID ##
+
+##### PUB RECORD #####
+## 10.3389/fpls.2026.1803976  null  Gutierrez, Castro et al., 2026  WARNING Citation not reported, given DOI only. Title: Identification and characterization of the KNOTTED1-like homeobox as an active regulator of leaf development in chickpea ##
+## Skipping retrieval of this record because there is no pubmed ID ##
+
+##### PUB RECORD #####
+## 10.1007/978-1-4020-6065-6_4  null  Iruela, Castro, et al., 2007  WARNING Citation not reported, given DOI only. Title: Validation of a QTL for resistance to ascochyta blight linked to resistance to fusarium wilt race 5 in chickpea (Cicer arietinum L.) ##
+## Skipping retrieval of this record because there is no pubmed ID ##
+
+##### PUB RECORD #####
+## 10.3389/fpls.2019.00824  31333691  Ortega, Hecht et al., 2019  Ortega R, Hecht VFG, Freeman JS, Rubio J, Carrasquilla-Garcia N, Mir RR, Penmetsa RV, Cook DR, Millan T, Weller JL. Altered Expression of an <i>FT</i> Cluster Underlies a Major Locus Controlling Domestication-Related Changes to Chickpea Phenology and Growth Habit. Front Plant Sci. 2019 Jul 3;10:824. doi: 10.3389/fpls.2019.00824. PMID: 31333691; PMCID: PMC6616154. ##
+
+PMID- 31333691
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20231104
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 10
+DP  - 2019
+TI  - Altered Expression of an FT Cluster Underlies a Major Locus Controlling 
+      Domestication-Related Changes to Chickpea Phenology and Growth Habit.
+PG  - 824
+LID - 10.3389/fpls.2019.00824 [doi]
+LID - 824
+AB  - Flowering time is a key trait in breeding and crop evolution, due to its 
+      importance for adaptation to different environments and for yield. In the 
+      particular case of chickpea, selection for early phenology was essential for the 
+      successful transition of this species from a winter to a summer crop. Here, we 
+      used genetic and expression analyses in two different inbred populations to 
+      examine the genetic control of domestication-related differences in flowering 
+      time and growth habit between domesticated chickpea and its wild progenitor Cicer 
+      reticulatum. A single major quantitative trait locus for flowering time under 
+      short-day conditions [Days To Flower (DTF)3A] was mapped to a 59-gene interval on 
+      chromosome three containing a cluster of three FT genes, which collectively 
+      showed upregulated expression in domesticated relative to wild parent lines. An 
+      equally strong association with growth habit suggests a pleiotropic effect of the 
+      region on both traits. These results indicate the likely molecular explanation 
+      for the characteristic early flowering of domesticated chickpea, and the 
+      previously described growth habit locus Hg. More generally, they point to 
+      de-repression of this specific gene cluster as a conserved mechanism for 
+      achieving adaptive early phenology in temperate legumes.
+FAU - Ortega, Raul
+AU  - Ortega R
+AD  - School of Natural Sciences, University of Tasmania, Hobart, TAS, Australia.
+FAU - Hecht, Valerie F G
+AU  - Hecht VFG
+AD  - School of Natural Sciences, University of Tasmania, Hobart, TAS, Australia.
+FAU - Freeman, Jules S
+AU  - Freeman JS
+AD  - School of Natural Sciences, University of Tasmania, Hobart, TAS, Australia.
+AD  - Scion, Rotorua, New Zealand.
+FAU - Rubio, Josefa
+AU  - Rubio J
+AD  - E. Genomica y Biotecnologia, Instituto Andaluz de Investigacion y Formacion 
+      Agraria y Pesquera (IFAPA), Cordoba, Spain.
+FAU - Carrasquilla-Garcia, Noelia
+AU  - Carrasquilla-Garcia N
+AD  - Department of Plant Pathology, University of California, Davis, Davis, CA, United 
+      States.
+FAU - Mir, Reyazul Rouf
+AU  - Mir RR
+AD  - Department of Plant Pathology, University of California, Davis, Davis, CA, United 
+      States.
+AD  - Division of Genetics and Plant Breeding, Sher-e-Kashmir University of 
+      Agricultural Sciences and Technology of Kashmir, Srinagar, India.
+FAU - Penmetsa, R Varma
+AU  - Penmetsa RV
+AD  - Department of Plant Pathology, University of California, Davis, Davis, CA, United 
+      States.
+AD  - Department of Plant Sciences, University of California, Davis, Davis, CA, United 
+      States.
+FAU - Cook, Douglas R
+AU  - Cook DR
+AD  - Department of Plant Pathology, University of California, Davis, Davis, CA, United 
+      States.
+FAU - Millan, Teresa
+AU  - Millan T
+AD  - Department of Genetics ETSIAM, University of Cordoba, Cordoba, Spain.
+FAU - Weller, James L
+AU  - Weller JL
+AD  - School of Natural Sciences, University of Tasmania, Hobart, TAS, Australia.
+LA  - eng
+PT  - Journal Article
+DEP - 20190703
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC6616154
+OTO - NOTNLM
+OT  - QTL
+OT  - chickpea
+OT  - domestication
+OT  - florigen
+OT  - flowering
+OT  - growth habit
+OT  - legume
+OT  - photoperiod
+EDAT- 2019/07/25 06:00
+MHDA- 2019/07/25 06:01
+PMCR- 2019/01/01
+CRDT- 2019/07/24 06:00
+PHST- 2018/12/05 00:00 [received]
+PHST- 2019/06/07 00:00 [accepted]
+PHST- 2019/07/24 06:00 [entrez]
+PHST- 2019/07/25 06:00 [pubmed]
+PHST- 2019/07/25 06:01 [medline]
+PHST- 2019/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2019.00824 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2019 Jul 3;10:824. doi: 10.3389/fpls.2019.00824. eCollection 
+      2019.
+
+
