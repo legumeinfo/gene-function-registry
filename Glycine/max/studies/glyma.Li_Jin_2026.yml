@@ -10,14 +10,23 @@ curators:
   - Olivia Wall
 comments:
   - gene model pub name found in supplemental information under accession numbers
-phenotype_synopsis:
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
 traits:
-  - entity_name: 
-    entity: 
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
 references:
   - citation: Li, Jin et al., 2026
     doi: 10.1111/pbi.70713
     pmid: 42400310
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -30,14 +39,23 @@ curators:
   - Olivia Wall
 comments:
   - gene model pub name found in supplemental information under accession numbers
-phenotype_synopsis:
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
 traits:
-  - entity_name: 
-    entity: 
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
 references:
   - citation: Li, Jin et al., 2026
     doi: 10.1111/pbi.70713
     pmid: 42400310
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -50,14 +68,23 @@ curators:
   - Olivia Wall
 comments:
   - gene model pub name found in supplemental information under accession numbers
-phenotype_synopsis:
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
 traits:
-  - entity_name: 
-    entity: 
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
 references:
   - citation: Li, Jin et al., 2026
     doi: 10.1111/pbi.70713
     pmid: 42400310
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -70,10 +97,20 @@ curators:
   - Olivia Wall
 comments:
   - gene model pub name found in supplemental information under accession numbers
-phenotype_synopsis:
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - overexpression resulted in decreased seed length, width, thickness, and
+    weight
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
 traits:
-  - entity_name: 
-    entity: 
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
 references:
   - citation: Li, Jin et al., 2026
     doi: 10.1111/pbi.70713
