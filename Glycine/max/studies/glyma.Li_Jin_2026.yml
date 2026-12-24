@@ -1,0 +1,117 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmCRCK1a
+gene_symbol_long: Calmodulin-binding receptor-like cytoplasmic kinase 1a
+gene_model_pub_name: Glyma.02G224000
+gene_model_full_id: glyma.Wm82.gnm2.ann1.Glyma.02G224000
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene model pub name found in supplemental information under accession numbers
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
+references:
+  - citation: Li, Jin et al., 2026
+    doi: 10.1111/pbi.70713
+    pmid: 42400310
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmCRCK1b
+gene_symbol_long: Calmodulin-binding receptor-like cytoplasmic kinase 1b
+gene_model_pub_name: Glyma.11G178300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G178300
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene model pub name found in supplemental information under accession numbers
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
+references:
+  - citation: Li, Jin et al., 2026
+    doi: 10.1111/pbi.70713
+    pmid: 42400310
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmCRCK1c
+gene_symbol_long: Calmodulin-binding receptor-like cytoplasmic kinase 1c
+gene_model_pub_name: Glyma.14G190700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.14G190700
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene model pub name found in supplemental information under accession numbers
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
+references:
+  - citation: Li, Jin et al., 2026
+    doi: 10.1111/pbi.70713
+    pmid: 42400310
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmCRCK1d
+gene_symbol_long: Calmodulin-binding receptor-like cytoplasmic kinase 1d
+gene_model_pub_name: Glyma.18G064100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.18G064100
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene model pub name found in supplemental information under accession numbers
+  - involved in signaling pathways that influence plant development and stress
+    responses
+  - negative regulator of seed size and development
+  - overexpression resulted in decreased seed length, width, thickness, and
+    weight
+  - function determined through CRISPR/Cas9 knockout which resulted in larger,
+    heavier, more protein-rich seeds, and altered amino acid percentages (Cys,
+    Trp, Arg, Asp, Gly, Val and Glu)
+phenotype_synopsis: knockout results in larger, heavier, more protein-rich seeds
+traits:
+  - entity_name: seed size
+    entity: TO:0000391
+  - entity_name: seed weight
+    entity: TO:0000181
+references:
+  - citation: Li, Jin et al., 2026
+    doi: 10.1111/pbi.70713
+    pmid: 42400310
