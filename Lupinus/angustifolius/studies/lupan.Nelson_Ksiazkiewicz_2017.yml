@@ -12,6 +12,14 @@ curators:
 comments:
   - Australian breeders rely on the Ku dominant locus for breeding as it removes
     the requirement for a vernalization period.
+  - This dominant locus was observed in Western Australia as early flowering
+    off-types in a field of the late flowering cultiivar Borre (Ksiakiewics et
+    al., 2016).
+  - Two homologs of FTc are present in L. angustifolius, LanFTc1 and LanFTc2,
+    but only LanFTc1 affects vernalization sensitivity (Ksiazkiewics et al.,
+    2016).
+  - It is hypothesized that LanFTc1 is a direct descendent of an ancestral FTc
+    gene while LanFTc2 is more recent duplication (Ksiazkiewics et al., 2016).
   - LanFTc1 showed molecular and physiological concordance with plants
     exhibiting the Ku allele.
   - LanFTc1 expression dramatically increased in vernalization-responsive ku
@@ -29,6 +37,8 @@ comments:
   - An indel in the putative promoter region of intron 3 is suggested as the
     causal polymorphism resulting in the Ku vernalization-insensitive phenotype,
     but this suggestion needs more experimentation for confirmation.
+  - L. Angustifolius is the first legume species with its vernalization pathway
+    anchored in the FTc gene (Ksiazkiewicz et al., 2016).
 phenotype_synopsis: Vernalization increased LanFTc1 expression in
   vernalization-responsive lines and vernalization insensitive lines had similar
   LanFTc1 expression levels regardless of vernalization.
@@ -41,3 +51,6 @@ references:
   - citation: Nelson, Ksiazkiewicz et al., 2017
     doi: 10.1111/nph.14094
     pmid: 27418400
+  - citation: Ksiazkiewicz, Rychel et al., 2016
+    doi: 10.1186/s12864-016-3150-z
+    pmid: 27769166
