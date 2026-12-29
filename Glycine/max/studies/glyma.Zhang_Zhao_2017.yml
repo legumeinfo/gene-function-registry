@@ -5,7 +5,7 @@ gene_symbols:
 gene_symbol_long: WRINKLED 1a
 gene_model_pub_name: Glyma.15G34770
 gene_model_full_id: 
-confidence: 
+confidence: 5
 curators:
   - Olivia Wall
 comments:
@@ -14,15 +14,15 @@ comments:
   - exhibits correlated expression patterns across the eight reproductive stages
   - ABI3b binds directly to an RY cis-regulatory element in the promoter of WRI1a, influencing fatty acid biosynthesis
   - The functional counterpart to WRI1
-  - funtion determined through 
+  - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
 phenotype_synopsis: increased seed fatty acid (oil) content
 traits: 
-  - entity_name:
-    entity:
+  - entity_name: fatty acid content trait
+    entity: TO:0001170
 references:
   - citation: Zhang, Zhao et al., 2017
-    doi:
-    pmid:
+    doi: 10.1111/tpj.13533
+    pmid: 28295817
 
 ---
 scientific_name: Glycine max
@@ -31,7 +31,7 @@ gene_symbols:
 gene_symbol_long: WRINKLED 1b
 gene_model_pub_name: Glyma.08G24420 
 gene_model_full_id: 
-confidence: 
+confidence: 5
 curators:
   - Olivia Wall
 comments:
@@ -39,11 +39,60 @@ comments:
   - Transcription factor that activates genes involved in fatty acid biosynthesis
   - exhibits correlated expression patterns across the eight reproductive stages
   - Exhibits reduced function in modulating seed oil biosynthesis
+  - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
 phenotype_synopsis: increased seed fatty acid (oil) content
 traits: 
-  - entity_name: 
-    entity:
+  - entity_name: fatty acid content trait
+    entity: TO:0001170
 references:
   - citation: Zhang, Zhao et al., 2017
-    doi:
-    pmid:
+    doi: 10.1111/tpj.13533
+    pmid: 28295817
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmLEC1a
+gene_symbol_long: LEAFY COTYLEDON 1a
+gene_model_pub_name: Glyma.07G39820 
+gene_model_full_id: 
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene_model_pub_name found in supplemental information table S1
+  - Transcription factor involved in seed oil accumulation, regulatory functions are implemented by indirect and direct targeting of WRI1
+  - transgenic lines didn't reach the seed FA content as high as observed in the wild-type Arabidopsis
+  - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
+phenotype_synopsis: increased seed fatty acid (oil) content
+traits: 
+  - entity_name: fatty acid content trait
+    entity: TO:0001170
+references:
+  - citation: Zhang, Zhao et al., 2017
+    doi: 10.1111/tpj.13533
+    pmid: 28295817
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmLEC1b
+gene_symbol_long: LEAFY COTYLEDON 1b
+gene_model_pub_name: Glyma.17G00950  
+gene_model_full_id: 
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene_model_pub_name found in supplemental information table S1
+  - Transcription factor involved in seed oil accumulation, regulatory functions are implemented by indirect and direct targeting of WRI1
+  - transgenic lines didn't reach the seed FA content as high as observed in the wild-type Arabidopsis
+  - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
+phenotype_synopsis: increased seed fatty acid (oil) content
+traits: 
+  - entity_name: fatty acid content trait
+    entity: TO:0001170
+references:
+  - citation: Zhang, Zhao et al., 2017
+    doi: 10.1111/tpj.13533
+    pmid: 28295817
