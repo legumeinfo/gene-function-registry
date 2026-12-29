@@ -10,9 +10,12 @@ curators:
   - Raegan Nelson
 comments:
   - GmZTL3 expression remains constant regardless of short or long day conditions
-  - GmZTL3 is detectable in many different organs includeing roots, stem and pod wall
-  - Constitutive expression of GmZTL3 delayed flower time and produced more leaves in Arabidopsis
-phenotype_synopsis: GmZTL3 functions as a photoreceptor and plays a role in flowering time and leaf development
+  - GmZTL3 is detectable in many different organs includeing roots, stem and pod
+    wall
+  - Constitutive expression of GmZTL3 delayed flower time and produced more
+    leaves in Arabidopsis
+phenotype_synopsis: GmZTL3 functions as a photoreceptor and plays a role in
+  flowering time and leaf development
 traits:
   - entity_name: Flowering time trait
     entity: TO:0002616
@@ -25,6 +28,7 @@ references:
   - citation: Xue, Zhang et al., 2012
     doi: 10.1007/s11033-011-0875-2
     pmid: 21617948
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -36,9 +40,11 @@ confidence: 3
 curators:
   - Raegan Nelson
 comments:
-  - High expression of GmSOC1 was found in the shoot apex during the transition from vegetative growth to flowering
+  - High expression of GmSOC1 was found in the shoot apex during the transition
+    from vegetative growth to flowering
   - GmFT2a may regulate the expression of GmSOC1 during flowering
-  - Expression of GmSOC1 in the shoot apex follows a circadian rhythm during SD conditions increaseing at night
+  - Expression of GmSOC1 in the shoot apex follows a circadian rhythm during SD
+    conditions increaseing at night
 phenotype_synopsis: GmSOC1-like is a floral inducer
 traits:
   - entity_name: Flowering time trait
@@ -54,6 +60,7 @@ references:
   - citation: Na, Jian et al., 2013
     doi: 10.1007/s00299-013-1419-0
     pmid: 23636663
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -65,10 +72,14 @@ confidence: 3
 curators:
   - Raegan Nelson
 comments:
-  - High expression of GmSOC1-like was found in the shoot apex during the transition from vegetative growth to flowering
-  - Regulatory function of GmSOC1-like may be diversified in various plant organs, but its main function might be the same as GmSOC1
-  - The up-regulation of GmFT5a is earlier than that of GmSOC1-like suggesting that it is apart of promotion of GmSOC1-like
-  - Expression of GmSOC1-like in the shoot apex follows a circadian rhythm during SD conditions increaseing at night
+  - High expression of GmSOC1-like was found in the shoot apex during the
+    transition from vegetative growth to flowering
+  - Regulatory function of GmSOC1-like may be diversified in various plant
+    organs, but its main function might be the same as GmSOC1
+  - The up-regulation of GmFT5a is earlier than that of GmSOC1-like suggesting
+    that it is apart of promotion of GmSOC1-like
+  - Expression of GmSOC1-like in the shoot apex follows a circadian rhythm
+    during SD conditions increaseing at night
 phenotype_synopsis: GmSOC1-like is a floral inducer
 traits:
   - entity_name: Flowering time trait
@@ -84,36 +95,7 @@ references:
   - citation: Na, Jian et al., 2013
     doi: 10.1007/s00299-013-1419-0
     pmid: 23636663
----
-scientific_name: Glycine max
-classical_locus: qFT12-2
-gene_symbols:
-  - GmPRR37
-gene_symbol_long: Pseudo response regulator 37
-gene_model_pub_name: Glyma.12G073900
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.12G073900
-confidence: 5
-curators:
-  - Raegan Nelson
-comments:
-  - GmPRR37 is primarily expressed in unifoliate and trifoliolate leaves
-  - GmPRR37 showed diurnal expression that peaked in the afternoon ~8 h after the lights were turned on under both LD and SD conditions
-  - GmPRR37 promotes Ft1a and supressed Ft2a and FT5a expression under only LD conditions
-phenotype_synopsis: GmPRR37 delays flowering time
-traits:
-  - entity_name: Flowering time trait
-    entity: TO:0002616
-  - entity_name: negative regulation of long-day photoperiodism, flowering
-    entity: GO:0048579
-  - entity_name: positive regulation of long-day photoperiodism, flowering
-    entity: GO:004857
-references:
-  - citation: Molinari, Fuganti-Pagliarini et al., 2021
-    doi: 10.1590/1678-4685-GMB-2021-0016
-    pmid: 34919115
-  - citation: Wang, Sun et al., 2020
-    doi: 10.1111/pbi.13346
-    pmid: 31981443
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -127,7 +109,8 @@ curators:
 comments:
   - GmSVP1 is found in all floral organs
   - GmSVP1 induces flowering
-  - GmSVP1 shows high expression in reaction to low temperature, wounding and salt treatments but low expression when reacting to heat stress
+  - GmSVP1 shows high expression in reaction to low temperature, wounding and
+    salt treatments but low expression when reacting to heat stress
 phenotype_synopsis: GmSVP1 acts as a regulator for flowering
 traits:
   - entity_name: Flowering time trait
@@ -140,6 +123,7 @@ references:
     pmid: 34919115
   - citation: Zhang, Yan et al., 2016
     doi: 10.1007/s10725-016-0173-z
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -153,7 +137,8 @@ curators:
 comments:
   - GmSVP2 is found in all floral organs
   - GmSVP2 induces flowering
-  - GmSVP2 maintained relatively low expression levels to no change in expression when put under the four stressors
+  - GmSVP2 maintained relatively low expression levels to no change in
+    expression when put under the four stressors
 phenotype_synopsis: GmSVP2 acts as a regulator for flowering
 traits:
   - entity_name: Flowering time trait
@@ -166,6 +151,7 @@ references:
     pmid: 34919115
   - citation: Zhang, Yan et al., 2016
     doi: 10.1007/s10725-016-0173-z
+
 ---
 scientific_name: Glycine max
 classical_locus: D
@@ -180,7 +166,9 @@ curators:
 comments:
   - Overexpression of GmFDL19 causes early flowering
   - GmFDL19 is required for GmFT2a- and GmFT5a-regulated flowering system
-  - GmFT2a promotes early flowering through both transcriptional upregulation of and physical interaction with GmFDL19 while GmFT5a only promotes flowering through physical interaction with the protein
+  - GmFT2a promotes early flowering through both transcriptional upregulation of
+    and physical interaction with GmFDL19 while GmFT5a only promotes flowering
+    through physical interaction with the protein
 phenotype_synopsis: GmFDL19 promotes flowering in soybeans
 traits:
   - entity_name: Flowering time trait
@@ -192,6 +180,7 @@ references:
   - citation: Nan, Cao et al., 2014
     doi: 10.1371/journal.pone.0097669
     pmid: 24845624
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -203,10 +192,13 @@ confidence: 5
 curators:
   - Raegan Nelson
 comments:
-  - GmCRY1a is found in the nuclei of soybean leaf tissues and expressed throughout soybean development
-  - GmCRY1a promotes flowering by stimulating mRNA expression of the flowering time locus
+  - GmCRY1a is found in the nuclei of soybean leaf tissues and expressed
+    throughout soybean development
+  - GmCRY1a promotes flowering by stimulating mRNA expression of the flowering
+    time locus
   - GmCRY1a has a circadian rhythm in long day and short day conditions
-  - GmCRY1a is associated with the latitudinal cline in photoperiodic flowering of soybean
+  - GmCRY1a is associated with the latitudinal cline in photoperiodic flowering
+    of soybean
 phenotype_synopsis: GmCRY1a is a positive regulator of floral initiation in soybean
 traits:
   - entity_name: Flowering time trait
@@ -222,6 +214,7 @@ references:
   - citation: Shang, Li et al., 2008
     doi: 10.1073/pnas.0810585105
     pmid: 19106300
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -233,8 +226,10 @@ confidence: 5
 curators:
   - Raegan Nelson
 comments:
-  - GmCRY2a is found in the nuclei of soybean leaf tissues and expressed throughout soybean development
-  - GmCRY2a is follows a circadian rhythm in LD conditions, but is not in SD conditions
+  - GmCRY2a is found in the nuclei of soybean leaf tissues and expressed
+    throughout soybean development
+  - GmCRY2a is follows a circadian rhythm in LD conditions, but is not in SD
+    conditions
   - GmCRY2a is degraded in response to blue light
 phenotype_synopsis: GmCRY2a a role in blue light inhibition of cell elongation
 traits:
@@ -249,6 +244,7 @@ references:
   - citation: Shang, Li et al., 2008
     doi: 10.1073/pnas.0810585105
     pmid: 19106300
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -277,6 +273,7 @@ references:
     pmid: 26420429
   - citation: Suo, Lu et al., 2016
     doi: 10.1007/s11738-016-2136-4
+
 ---
 scientific_name: Glycine max
 gene_symbols:
@@ -289,9 +286,11 @@ confidence: 5
 curators:
   - Raegan Nelson
 comments:
-  - GmAPETALA1 (GmAP1) transcription was detected in both the apical inflorescence meristem and lateral floral meristems
+  - GmAPETALA1 (GmAP1) transcription was detected in both the apical
+    inflorescence meristem and lateral floral meristems
   - GmAPETALA1 (GmAP1) is a nuclear-localized transcription activator
-  - Overexpression of GmAPETALA1 (GmAP1) in tobacco leads to early flowering phenotype and some flower morphology changes in the stamen
+  - Overexpression of GmAPETALA1 (GmAP1) in tobacco leads to early flowering
+    phenotype and some flower morphology changes in the stamen
   - GmAPETALA1 (GmAP1) is a MADS-box transcription factor
 phenotype_synopsis: GmAPETALA1 (GmAP1) is involved in flowering time and morphology in soybeans
 traits:
