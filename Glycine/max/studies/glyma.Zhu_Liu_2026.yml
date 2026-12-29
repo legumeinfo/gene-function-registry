@@ -1,0 +1,38 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmSWEET38
+gene_symbol_long: Sugars Will Eventually Be Exported Transporter 38
+gene_model_pub_name: Glyma.14G160100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.14G160100
+confidence: 5
+curators:
+  - Molly Hardacre
+comments:
+  - GmSWEET38 encodes a plasma membrane-localized sugar transporter in soybeans
+    that facilitates both the influx and efflux activities of sucrose and
+    fructose
+  - GmSWEET38 is prominently expressed in the vascular tissues of roots and
+    nodules, where it controls the translocation of sugars to sink tissues
+  - Overexpression of GmSWEET38 enhances root and seed sugar contents, thereby
+    promoting nodule development and increasing seed yield, whereas
+    loss-of-function mutants show the opposite effects
+  - GmSWEET38 specifically transports fructose into the rhizosphere, which
+    enriches microbial communities that support soybean growth
+  - GmSWEET38 improves nitrogen fixation and coordinates carbon-nitrogen balance
+    within the plant by optimizing carbon allocation to nodules
+phenotype_synopsis: GmSWEET38 functions as a sugar transporter that promotes
+  nodule development and increases seed yield and quality by regulating sucrose
+  and fructose allocation to roots, seeds, and the rhizosphere
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: seed yield trait
+    entity: TO:0000905
+  - entity_name: nitrogen content
+    entity: TO:0020093
+references:
+  - citation: Zhu, Liu et al., 2025
+    doi: 10.1111/pce.70269
+    pmid: 41178244
+
