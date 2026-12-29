@@ -1,0 +1,32 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmDIS1
+gene_symbol_long: Drought-Induced SINA 1
+gene_model_pub_name: Glyma.04G235700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G235700
+confidence: 4
+curators:
+  - Molly Hardacre
+comments:
+  - GmDIS1 is a soybean gene that encodes an E3 ubiquitin ligase belonging to
+    the SINA family and is significantly induced under drought and heat stress
+    conditions
+  - Bioinformatic analyses shows that GmDIS1 acts as an ortholog to SINAT5 in
+    Arabidopsis and OsDIS1 in rice
+  - Downregulating GmDIS1 via RNA interference (RNAi) significantly enhances
+    soybean tolerance to both drought and heat stress
+  - Silencing GmDIS1 leads to increased proline and chlorophyll retention,
+    higher photochemical efficiency (Fv​/Fm​), lower reactive oxygen species,
+    and modified expression of stress-related genes like GmPAL and GmAOS
+phenotype_synopsis: Downregulation of the GmDIS1 gene results in enhanced
+  tolerance to drought and heat stress in soybean
+traits:
+  - entity_name: drought tolerance
+    entity: TO:0000276
+  - entity_name: high temperature stress response
+    entity: TO:0000259
+references:
+  - citation: Tiwari, Singh et al., 2026
+    doi: 10.1111/plb.70151
+    pmid: 41329599
