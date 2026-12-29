@@ -1,0 +1,65 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmBES1-1
+gene_symbol_long: Bri1-EMS-suppressor 1
+gene_model_pub_name: Gm17g248900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G248900
+confidence: 5
+curators:
+  - Olivia Wall
+  - Amy Pollpeter
+comments:
+  - Component of brassinosteroid (BR) signaling that negatively regulates
+    nodulation in soybean by dampening nodulation factor signaling (NF) and
+    nodule formation.
+  - Required for the BR-mediated inhibition of nodulation.
+  - Directly interacts with GmNSP1 and GmNSP2 to inhibit their interaction, and
+    the DNA-binding activity of GmNSP1
+  - Function determined through RNAi, protein interaction assays, DNA binding
+    assays.
+  - RNAi knockdown experiments resulted in enhanced nodulation.
+  - Gain-of-function transgenic plants showed reduction in nodule number and
+    nodule density.
+phenotype_synopsis: Overexpression of gain-of-function mutants results in
+  reduced nodulation (nodule density and nodule number).
+traits:
+  - entity_name: nodulation
+    entity: GO:0009877
+references:
+  - citation: Chen, Hu et al., 2023
+    doi: 10.1016/j.xplc.2023.100627
+    pmid: 37208896
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmBRI1b
+gene_symbol_long: Brassinosteroid Insensitive 1
+gene_model_pub_name: Glyma.04g218300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G218300
+confidence: 5
+curators:
+  - Olivia Wall
+  - Amy Pollpeter
+comments:
+  - Encodes a brassinosteroid (BR) receptor in soybean.
+  - Negatively regulated nodulation in trasnsgenic soybean hairy roots and
+    stable transgenic soybean plants.
+  - Intiates the BR signaling pathway leading to nodulation inhibition.
+  - Function determined through RNAi knockout in hairy roots, transgenic
+    expression experiments, and chemical treatment sensitivity assays.
+  - RNAi knock-out in hairy roots resulted in enhanced nodulation.
+  - Over-expression in stable transgenic plants resulted in reduced nodule
+    density and nodule number.
+  - Transgenic plants over-expressing GmBRI1 showed increased susceptibility to
+    epibrassinolide (eBL) treatment resulting in decreased nodulation.
+phenotype_synopsis: Over-expression results in reduced nodulation (nodule
+  density and nodule number).
+traits:
+  - entity_name: nodulation
+    entity: GO:0009877
+references:
+  - citation: Chen, Hu et al., 2023
+    doi: 10.1016/j.xplc.2023.100627
+    pmid: 37208896
