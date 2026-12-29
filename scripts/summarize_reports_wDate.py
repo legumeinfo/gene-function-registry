@@ -83,8 +83,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path('.'),
                         help='Registry root (default: current directory)')
-    parser.add_argument('--output', type=Path, default=Path('Stats/registry_summary.txt'),
-                        help='Text output file (default: Stats/registry_summary.txt)')
+    parser.add_argument('--output', type=Path, default=Path('stats/registry_summary.txt'),
+                        help='Text output file (default: stats/registry_summary.txt)')
     args = parser.parse_args()
     paths = sorted(args.root.glob('*/*/gene_functions/*.report.txt'))
     if not paths:
