@@ -2,6 +2,8 @@
 scientific_name: Medicago truncatula
 gene_symbols:
   - MtCYCLOPS
+  - MtIPD3
+gene_symbol_long: CYCLOPS; also Interacting Protein of DMI3
 gene_model_pub_name: Medtr5g026850
 gene_model_full_id: medtr.A17_HM341.gnm4.ann2.Medtr5g026850
 confidence: 5

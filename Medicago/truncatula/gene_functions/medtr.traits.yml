@@ -135,6 +135,32 @@ references:
 ---
 scientific_name: Medicago truncatula
 gene_symbols:
+  - MtHAP2.1
+gene_model_pub_name: Medtr1g056530
+gene_model_full_id: medtr.A17_HM341.gnm4.ann2.Medtr1g056530
+confidence: 5
+curators:
+  - Steven Cannon
+phenotype_synopsis: Small and nonfunctional nodules arrested in growth when
+  both normally spliced and alternatively spliced variants repressed. When only
+  the alternative spliced form repressed the nodules are small but still fix
+  nitrogen successfully.
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: root nodule
+    entity: PO:0003023
+references:
+  - citation: Chen, Liu et al., 2015
+    doi: 10.3389/fpls.2015.00575
+    pmid: 26284091
+  - citation: Oellrich, Walls et al., 2015
+    doi: 10.1186/s13007-015-0053-y
+    pmid: 25774204
+
+---
+scientific_name: Medicago truncatula
+gene_symbols:
   - MtFULc
 gene_symbol_long: FRUITFULL
 gene_model_pub_name: Medtr7g016630
@@ -398,32 +424,6 @@ references:
   - citation: Cheng, Peng et al., 2012
     doi: 10.1111/j.1469-8137.2012.04147.x
     pmid: 22530598
-  - citation: Oellrich, Walls et al., 2015
-    doi: 10.1186/s13007-015-0053-y
-    pmid: 25774204
-
----
-scientific_name: Medicago truncatula
-gene_symbols:
-  - MtHAP2.1
-gene_model_pub_name: Medtr1g056530
-gene_model_full_id: medtr.A17_HM341.gnm4.ann2.Medtr1g056530
-confidence: 5
-curators:
-  - Steven Cannon
-phenotype_synopsis: Small and nonfunctional nodules arrested in growth when
-  both normally spliced and alternatively spliced variants repressed. When only
-  the alternative spliced form repressed the nodules are small but still fix
-  nitrogen successfully.
-traits:
-  - entity_name: root nodule morphology trait
-    entity: TO:0000898
-  - entity_name: root nodule
-    entity: PO:0003023
-references:
-  - citation: Chen, Liu et al., 2015
-    doi: 10.3389/fpls.2015.00575
-    pmid: 26284091
   - citation: Oellrich, Walls et al., 2015
     doi: 10.1186/s13007-015-0053-y
     pmid: 25774204
@@ -2152,6 +2152,37 @@ references:
 ---
 scientific_name: Medicago truncatula
 gene_symbols:
+  - MtTCP18
+gene_symbol_long: TEOSINTE BRANCHED1/CYCLOIDEA/PROLIFERATING CELL FACTOR
+gene_model_pub_name: Medtr4g111935
+gene_model_full_id: medtr.A17_HM341.gnm4.ann2.Medtr4g111935
+confidence: 5
+curators:
+  - Raegan Nelson
+comments:
+  - The expression pattern of MtTCP18 suggests that it may play a role in
+      axillary bud development
+  - MtTCP18 is highly expressed in pods and axillary buds
+  - MtTCP18 encodes a nuclear protein functioning as transcriptional activator
+  - MtTCP18 likely supresses Auxin-related gene expression
+  - MtTcP18 is highly conserved with Arabidopsis gene BRC1 (BRANCHED1)
+phenotype_synopsis: MtTCP18 regulates plant height, branch number and axillary
+  bud synthesis
+traits:
+  - entity_name: Plant Height
+    entity: TO:0000207
+  - entity_name: Axillary bud morphology trait
+    entity: TO:0000790
+  - entity_name: Primary Branch number
+    entity: TO:0000547
+references:
+  - citation: Su, Zheng et al., 2024
+    doi: 10.3390/plants13071012
+    pmid: 38611541
+
+---
+scientific_name: Medicago truncatula
+gene_symbols:
   - MtCML42
 gene_symbol_long: Calmodulin-Like Protein 42
 gene_model_pub_name: Medtr7g090450
@@ -2191,37 +2222,6 @@ references:
   - citation: Sun, Yu et al., 2020
     doi: 10.3390/ijms21197142
     pmid: 32992668
-
----
-scientific_name: Medicago truncatula
-gene_symbols:
-  - MtTCP18
-gene_symbol_long: TEOSINTE BRANCHED1/CYCLOIDEA/PROLIFERATING CELL FACTOR
-gene_model_pub_name: Medtr4g111935
-gene_model_full_id: medtr.A17_HM341.gnm4.ann2.Medtr4g111935
-confidence: 5
-curators:
-  - Raegan Nelson
-comments:
-  - The expression pattern of MtTCP18 suggests that it may play a role in
-      axillary bud development
-  - MtTCP18 is highly expressed in pods and axillary buds
-  - MtTCP18 encodes a nuclear protein functioning as transcriptional activator
-  - MtTCP18 likely supresses Auxin-related gene expression
-  - MtTcP18 is highly conserved with Arabidopsis gene BRC1 (BRANCHED1)
-phenotype_synopsis: MtTCP18 regulates plant height, branch number and axillary
-  bud synthesis
-traits:
-  - entity_name: Plant Height
-    entity: TO:0000207
-  - entity_name: Axillary bud morphology trait
-    entity: TO:0000790
-  - entity_name: Primary Branch number
-    entity: TO:0000547
-references:
-  - citation: Su, Zheng et al., 2024
-    doi: 10.3390/plants13071012
-    pmid: 38611541
 
 ---
 scientific_name: Medicago truncatula

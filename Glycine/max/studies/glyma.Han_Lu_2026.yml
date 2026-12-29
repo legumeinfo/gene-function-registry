@@ -1,5 +1,5 @@
 ---
-Scientific name: Glycine max
+scientific_name: Glycine max
 gene_symbols:
   - GmGSTF8
 gene_symbol_long: Glutathione S-transferase phi class 8
@@ -44,7 +44,7 @@ references:
     pmid: 33864651
 
 ---
-Scientific name: Glycine max
+scientific_name: Glycine max
 gene_symbols:
   - GmGSTF11
 gene_symbol_long: Glutathione S-transferase phi class 11

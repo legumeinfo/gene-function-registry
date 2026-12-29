@@ -36,6 +36,6 @@ traits:
   - entity_name: seed protein content
     entity: TO:0000490
 references:
-  - citation: Li , Yang et al., 2025
+  - citation: Li, Yang et al., 2025
     doi: 10.1038/s41467-025-65598-y
     pmid: 41298463

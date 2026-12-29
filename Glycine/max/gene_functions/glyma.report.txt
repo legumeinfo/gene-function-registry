@@ -1,10 +1,9 @@
 
-Status for Glycine max (glyma) as of 2026-11-12:
+Status for Glycine max (glyma) as of 2026-12-22:
 
 Count  gene_symbols; Summary for glyma
   --------------------------------------------------
    2	GmAP1
-   2	GmNFR1α
    1	Gm-BIK1-6
    1	Gm-JAG1
    1	Gm-SYP38
@@ -19,6 +18,7 @@ Count  gene_symbols; Summary for glyma
    1	GmAMF1;2
    1	GmAMF1;3
    1	GmAMF1;4
+   1	GmANKTM21
    1	GmANR1
    1	GmANR2
    1	GmAOC3
@@ -46,6 +46,7 @@ Count  gene_symbols; Summary for glyma
    1	GmBTB/POZ
    1	GmbZIP123
    1	Gmbzip5
+   1	GmbZip9
    1	GmBZR1
    1	GmC/VIF2
    1	GmCAD9L
@@ -66,7 +67,10 @@ Count  gene_symbols; Summary for glyma
    1	GmCrRLK1L2
    1	GmCRY1a
    1	GmCRY2a
-   1	GMCXE31
+   1	GmCXE31
+   1	GmCYB5-4
+   1	GmCYCLOPS1
+   1	GmCYCLOPS2
    1	GmD1
    1	GmD2
    1	GmDGAT1A
@@ -144,6 +148,9 @@ Count  gene_symbols; Summary for glyma
    1	GmGBP1
    1	GmGI
    1	GmGIF5
+   1	GmGLY1
+   1	GmGSTF11
+   1	GmGSTF8
    1	GmHC1
    1	GmHY2a
    1	GmIAA9
@@ -188,14 +195,18 @@ Count  gene_symbols; Summary for glyma
    1	GmMYB68
    1	GmMYB84
    1	GmMYBA1
+   1	GmMYBA2
    1	GmMYBA3
    1	GmMYBLJ
+   1	GmMYBR
    1	GmMYBR1
    1	GmN:IFR
    1	GmNAC6
    1	GmNARK
    1	GmNF-YC4
    1	GmNF-YC9
+   1	GmNFR1α
+   1	GmNFR1β
    1	GmNFYA
    1	GmNFYA5
    1	GmNIC1
@@ -234,6 +245,7 @@ Count  gene_symbols; Summary for glyma
    1	GmRIC2
    1	GmRIN1
    1	GmRj2
+   1	GmRsv3
    1	GmSACPD-C
    1	GmSAT1
    1	GmSCAMP4
@@ -242,6 +254,7 @@ Count  gene_symbols; Summary for glyma
    1	GmSFT
    1	GmSHMT08
    1	GmSK2
+   1	GmSMS6
    1	GmSNAP18
    1	GmSOC1
    1	GmSOC1-like
@@ -293,15 +306,18 @@ Count  gene_symbols; Summary for glyma
    1	GmVTL1b
    1	GmW1
    1	GmWAK1
+   1	GmWRI14-like
+   1	GmWRKY20
    1	GmYSL7
    1	GmZAT10-1
    1	GmZTL3
    1	Rhg1-GmAAT
-Total for gene_symbols: 296
+Total for gene_symbols: 310
   --------------------------------------------------
 
 Count  gene_model_full_id; Summary for glyma
   --------------------------------------------------
+   2	glyma.Wm82.gnm4.ann1.Glyma.09G235100
    2	glyma.Wm82.gnm4.ann1.Glyma.12G073900
    2	glyma.Wm82.gnm4.ann1.Glyma.17G221100
    1	glyma.Wm82.gnm1.ann1.Glyma06g43050
@@ -313,6 +329,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.01G009600
    1	glyma.Wm82.gnm4.ann1.Glyma.01G023500
    1	glyma.Wm82.gnm4.ann1.Glyma.01G134600
+   1	glyma.Wm82.gnm4.ann1.Glyma.01G149500
    1	glyma.Wm82.gnm4.ann1.Glyma.01G156000
    1	glyma.Wm82.gnm4.ann1.Glyma.01G172600
    1	glyma.Wm82.gnm4.ann1.Glyma.01G178000
@@ -331,12 +348,14 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.02G152800
    1	glyma.Wm82.gnm4.ann1.Glyma.02G159100
    1	glyma.Wm82.gnm4.ann1.Glyma.02G168000
+   1	glyma.Wm82.gnm4.ann1.Glyma.02G208700
    1	glyma.Wm82.gnm4.ann1.Glyma.02G227200
    1	glyma.Wm82.gnm4.ann1.Glyma.02G240400
    1	glyma.Wm82.gnm4.ann1.Glyma.02G247100
    1	glyma.Wm82.gnm4.ann1.Glyma.02G270800
    1	glyma.Wm82.gnm4.ann1.Glyma.02G303800
    1	glyma.Wm82.gnm4.ann1.Glyma.02G304700
+   1	glyma.Wm82.gnm4.ann1.Glyma.03G080100
    1	glyma.Wm82.gnm4.ann1.Glyma.03G130600
    1	glyma.Wm82.gnm4.ann1.Glyma.03G171600
    1	glyma.Wm82.gnm4.ann1.Glyma.03G209400
@@ -350,7 +369,9 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.04G044900
    1	glyma.Wm82.gnm4.ann1.Glyma.04G050200
    1	glyma.Wm82.gnm4.ann1.Glyma.04G051000
+   1	glyma.Wm82.gnm4.ann1.Glyma.04G078300
    1	glyma.Wm82.gnm4.ann1.Glyma.04G101500
+   1	glyma.Wm82.gnm4.ann1.Glyma.04G116500
    1	glyma.Wm82.gnm4.ann1.Glyma.04G143300
    1	glyma.Wm82.gnm4.ann1.Glyma.04G156400
    1	glyma.Wm82.gnm4.ann1.Glyma.04G177700
@@ -390,6 +411,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.07G202300
    1	glyma.Wm82.gnm4.ann1.Glyma.07G223200
    1	glyma.Wm82.gnm4.ann1.Glyma.08G002100
+   1	glyma.Wm82.gnm4.ann1.Glyma.08G021900
    1	glyma.Wm82.gnm4.ann1.Glyma.08G062000
    1	glyma.Wm82.gnm4.ann1.Glyma.08G062100
    1	glyma.Wm82.gnm4.ann1.Glyma.08G063700
@@ -416,7 +438,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.09G167000
    1	glyma.Wm82.gnm4.ann1.Glyma.09G185500
    1	glyma.Wm82.gnm4.ann1.Glyma.09G210800
-   1	glyma.Wm82.gnm4.ann1.Glyma.09G235100
+   1	glyma.Wm82.gnm4.ann1.Glyma.09G213700
    1	glyma.Wm82.gnm4.ann1.Glyma.09G235300
    1	glyma.Wm82.gnm4.ann1.Glyma.09G266200
    1	glyma.Wm82.gnm4.ann1.Glyma.10G006600
@@ -440,6 +462,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.10G278000
    1	glyma.Wm82.gnm4.ann1.Glyma.11G003200
    1	glyma.Wm82.gnm4.ann1.Glyma.11G027400
+   1	glyma.Wm82.gnm4.ann1.Glyma.11G108300
    1	glyma.Wm82.gnm4.ann1.Glyma.11G124200
    1	glyma.Wm82.gnm4.ann1.Glyma.11G148362
    1	glyma.Wm82.gnm4.ann1.Glyma.11G149900
@@ -448,6 +471,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.11G170300
    1	glyma.Wm82.gnm4.ann1.Glyma.11G171400
    1	glyma.Wm82.gnm4.ann1.Glyma.11G203400
+   1	glyma.Wm82.gnm4.ann1.Glyma.11G212900
    1	glyma.Wm82.gnm4.ann1.Glyma.11G238800
    1	glyma.Wm82.gnm4.ann1.Glyma.11G240200
    1	glyma.Wm82.gnm4.ann1.Glyma.11G246200
@@ -489,6 +513,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.14G188000
    1	glyma.Wm82.gnm4.ann1.Glyma.14G194300
    1	glyma.Wm82.gnm4.ann1.Glyma.14G195000
+   1	glyma.Wm82.gnm4.ann1.Glyma.14G204700
    1	glyma.Wm82.gnm4.ann1.Glyma.14G216800
    1	glyma.Wm82.gnm4.ann1.Glyma.15G012100
    1	glyma.Wm82.gnm4.ann1.Glyma.15G014800
@@ -499,6 +524,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.15G080200
    1	glyma.Wm82.gnm4.ann1.Glyma.15G117700
    1	glyma.Wm82.gnm4.ann1.Glyma.15G152900
+   1	glyma.Wm82.gnm4.ann1.Glyma.15G160600
    1	glyma.Wm82.gnm4.ann1.Glyma.15G170300
    1	glyma.Wm82.gnm4.ann1.Glyma.15G174800
    1	glyma.Wm82.gnm4.ann1.Glyma.15G222300
@@ -525,6 +551,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.18G017200
    1	glyma.Wm82.gnm4.ann1.Glyma.18G022400
    1	glyma.Wm82.gnm4.ann1.Glyma.18G022500
+   1	glyma.Wm82.gnm4.ann1.Glyma.18G043700
    1	glyma.Wm82.gnm4.ann1.Glyma.18G061100
    1	glyma.Wm82.gnm4.ann1.Glyma.18G062000
    1	glyma.Wm82.gnm4.ann1.Glyma.18G065600
@@ -558,6 +585,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm4.ann1.Glyma.19G260900
    1	glyma.Wm82.gnm4.ann1.Glyma.19G263500
    1	glyma.Wm82.gnm4.ann1.Glyma.20G005900
+   1	glyma.Wm82.gnm4.ann1.Glyma.20G013000
    1	glyma.Wm82.gnm4.ann1.Glyma.20G035700
    1	glyma.Wm82.gnm4.ann1.Glyma.20G070100
    1	glyma.Wm82.gnm4.ann1.Glyma.20G085100
@@ -571,7 +599,7 @@ Count  gene_model_full_id; Summary for glyma
    1	glyma.Wm82.gnm6.ann1.Glyma.09G073600
    1	glyma.Zh13.gnm2.ann1.SoyZH13_02G084000
    1	glyma.Zh13.gnm2.ann1.SoyZH13_13G057501
-Total for gene_model_full_id: 271
+Total for gene_model_full_id: 285
   --------------------------------------------------
 
 Count  Primary symbol   gene_model_full_id ; Summary for glyma
@@ -590,6 +618,7 @@ Count  Primary symbol   gene_model_full_id ; Summary for glyma
    1	GmAMF1;2	glyma.Wm82.gnm4.ann1.Glyma.13G253700
    1	GmAMF1;3	glyma.Wm82.gnm4.ann1.Glyma.08G064500
    1	GmAMF1;4	glyma.Wm82.gnm4.ann1.Glyma.07G184900
+   1	GmANKTM21	glyma.Wm82.gnm4.ann1.Glyma.15G160600
    1	GmANR1	glyma.Wm82.gnm4.ann1.Glyma.08G062000
    1	GmANR2	glyma.Wm82.gnm4.ann1.Glyma.08G062100
    1	GmAOC3	glyma.Wm82.gnm4.ann1.Glyma.19G044900
@@ -617,6 +646,7 @@ Count  Primary symbol   gene_model_full_id ; Summary for glyma
    1	GmBTB/POZ	glyma.Wm82.gnm4.ann1.Glyma.04G244900
    1	GmbZIP123	glyma.Wm82.gnm4.ann1.Glyma.06G010200
    1	Gmbzip5	glyma.Wm82.gnm4.ann1.Glyma.15G014800
+   1	GmbZip9	glyma.Wm82.gnm4.ann1.Glyma.04G078300
    1	GmBZR1	glyma.Wm82.gnm4.ann1.Glyma.17G221100
    1	GmC/VIF2	glyma.Wm82.gnm4.ann1.Glyma.17G036400
    1	GmCAD9L	glyma.Wm82.gnm4.ann1.Glyma.08G145900
@@ -637,7 +667,10 @@ Count  Primary symbol   gene_model_full_id ; Summary for glyma
    1	GmCrRLK1L2	glyma.Wm82.gnm4.ann1.Glyma.02G122000
    1	GmCRY1a	glyma.Wm82.gnm4.ann1.Glyma.04G101500
    1	GmCRY2a	glyma.Wm82.gnm4.ann1.Glyma.10G180600
-   1	GMCXE31	glyma.Wm82.gnm4.ann1.Glyma.09G157600
+   1	GmCXE31	glyma.Wm82.gnm4.ann1.Glyma.09G157600
+   1	GmCYB5-4	glyma.Wm82.gnm4.ann1.Glyma.03G080100
+   1	GmCYCLOPS1	glyma.Wm82.gnm4.ann1.Glyma.01G149500
+   1	GmCYCLOPS2	glyma.Wm82.gnm4.ann1.Glyma.09G213700
    1	GmD1	glyma.Wm82.gnm4.ann1.Glyma.01G214600
    1	GmD2	glyma.Wm82.gnm4.ann1.Glyma.11G027400
    1	GmDGAT1A	glyma.Wm82.gnm4.ann1.Glyma.13G106100
@@ -710,6 +743,9 @@ Count  Primary symbol   gene_model_full_id ; Summary for glyma
    1	GmGBP1	glyma.Wm82.gnm4.ann1.Glyma.01G008600
    1	GmGI	glyma.Wm82.gnm4.ann1.Glyma.10G221500
    1	GmGIF5	glyma.Wm82.gnm4.ann1.Glyma.10G164100
+   1	GmGLY1	glyma.Wm82.gnm4.ann1.Glyma.11G108300
+   1	GmGSTF11	glyma.Wm82.gnm4.ann1.Glyma.18G043700
+   1	GmGSTF8	glyma.Wm82.gnm4.ann1.Glyma.11G212900
    1	GmHY2a	glyma.Wm82.gnm4.ann1.Glyma.02G304700
    1	GmIAA9	glyma.Wm82.gnm4.ann1.Glyma.08G207900
    1	GmIDD	glyma.Wm82.gnm4.ann1.Glyma.14G095900
@@ -746,8 +782,10 @@ Count  Primary symbol   gene_model_full_id ; Summary for glyma
    1	GmMYB68	glyma.Wm82.gnm4.ann1.Glyma.04G042300
    1	GmMYB84	glyma.Wm82.gnm4.ann1.Glyma.05G234600
    1	GmMYBA1	glyma.Wm82.gnm4.ann1.Glyma.09G235300
+   1	GmMYBA2	glyma.Wm82.gnm4.ann1.Glyma.09G235100
    1	GmMYBA3	glyma.Wm82.gnm4.ann1.Glyma.18G262000
    1	GmMYBLJ	glyma.Wm82.gnm4.ann1.Glyma.04G051000
+   1	GmMYBR	glyma.Wm82.gnm4.ann1.Glyma.20G013000
    1	GmMYBR1	glyma.Wm82.gnm4.ann1.Glyma.02G247100
    1	GmN:IFR	glyma.Wm82.gnm4.ann1.Glyma.01G172600
    1	GmNAC6	glyma.Wm82.gnm4.ann1.Glyma.12G022700
@@ -792,12 +830,14 @@ Count  Primary symbol   gene_model_full_id ; Summary for glyma
    1	GmRIC2	glyma.Wm82.gnm4.ann1.Glyma.06G284100
    1	GmRIN1	glyma.Wm82.gnm4.ann1.Glyma.12G224600
    1	GmRj2	glyma.Wm82.gnm4.ann1.Glyma.16G212300
+   1	GmRsv3	glyma.Wm82.gnm4.ann1.Glyma.14G204700
    1	GmSACPD-C	glyma.Wm82.gnm4.ann1.Glyma.14G121400
    1	GmSCAMP4	glyma.Wm82.gnm4.ann1.Glyma.09G210800
    1	GmSERK1	glyma.Wm82.gnm4.ann1.Glyma.10G218800
    1	GmSFT	glyma.Wm82.gnm4.ann1.Glyma.13G248000
    1	GmSHMT08	glyma.Wm82.gnm4.ann1.Glyma.08G108900
    1	GmSK2	glyma.Wm82.gnm4.ann1.Glyma.12G129600
+   1	GmSMS6	glyma.Wm82.gnm4.ann1.Glyma.02G208700
    1	GmSNAP18	glyma.Wm82.gnm4.ann1.Glyma.18G022500
    1	GmSOC1	glyma.Wm82.gnm4.ann1.Glyma.18G224500
    1	GmSOC1-like	glyma.Wm82.gnm4.ann1.Glyma.09G266200
@@ -843,11 +883,13 @@ Count  Primary symbol   gene_model_full_id ; Summary for glyma
    1	GmVTL1b	glyma.Wm82.gnm4.ann1.Glyma.08G076300
    1	GmW1	glyma.Zh13.gnm2.ann1.SoyZH13_13G057501
    1	GmWAK1	glyma.Wm82.gnm4.ann1.Glyma.09G027700
+   1	GmWRI14-like	glyma.Wm82.gnm4.ann1.Glyma.04G116500
+   1	GmWRKY20	glyma.Wm82.gnm4.ann1.Glyma.08G021900
    1	GmYSL7	glyma.Wm82.gnm4.ann1.Glyma.11G203400
    1	GmZAT10-1	glyma.Wm82.gnm4.ann1.Glyma.04G044900
    1	GmZTL3	glyma.Wm82.gnm4.ann1.Glyma.15G174800
    1	Rhg1-GmAAT	glyma.Wm82.gnm4.ann1.Glyma.18G022400
-Total for Primary symbol: 271
+Total for Primary symbol: 285
   --------------------------------------------------
 
 Count  PMID   DOI   Citation; Summary for glyma
@@ -887,6 +929,7 @@ Count  PMID   DOI   Citation; Summary for glyma
    3	40394901	10.1016/j.xplc.2025.101378	He, Liu et al., 2025
    3	40636009	10.3389/fpls.2025.1606321	Knizia, Anil et al., 2025
    3	41408752	10.1016/j.xplc.2025.101678	Yang, Ding et al., 2025
+   3	42341177	10.1093/plphys/kiag421	Jiao, Zhao et al., 2026
    3	N/A	10.1016/j.cj.2022.12.003	Zhou, Li et al., 2022
    3	N/A	10.2135/cropsci2014.03.0228	Kong, Nan et al., 2014
    2	12228359	10.1104/pp.107.1.253	Chao, Liu et al., 1995
@@ -905,6 +948,7 @@ Count  PMID   DOI   Citation; Summary for glyma
    2	24372721	10.1111/tpj.12419	Fang, Li et al., 2014
    2	24452833	10.1007/s11103-014-0172-2	Pant, Matsye et al., 2014
    2	24465684	10.1371/journal.pone.0085754	Wu, Price et al., 2014
+   2	24528861	10.1016/j.chom.2014.01.011	Sing, Katzer et al., 2014
    2	24673766	10.1111/jipb.12201	Hayashi, Gresshoff et al., 2014
    2	25452420	10.1534/g3.114.015255	Campbell, Mani et al., 2014
    2	26134161	10.1104/pp.15.00763	Xu, Yamagishi et al., 2015
@@ -928,6 +972,8 @@ Count  PMID   DOI   Citation; Summary for glyma
    2	33458938	10.1111/jipb.13070	Yue, Li et al., 2021
    2	33504790	10.1038/s41467-020-20883-w	Jin, Klasfeld et al., 2021
    2	33742087	10.1038/s42003-021-01889-6	Vadivel, Anguraj et al., 2021
+   2	33825878	10.1093/jxb/erab152	Gao, Han et al., 2021
+   2	33864651	10.1111/tpj.15276	Tamang, Li et al., 2021
    2	33918544	10.3390/ijms22083877	Ma, Sun et al., 2021
    2	34245624	10.1111/tpj.15414	Wang, Li et al., 2021
    2	34587329	10.1111/tpj.15520	Zhuang, Xue et al., 2021
@@ -938,11 +984,14 @@ Count  PMID   DOI   Citation; Summary for glyma
    2	35574141	10.3389/fpls.2022.889066	Dietz, Chan et al., 2022
    2	35840482	10.1016/j.tplants.2022.07.002	Hasan, Corpas et al., 2022
    2	36107150	10.1111/jipb.13364	Wu, Wang et al., 2022
+   2	37006191	10.1111/tpj.16222	Sinha, Induri et al., 2023
    2	38600703	10.1111/pbi.14349	Yu, Hou et al., 2024
    2	40060180	10.1007/s42994-024-00192-2	Wang, Liu et al., 2024
    2	40076746	10.3390/ijms26052123	Wang, He et al., 2025
    2	40375436	10.1111/ppl.70260	Cai, Li et al., 2025
    2	40839861	10.1111/tpj.70435	Sun, Li et al., 2025
+   2	42331038	10.1016/j.plantsci.2026.113287	Lei, Liu et al., 2026
+   2	42436371	10.1186/s12870-026-09501-x	Han, Lu et al., 2026
    2	42546645	10.1016/j.jhazmat.2026.142928	Zikun, Yu et al., 2026
    2	N/A	10.1007/s10725-016-0173-z	Zhang, Yan et al., 2016
    2	N/A	10.1007/s11032-012-9707-x	Head, Katie, et al., 2012
@@ -959,6 +1008,7 @@ Count  PMID   DOI   Citation; Summary for glyma
    2	N/A	10.2134/agronmonogr16.3ed.c5	Palmer, Pfeiffer et al., 2004
    2	N/A	10.3390/agronomy3010117	Tsubokura, Matsumura et al., 2013
    1	11299373	10.1104/pp.125.4.1941	Hegeman, Good et al., 2001
+   1	11756284	10.2135/cropsci2002.2650	Jeong, Kristipati et al., 2002
    1	11955449	10.1016/s0092-8674(02)00691-8	Nishihama, Soyano et al., 2002
    1	12175012	10.1023/a:1016087221334	Toda, Yang et al., 2002
    1	15731930	10.1007/s00122-004-1887-2	Kim, Van et al., 2005
@@ -1013,10 +1063,12 @@ Count  PMID   DOI   Citation; Summary for glyma
    1	27422993	10.1093/jxb/erw283	Takeshima, Hayashi, et al., 2016
    1	27791139	10.1073/pnas.1611763113	Ge, Yu et al., 2016
    1	27832313	10.1007/s00122-016-2819-7	Samanfar, Molnar et al., 2017
+   1	27898808	10.3835/plantgenome2015.09.0088	Redekar, Clevinger et al., 2016
    1	27979775	10.1016/j.molp.2016.12.004	Yue, Liu et al., 2017
    1	28235823	10.1534/g3.116.038596	Dobbels, Michno et al., 2017
    1	28338712	10.1093/jxb/erw394	Cao, Takeshima, et al., 2017
    1	28979275	10.3389/fpls.2017.01604	Manan, Ahmad et al., 2017
+   1	29080441	10.1016/j.virol.2017.10.014	Tran, Widyasari et al., 2018
    1	29085246	10.1270/jsbbs.16201	Sayama, Tanabata et al., 2017
    1	29120038	10.1111/nph.14884	Liu, Jiang et al., 2008
    1	29120038	10.1111/nph.14884	Liu, Jiang, et al., 2018
@@ -1085,14 +1137,18 @@ Count  PMID   DOI   Citation; Summary for glyma
    1	37186600	10.1371/journal.pone.0285698	Khatri, Chen et al., 2023
    1	37348581	10.1016/j.ijbiomac.2023.125464	Zhang, Chen et al., 2023
    1	37384360	10.3389/fpls.2023.1190503	Yang, Zhao et al., 2023
+   1	38046612	10.3389/fpls.2023.1268511	Di, Dong et al., 2023
    1	38219483	10.1016/j.bbrc.2024.149471	Jordan, Schmidt et al., 2024
    1	38235827	10.1093/plphys/kiae019	Ma, Huang et al., 2023
    1	38390811	10.1111/jipb.13631	Xie, Song et al., 2024
    1	38564429	10.1080/21645698.2024.2327116	Fan, Zhang et al., 2024
    1	38635775	10.1093/jxb/erae174	Antonietta, Martinez et al., 2024
+   1	38640788	10.1016/j.virol.2024.110069	Song, Huang et al., 2024
    1	38648468	10.1021/acs.jafc.4c01774	Ma, Yuan et al., 2024
+   1	38710505	10.1021/acs.jafc.4c00968	Zhang, Yang et al., 2024
    1	38806545	10.1038/s41598-024-62332-4	Ngaki, Srivastava et al., 2024
    1	38875777	10.1016/j.plaphy.2024.108755	Acharya, Troell et al., 2024
+   1	39000082	10.3390/ijms25136972	Zhao, Wang et al., 2024
    1	39134894	10.1007/s00122-024-04693-y	You, Jo et al., 2024
    1	39146910	10.1016/j.plaphy.2024.109010	Gong, Yin et al., 2024
    1	39163906	10.1016/j.jare.2024.08.024	Freitas-Alves, Moreira-Pinto et al., 2025
@@ -1112,6 +1168,7 @@ Count  PMID   DOI   Citation; Summary for glyma
    1	40874116	10.1002/pld3.70098	Du, Jung et al., 2025
    1	41197331	10.1016/j.jplph.2025.154649	Fan, Wu et al., 2025
    1	41238015	10.1016/j.plantsci.2025.112863	Liu, Yao et al., 2026
+   1	41298463	10.1038/s41467-025-65598-y	Li, Yang et al., 2025
    1	41431171	10.1111/pbi.70443	Liu, Wang et al., 2026
    1	41604778	10.1016/j.plaphy.2026.111082	Chen, Wang et al., 2026
    1	41623451	10.1016/j.isci.2025.114546	Wang, Yang et al., 2026
@@ -1146,31 +1203,33 @@ Count  PMID   DOI   Citation; Summary for glyma
    1	N/A	10.2135/cropsci2008.02.0084	Zhang, Burton et al., 2008
    1	N/A	10.32604/phyton.2021.015206	Qu, Jiao et al., 2021
    1	N/A	10.3390/agronomy14030512	Zhou, Wang et al., 2024
-Total Citation Occurrences: 530
+   1	N/A	10.3835/plantgenome2010.11.0024	Suh, Bowman et al., 2011
+Total Citation Occurrences: 554
   --------------------------------------------------
 
 Count  Ontology accession   Description; Summary for glyma
   --------------------------------------------------
-  35	GO:0009877	nodulation
+  37	GO:0009877	nodulation
   28	TO:0000469	days to maturity
   26	TO:0002616	flowering time
   22	GO:0043903	regulation of biological process involved in symbiotic interaction
-  17	TO:0000490	seed protein content
-  15	TO:0000276	drought tolerance
+  18	TO:0000276	drought tolerance
+  18	TO:0000490	seed protein content
   13	TO:0000207	plant height
   13	TO:0006001	salt tolerance
+  12	TO:0000181	seed weight
   12	TO:0000604	fat and essential oil content
+  11	GO:0009399	nitrogen fixation
   11	GO:0048316	seed development
-  11	TO:0000181	seed weight
+  10	GO:0009717	isoflavonoid biosynthetic process
   10	GO:0044403	biological process involved in symbiotic interaction
+  10	TO:0000898	root nodule morphology trait
   10	TO:0000934	photoperiod-sensitive flowering time trait
   10	TO:0002616	Flowering time trait
-   9	GO:0009399	nitrogen fixation
-   9	GO:0009717	isoflavonoid biosynthetic process
    9	GO:0010866	regulation of triglyceride biosynthetic process
+   9	TO:0002657	oxidative stress response
    8	GO:0048364	root development
    8	TO:0000429	salt response
-   8	TO:0000898	root nodule morphology trait
    8	TO:0001111	Heterodera glycines response
    7	GO:0006629	lipid metabolic process
    7	TO:0000656	root development trait
@@ -1178,10 +1237,12 @@ Count  Ontology accession   Description; Summary for glyma
    6	GO:0006529	asparagine biosynthetic process
    6	GO:0008152	metabolic process
    6	GO:0038198	auxin receptor activity
+   6	TO:0000148	viral disease response trait
    6	TO:0000168	abiotic plant stress response trait
+   6	TO:0000190	Seed coat color
    6	TO:0001144	Oomycete disease response
-   6	TO:0002657	oxidative stress response
    5	GO:0010344	seed oilbody biogenesis
+   5	GO:0051607	defense response to virus
    5	TO:0000756	stem internode morphology trait
    5	TO:0020102	phosphate content
    4	GO:0016787	hydrolase activity
@@ -1189,7 +1250,7 @@ Count  Ontology accession   Description; Summary for glyma
    4	GO:1901333	positive regulation of lateral root development
    4	PO:0003023	root nodule
    4	TO:0000071	anthocyanin content
-   4	TO:0000148	viral disease response trait
+   4	TO:0000071	Anthocyanin content
    4	TO:0000153	relative yield
    4	TO:0000164	plant stress trait
    4	TO:0000168	abiotic plant stress trait
@@ -1241,6 +1302,8 @@ Count  Ontology accession   Description; Summary for glyma
    2	GO:0009686	gibberellin biosynthetic process
    2	GO:0009695	jasmonic acid biosynthetic process
    2	GO:0009785	blue light signaling pathway
+   2	GO:0009812	Flavonoid metabolic process
+   2	GO:0010119	regulation of stomatal movement
    2	GO:0010628	positive regulation of gene expression
    2	GO:0016126	sterol biosynthetic process
    2	GO:0016851	magnesium chelatase activity
@@ -1253,6 +1316,7 @@ Count  Ontology accession   Description; Summary for glyma
    2	GO:0048572	short-day photoperiodism
    2	GO:1903647	negative regulation of chlorophyll catabolic process
    2	TO:0000011	nitrogen sensitivity
+   2	TO:0000056	Stem color
    2	TO:0000095	osmotic response sensitivity
    2	TO:0000136	leaf relative water content
    2	TO:0000245	pollen free
@@ -1261,11 +1325,15 @@ Count  Ontology accession   Description; Summary for glyma
    2	TO:0000315	bacterial disease resistance
    2	TO:0000317	cutworm response trait
    2	TO:0000333	sugar content
+   2	TO:0000371	yield trait
    2	TO:0000384	nematode damage response trait
    2	TO:0000394	drought stress response trait
    2	TO:0000432	temperature response trait
+   2	TO:0000458	drought recovery
+   2	TO:0000467	cell membrane stability
    2	TO:0000482	chemical stress response
    2	TO:0000494	plant pigment content trait
+   2	TO:0000537	Flower color
    2	TO:0000615	abscisic acid sensitivity
    2	TO:0000905	seed yield trait
    2	TO:0001015	photosynthetic rate
@@ -1306,7 +1374,6 @@ Count  Ontology accession   Description; Summary for glyma
    1	GO:0009863	salicylic acid mediated signaling pathway
    1	GO:0010030	positive regulation of seed germination
    1	GO:0010082	regulation of root meristem growth
-   1	GO:0010119	regulation of stomatal movement
    1	GO:0010262	somatic embryogenesis
    1	GO:0010311	lateral root formation
    1	GO:0010354	homogentisate prenyltransferase activity
@@ -1332,6 +1399,7 @@ Count  Ontology accession   Description; Summary for glyma
    1	GO:0032922	circadian regulation of gene expression
    1	GO:0033332	ent-kaurene biosynthetic process
    1	GO:0033517	myo-inositol hexakisphosphate metabolic process
+   1	GO:0033729	Anthocyanidin reductase activity
    1	GO:0034755	iron ion transmembrane transport
    1	GO:0034756	regulation of iron ion transport
    1	GO:0035195	miRNA-mediated post-transcriptional gene silencing
@@ -1345,11 +1413,11 @@ Count  Ontology accession   Description; Summary for glyma
    1	GO:0048193	Golgi vesicle transport
    1	GO:0048367	shoot system development
    1	GO:0048450	floral organ structural organization
+   1	GO:0048525	negative regulation of viral process
    1	GO:0048543	phytochrome chromophore biosynthetic process
    1	GO:0048573	photoperiodism, flowering
    1	GO:0048579	negative regulation of long-day photoperiodism, flowering
    1	GO:0050832	defence response to fungus
-   1	GO:0051607	defense response to virus
    1	GO:0055062	phosphate ion homeostasis
    1	GO:0070059	intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress
    1	GO:0070704	sterol desaturase activity
@@ -1373,25 +1441,30 @@ Count  Ontology accession   Description; Summary for glyma
    1	PECO:0007200	short day length exposure
    1	PO:0007057	seed germination stage
    1	PO:0009010	seed
+   1	PSO:0002065	soybean mosaic virus disease
    1	TO:0000056	stem color
+   1	TO:0000065	Root color
    1	TO:0000078	root dry weight
    1	TO:0000102	phosphorus response
    1	TO:0000114	flooding related trait
    1	TO:0000146	seed length
+   1	TO:0000146	Seed length
    1	TO:0000148	viral disease resistance
    1	TO:0000149	seed width
-   1	TO:0000190	Seed coat color
+   1	TO:0000149	Seed width
+   1	TO:0000181	Seed weight
    1	TO:0000229	photoperiod sensitivity trait
    1	TO:0000269	100-grain weight
    1	TO:0000303	low temperature stress response
    1	TO:0000304	seed thickness
    1	TO:0000315	bacterial disease response
    1	TO:0000326	leaf color
+   1	TO:0000326	Leaf color
    1	TO:0000344	days to flowering trait
    1	TO:0000352	plant dry weight
    1	TO:0000357	plant growth and development trait
    1	TO:0000370	leaf width
-   1	TO:0000371	yield trait
+   1	TO:0000391	Seed size
    1	TO:0000420	plant fertility trait
    1	TO:0000481	alkali sensitivity
    1	TO:0000485	plant sterility trait
@@ -1410,6 +1483,7 @@ Count  Ontology accession   Description; Summary for glyma
    1	TO:0000729	meiotic cell cycle trait
    1	TO:0000757	hypocotyl morphology trait
    1	TO:0000759	seedling hypocotyl color
+   1	TO:0000759	Seedling hypocotyl color
    1	TO:0000766	petiole length
    1	TO:0000870	leaf yeild trait
    1	TO:0000888	seed coat luster
@@ -1419,16 +1493,21 @@ Count  Ontology accession   Description; Summary for glyma
    1	TO:0000934	photoperiod-sensitive flowering time
    1	TO:0000967	hilum morphology trait
    1	TO:0000968	hilum color
+   1	TO:0000968	Hilum color
    1	TO:0000992	gibberellin biosynthesis trait
    1	TO:0001035	stem width
    1	TO:0001051	root hair density
    1	TO:0001124	root phosphorus content
    1	TO:0001143	antioxidant activity trait
+   1	TO:0001170	Fatty acid content
    1	TO:0002616	photoperiod-sensitive flowering time trait
    1	TO:0002639	shoot branching
    1	TO:0002665	root hair length
+   1	TO:0002681	leaf curling
    1	TO:0002684	plant cell size
    1	TO:0002687	cell elongation trait
+   1	TO:0005001	Linoleic acid content
+   1	TO:0005002	Oleic acid content
    1	TO:0005003	stearic acid content
    1	TO:0005006	glyphosate sensitivity
    1	TO:0006017	meristem identity
@@ -1442,6 +1521,6 @@ Count  Ontology accession   Description; Summary for glyma
    1	TO:0020096	mineral and ion transportation
    1	TO:0020107	plant cell length
    1	TO:0020121	arachnid damage response trait
-Total for Ontology accession: 779
+Total for Ontology accession: 836
   --------------------------------------------------
 

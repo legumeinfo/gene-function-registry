@@ -2,6 +2,7 @@
 scientific_name: Glycine max
 gene_symbols:
   - GmMYB118
+gene_symbol_long: MYB-related transcription factor 118
 gene_model_pub_name: GLYMA_17G094400
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G094400
 confidence: 4

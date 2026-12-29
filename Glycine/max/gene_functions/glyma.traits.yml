@@ -654,6 +654,100 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
+  - GmFIP37c
+gene_symbol_long: FKBP12-Interacting Protein 37
+gene_model_pub_name: Glyma.06G179400
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.06G179400
+confidence: 5
+curators:
+  - Molly Hardacre
+  - Scott Kalberer
+comments:
+  - GmFIP37c is one of four GmFIP37 genes identified in the soybean genome,
+      encoding a protein with conserved physicochemical properties and the core
+      WTAP functional domain, which is essential for assembling the m6A
+      methyltransferase complex.
+  - GmFIP37c localizes to the nucleus, consistent with m6A modification
+      occurring on pre-mRNAs, and its expression is ubiquitous across soybean
+      tissues (highest in stems and roots) and rapidly induced under salt and
+      drought stresses.
+  - Overexpression of GmFIP37c significantly enhances soybean's tolerance to
+      salt and drought stresses, while its silencing reduces this tolerance,
+      demonstrating its positive regulatory role in abiotic stress responses.
+      Additionally, heterologous overexpression of GmFIP37c in Arabidopsis
+      thaliana promoted seedling growth and improved tolerance to both
+      stresses.
+  - GmFIP37c acts as a core m6A methyltransferase, with its overexpression
+      leading to an increase in total root m6A content, directly linking it to
+      m6A modification activity.
+  - GmFIP37c enhances stress tolerance by synergistically increasing
+      antioxidant enzyme activities (like SOD, POD) and osmolyte (proline,
+      betaine) contents, while simultaneously reducing reactive oxygen species
+      (ROS) accumulation.
+phenotype_synopsis: Overexpression of GmFIP37c in soybean leads to enhanced
+  growth and significantly improved tolerance to salt and drought stresses.
+traits:
+  - entity_name: drought stress response trait
+    entity: TO:0000394
+  - entity_name: salt response
+    entity: TO:0000429
+  - entity_name: root length
+    entity: TO:0000227
+  - entity_name: root hair density
+    entity: TO:0001051
+  - entity_name: plant height
+    entity: TO:0000207
+  - entity_name: oxidative stress response
+    entity: TO:0002657
+references:
+  - citation: Chen, Wang et al., 2026
+    doi: 10.1016/j.plaphy.2026.111082
+    pmid: 41604778
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmMYB14
+gene_symbol_long: Transcription factor R2R3-MYB 14
+gene_model_pub_name: Glyma.19g164600
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.19G164600
+confidence: 4
+curators:
+  - Molly Hardacre
+comments:
+  - GmMYB14-overexpressing transgenic soybean plants displayed a semi-dwarfism
+      and compact plant architecture associated with decreased cell size,
+      resulting in a decrease in plant height, internode length, leaf area,
+      leaf petiole length and leaf petiole angle, and improved yield in high
+      density under field conditions.
+  - GmMYB14-overexpressing plants showed reduced endogenous brassinosteroid
+      contents, while exogenous application of brassinolide could partly rescue
+      the phenotype of GmMYB14-overexpressing plants.
+  - GmMYB14 was shown to directly bind to the promoter of GmBEN1 and
+      up-regulate its expression, leading to reduced brassinosteroid content in
+      GmMYB14-overexpression plants.
+  - GmBEN1 expression was also upregulated in the leaves of
+      GmMYB14-overexpression plants, indicating that the GmBEN1-mediated
+      reduction in brassinosteroid level under stress also contributed to
+      drought/osmotic stress tolerance of the transgenic plants.
+  - GmMYB14 was shown to localize to nucleus and has a transactivation activity
+phenotype_synopsis: GmMYB14 improves high-density yield and drought tolerance
+  of soybean
+traits:
+  - entity_name: drought tolerance
+    entity: TO:0000276
+  - entity_name: relative yield
+    entity: TO:0000153
+  - entity_name: brassinosteroid biosynthetic process
+    entity: GO:0016132
+references:
+  - citation: Chen, Yang et al., 2021
+    doi: 10.1111/pbi.13496
+    pmid: 33098207
+
+---
+scientific_name: Glycine max
+gene_symbols:
   - GmIFS1
 gene_symbol_long: Isoflavone Synthase 1
 gene_model_pub_name: EU391460.1
@@ -771,47 +865,6 @@ references:
   - citation: Jung, Yu, et al., 2013
     doi: 10.1038/72671
     pmid: 10657130
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmMYB14
-gene_symbol_long: Transcription factor R2R3-MYB 14
-gene_model_pub_name: Glyma.19g164600
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.19G164600
-confidence: 4
-curators:
-  - Molly Hardacre
-comments:
-  - GmMYB14-overexpressing transgenic soybean plants displayed a semi-dwarfism
-      and compact plant architecture associated with decreased cell size,
-      resulting in a decrease in plant height, internode length, leaf area,
-      leaf petiole length and leaf petiole angle, and improved yield in high
-      density under field conditions.
-  - GmMYB14-overexpressing plants showed reduced endogenous brassinosteroid
-      contents, while exogenous application of brassinolide could partly rescue
-      the phenotype of GmMYB14-overexpressing plants.
-  - GmMYB14 was shown to directly bind to the promoter of GmBEN1 and
-      up-regulate its expression, leading to reduced brassinosteroid content in
-      GmMYB14-overexpression plants.
-  - GmBEN1 expression was also upregulated in the leaves of
-      GmMYB14-overexpression plants, indicating that the GmBEN1-mediated
-      reduction in brassinosteroid level under stress also contributed to
-      drought/osmotic stress tolerance of the transgenic plants.
-  - GmMYB14 was shown to localize to nucleus and has a transactivation activity
-phenotype_synopsis: GmMYB14 improves high-density yield and drought tolerance
-  of soybean
-traits:
-  - entity_name: drought tolerance
-    entity: TO:0000276
-  - entity_name: relative yield
-    entity: TO:0000153
-  - entity_name: brassinosteroid biosynthetic process
-    entity: GO:0016132
-references:
-  - citation: Chen, Yang et al., 2021
-    doi: 10.1111/pbi.13496
-    pmid: 33098207
 
 ---
 scientific_name: Glycine max
@@ -1112,6 +1165,69 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
+  - GmWRI14-like
+gene_symbol_long: WRINKLED1-like transcription factor
+gene_model_pub_name: Glyma.04G116500
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G116500
+confidence: 5
+curators:
+  - David Payne
+comments:
+  - There is some naming inconsistency in the article, as the title uses
+      "GmWRI1-like" instead of "GmWRI14-like".
+  - GmWRI14-like was predicted to be in the WRI1 family and have two AP2/EREB
+      domains. It is primarily expressed in seed tissues.
+  - GWAS experiments over three years identified GmWRI14-like as being a
+      candidate locus for affecting seed weight and oil content. Notably, a
+      SNP-induced premature stop codon in this locus was found in the soybean
+      line with the lowest seed weight.
+  - Overexpression of GmWRI14-like tended to result in a white seed coat color
+      (rather than the yellow color found in the non-transgenic variety),
+      increased fatty acid accumulation, and increased seed length, seed width,
+      and seed weight. It also caused severe bending of soybean branches.
+      Protein content did not change.
+  - Mutation of GmWRI14-like decreased seed length, width, and weight as well
+      as wrinkling. Protein content did not change.
+  - Overexpression of GmWRI14-like increased oleic acid and decreased linoleic
+      acid, while mutation of GmWRI14-like did the reverse.
+  - Overexpression of GmWRI14-like altered the transcriptome such that genes in
+      the fatty acid biosynthesis, fatty acid metabolism, and cytochrome
+      biosynthesis KEGG pathways were enriched.
+  - GmWRI14-like increased the expression of the cytochrome metabolism genes
+      Glyma.07G052300 (GmCYP78A50) and Glyma.16G021200 (GmCYP78A69).
+      Additionally, GmWRI14-like has direct protein-protein interaction with
+      GmCYP78A50 and GmCYP78A69, confirmed by yeast two-hybrid assay and
+      bimolecular fluorescence complementation. Direct binding to their
+      promoters was not tested.
+phenotype_synopsis: GmWRI14-like contributes to phenotypes such as increased
+  seed length, width, and weight, higher oil content, lighter seed coat
+  pigmentation, and a less wrinkled texture. It also caused severe branch
+  bending and was not found to contribute to protein content.
+traits:
+  - entity_name: Seed weight
+    entity: TO:0000181
+  - entity_name: Fatty acid content
+    entity: TO:0001170
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Oleic acid content
+    entity: TO:0005002
+  - entity_name: Linoleic acid content
+    entity: TO:0005001
+  - entity_name: Seed size
+    entity: TO:0000391
+  - entity_name: Seed width
+    entity: TO:0000149
+  - entity_name: Seed length
+    entity: TO:0000146
+references:
+  - citation: Di, Dong et al., 2023
+    doi: 10.3389/fpls.2023.1268511
+    pmid: 38046612
+
+---
+scientific_name: Glycine max
+gene_symbols:
   - GmPHYE1
 gene_symbol_long: Phytochrome E1
 gene_model_pub_name: Glyma.09G088500
@@ -1330,6 +1446,7 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmMYB118
+gene_symbol_long: MYB-related transcription factor 118
 gene_model_pub_name: GLYMA_17G094400
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.17G094400
 confidence: 4
@@ -1367,124 +1484,6 @@ references:
   - citation: Du, Zhao et al., 2018
     doi: 10.1186/s12870-018-1551-7
     pmid: 30509166
-
----
-scientific_name: Glycine max
-classical_locus: D1
-gene_symbols:
-  - GmD1
-gene_model_pub_name: Glyma01g42390
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G214600
-confidence: 5
-curators:
-  - William Hardison
-phenotype_synopsis: chlorophyll retention in mature tissues
-traits:
-  - entity_name: negative regulation of chlorophyll catabolic process
-    entity: GO:1903647
-references:
-  - citation: Fang, Li et al., 2014
-    doi: 10.1111/tpj.12419
-    pmid: 24372721
-  - citation: Schmutz, Cannon et al., 2010
-    doi: 10.1038/nature08670
-    pmid: 20075913
-  - citation: Chao, Liu et al., 1995
-    doi: 10.1104/pp.107.1.253
-    pmid: 12228359
-
----
-scientific_name: Glycine max
-classical_locus: D2
-gene_symbols:
-  - GmD2
-gene_model_pub_name: Glyma11g02980
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G027400
-confidence: 4
-curators:
-  - William Hardison
-phenotype_synopsis: chlorophyll retention in mature tissues
-traits:
-  - entity_name: negative regulation of chlorophyll catabolic process
-    entity: GO:1903647
-references:
-  - citation: Fang, Li et al., 2014
-    doi: 10.1111/tpj.12419
-    pmid: 24372721
-  - citation: Schmutz, Cannon et al., 2010
-    doi: 10.1038/nature08670
-    pmid: 20075913
-  - citation: Chao, Liu et al., 1995
-    doi: 10.1104/pp.107.1.253
-    pmid: 12228359
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmDYT1a
-gene_symbol_long: Dysfunctional Tapetum 1a
-gene_model_pub_name: Glyma.13G250300
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.13G250300
-confidence: 5
-curators:
-  - Molly Hardacre
-comments:
-  - GmDYT1a and GmDYT1c are two bHLH transcription factor genes in soybean that
-      function redundantly to regulate pollen development and male fertility.
-  - Knockout of both GmDYT1a and GmDYT1c via CRISPR/Cas9 leads to complete male
-      sterility characterized by microspore degeneration and absence of viable
-      pollen, while single mutants remain fertile.
-  - GmDYT1a exhibits broad expression in multiple tissues including leaves and
-      floral organs.
-phenotype_synopsis: The simultaneous knockout of the functionally redundant
-  GmDYT1a and GmDYT1c genes in soybean results in complete male sterility.
-traits:
-  - entity_name: plant male sterility
-    entity: TO:0000437
-  - entity_name: pollen free
-    entity: TO:0000245
-  - entity_name: cell growth and development trait
-    entity: TO:0002686
-references:
-  - citation: Fang, Li et al., 2026
-    doi: 10.1016/j.cj.2026.06.009
-    pmid: null
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmDYT1c
-gene_symbol_long: Dysfunctional Tapetum 1c
-gene_model_pub_name: Glyma.15G064000
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.15G064000
-confidence: 5
-curators:
-  - Molly Hardacre
-comments:
-  - Subcellular localization studies showed that GmDYT1a and GmDYT1c proteins
-      have distinct cellular distributions suggesting possible functional
-      divergence despite redundancy in male fertility regulation.
-  - Unlike GmDYT1a and GmDYT1c, GmDYT1b showed almost no detectable expression
-      in floral tissues and its knockout had no effect on male fertility,
-      indicating it does not regulate male sterility in soybean.
-  - The conserved DYT1–TDF1–AMS regulatory pathway involving GmDYT1a and
-      GmDYT1c was confirmed in soybean, supporting their role as key upstream
-      regulators of pollen development similar to other plant species.
-  - GmDYT1c expression is predominantly flower-specific at late anther
-      developmental stages.
-phenotype_synopsis: The simultaneous knockout of the functionally redundant
-  GmDYT1a and GmDYT1c genes in soybean results in complete male sterility.
-traits:
-  - entity_name: plant male sterility
-    entity: TO:0000437
-  - entity_name: pollen free
-    entity: TO:0000245
-  - entity_name: cell growth and development trait
-    entity: TO:0002686
-references:
-  - citation: Fang, Li et al., 2026
-    doi: 10.1016/j.cj.2026.06.009
-    pmid: null
 
 ---
 scientific_name: Glycine max
@@ -1699,6 +1698,143 @@ references:
 
 ---
 scientific_name: Glycine max
+classical_locus: D1
+gene_symbols:
+  - GmD1
+  - GmSGR
+gene_symbol_long: STAY-GREEN
+gene_model_pub_name: Glyma01g42390
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G214600
+confidence: 5
+curators:
+  - William Hardison
+  - Steven Cannon
+  - AI Curation Assistant
+comments:
+  - D1 is a paralogous nuclear gene homologous to STAY-GREEN (SGR) genes.
+  - Involved in chlorophyll degradation and early stages of tissue senescence.
+  - Double-recessive mutant d1d1d2d2 results in a stay-green phenotype with
+      chlorophyll retention.
+phenotype_synopsis: The d1d1d2d2 double-recessive mutant exhibits a
+  'stay-green' phenotype characterized by chlorophyll retention and suppressed
+  chlorophyll degradation and programmed cell death during senescence.
+traits:
+  - entity_name: stay green trait
+    entity: TO:0002712
+  - entity_name: negative regulation of chlorophyll catabolic process
+    entity: GO:1903647
+  - entity_name: gerontoplast
+    entity: GO:0034400
+references:
+  - citation: Fang, Li et al., 2014
+    doi: 10.1111/tpj.12419
+    pmid: 24372721
+
+---
+scientific_name: Glycine max
+classical_locus: D2
+gene_symbols:
+  - GmD2
+  - GmSGR
+gene_symbol_long: STAY-GREEN
+gene_model_pub_name: Glyma11g02980
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G027400
+confidence: 5
+curators:
+  - William Hardison
+  - Steven Cannon
+  - AI Curation Assistant
+comments:
+  - D2 is a paralogous nuclear gene homologous to STAY-GREEN (SGR) genes,
+      duplicated via the most recent WGD in soybean.
+  - The d2 mutation is caused by the insertion of a long terminal repeat
+      retrotransposon, GmD2IN.
+  - Works redundantly with D1 to regulate chlorophyll degradation during early
+      tissue senescence.
+phenotype_synopsis: Mutation in D2 combined with d1 results in a 'stay-green'
+  phenotype with failure of normal chlorophyll degradation in older tissues.
+traits:
+  - entity_name: stay green trait
+    entity: TO:0002712
+  - entity_name: negative regulation of chlorophyll catabolic process
+    entity: GO:1903647
+  - entity_name: gerontoplast
+    entity: GO:0034400
+references:
+  - citation: Fang, Li et al., 2014
+    doi: 10.1111/tpj.12419
+    pmid: 24372721
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmDYT1a
+gene_symbol_long: Dysfunctional Tapetum 1a
+gene_model_pub_name: Glyma.13G250300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.13G250300
+confidence: 5
+curators:
+  - Molly Hardacre
+comments:
+  - GmDYT1a and GmDYT1c are two bHLH transcription factor genes in soybean that
+      function redundantly to regulate pollen development and male fertility.
+  - Knockout of both GmDYT1a and GmDYT1c via CRISPR/Cas9 leads to complete male
+      sterility characterized by microspore degeneration and absence of viable
+      pollen, while single mutants remain fertile.
+  - GmDYT1a exhibits broad expression in multiple tissues including leaves and
+      floral organs.
+phenotype_synopsis: The simultaneous knockout of the functionally redundant
+  GmDYT1a and GmDYT1c genes in soybean results in complete male sterility.
+traits:
+  - entity_name: plant male sterility
+    entity: TO:0000437
+  - entity_name: pollen free
+    entity: TO:0000245
+  - entity_name: cell growth and development trait
+    entity: TO:0002686
+references:
+  - citation: Fang, Li et al., 2026
+    doi: 10.1016/j.cj.2026.06.009
+    pmid: null
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmDYT1c
+gene_symbol_long: Dysfunctional Tapetum 1c
+gene_model_pub_name: Glyma.15G064000
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.15G064000
+confidence: 5
+curators:
+  - Molly Hardacre
+comments:
+  - Subcellular localization studies showed that GmDYT1a and GmDYT1c proteins
+      have distinct cellular distributions suggesting possible functional
+      divergence despite redundancy in male fertility regulation.
+  - Unlike GmDYT1a and GmDYT1c, GmDYT1b showed almost no detectable expression
+      in floral tissues and its knockout had no effect on male fertility,
+      indicating it does not regulate male sterility in soybean.
+  - The conserved DYT1–TDF1–AMS regulatory pathway involving GmDYT1a and
+      GmDYT1c was confirmed in soybean, supporting their role as key upstream
+      regulators of pollen development similar to other plant species.
+  - GmDYT1c expression is predominantly flower-specific at late anther
+      developmental stages.
+phenotype_synopsis: The simultaneous knockout of the functionally redundant
+  GmDYT1a and GmDYT1c genes in soybean results in complete male sterility.
+traits:
+  - entity_name: plant male sterility
+    entity: TO:0000437
+  - entity_name: pollen free
+    entity: TO:0000245
+  - entity_name: cell growth and development trait
+    entity: TO:0002686
+references:
+  - citation: Fang, Li et al., 2026
+    doi: 10.1016/j.cj.2026.06.009
+    pmid: null
+
+---
+scientific_name: Glycine max
 gene_symbols:
   - GmNAC6
 gene_symbol_long: NAC Domain-Containing Protein 6
@@ -1842,6 +1978,116 @@ references:
   - citation: Fliege, Ward et al., 2022
     doi: 10.1111/tpj.15658
     pmid: 34978122
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmMYBA2
+gene_symbol_long: MYB Transcription Factor A2
+gene_model_pub_name: Glyma.09G235100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G235100
+confidence: 5
+curators:
+  - David Payne
+comments:
+  - The gene_model_pub_name for GmMYBA2 was obtained from Table S2.
+  - GmMYBA2 is classified as an R2R3 MYB transactivator with the
+      KPRPR[S/T][F/L] motif, which is common for MYB activators associated with
+      anthocyanin biosynthesis in eudicots.
+  - This paper compares the Wm82 (w1T) and P3 (W1t) genotypes. Wm82 is
+      characterized by likely loss of GmF3'5'H function due to a premature stop
+      codon, while P3 is characterized by loss of GmF3'H function due to a
+      frameshift mutation and protein truncation.
+  - GmMYBA2 overexpression in Wm82 (w1T) and P3 (W1t) hairy roots tended to
+      result in brown and purple colors respectively as opposed to the original
+      yellow color.
+  - GmMYBA2 affected anthocyanin accumulation in hairy roots with methylated
+      delphinidin glycoside derivatives being prominent in P3 and cyanidin and
+      pelargonidin derivatives being prominent in Wm82.
+  - Overexpression of GmMYBA2 in the P3 (W1t) background resulted in purple
+      coloration of the seed hilum and saddle, mimicking the imperfect black
+      (W1/w1, i, R, t) phenotype, leading the authors to conclude that GmMYBA2
+      corresponds to the R locus.
+  - Overexpression of GmMYBA2 in P3 increased anthocyanin content and resulted
+      in intense purple coloration in the seed pod, flower, leaf, and the seed
+      hilum and saddle.
+  - Overexpression of GmMYBA2 increased the expression of GmTT8a and GmMYBR.
+  - In P3, GmMYBA2 was found to bind the GmF3'5'H and GmUGT78K2 promoters.
+  - GmMYBA2 was found to have protein-protein interaction with GmTT8a.
+  - GmMYBA2, particularly when combined with GmTT8a, increased the expression
+      of GmF3H, GmF3'5'H, GmDFR2, GmANS1/2, GmUGT78K1/2, and GmMYBR in P3
+      callus protoplasts.
+  - GmMYBA2 forms a complex with GmTT8a that is inhibited by GmMYBR. GmMYBA2
+      activates the GmMYBR promoter to increase its expression, forming a
+      feedback loop.
+phenotype_synopsis: GmMYBA2 is a transcription factor whose overexpression
+  tends to result in increased pigmentation in hairy roots, seed hila and
+  saddles, leaves, and flowers through increased anthocyanin biosynthesis. This
+  gene likely corresponds to the R locus, as it mimics the imperfect black
+  phenotype in the W1 background.
+traits:
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Root color
+    entity: TO:0000065
+  - entity_name: Hilum color
+    entity: TO:0000968
+  - entity_name: Flower color
+    entity: TO:0000537
+  - entity_name: Leaf color
+    entity: TO:0000326
+references:
+  - citation: Gao, Han et al., 2021
+    doi: 10.1093/jxb/erab152
+    pmid: 33825878
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmMYBR
+gene_symbol_long: MYB repressor
+gene_model_pub_name: Glyma.20G013000
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.20G013000
+confidence: 4
+curators:
+  - David Payne
+comments:
+  - The gene_model_pub_name for GmMYBR was obtained from Table S2.
+  - GmMYBR is an R2R3 transrepressor named in this study and distinguished from
+      GmMYBR1 (Glyma.02G247100). It contains the C1, C2, and C5 domains, the
+      latter two of which are characterized as powerful repressor domains in
+      plants.
+  - Overexpression of GmMYBR in P3 soybeans decreased anthocyanin content,
+      induced pale flower color, and changed the hypocotyl color from purple to
+      green. It also reduced the expression of anthocyanin biosynthesis genes.
+  - GmMYBR was not found to directly bind to the GmF3'5'H promoter.
+  - GmMYBR was found to have protein-protein interaction with GmTT8a.
+  - GmMYBR represses the transcriptional regulatory activity of the
+      GmMYBA2-GmTT8a complex on the GmF3'5'H promoter by interacting with
+      GmTT8a.
+  - GmMYBR was said to repress genes responsible for seed coat color, but a
+      direct experiment was not performed to link GmMYBR transformation to
+      lighter seed coat color.
+  - GmMYBA2 forms a complex with GmTT8a that is inhibited by GmMYBR. GmMYBA2
+      activates the GmMYBR promoter to increase its expression, forming a
+      feedback loop.
+phenotype_synopsis: GmMYBR is a transcription factor that decreases
+  pigmentation, at least in the flower and hypocotyl, by interacting with
+  GmTT8a to inhibit the GmMYBA2-GmTT8a complex from activating anthocyanin
+  biosynthesis genes.
+traits:
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Flower color
+    entity: TO:0000537
+  - entity_name: Seedling hypocotyl color
+    entity: TO:0000759
+references:
+  - citation: Gao, Han et al., 2021
+    doi: 10.1093/jxb/erab152
+    pmid: 33825878
 
 ---
 scientific_name: Glycine max
@@ -2079,7 +2325,7 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
-  - GMCXE31
+  - GmCXE31
 gene_symbol_long: Carboxylesterase 31
 gene_model_pub_name: Glyma.09G157600
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G157600
@@ -2173,6 +2419,98 @@ references:
   - citation: Lin, Liu et al., 2021
     doi: 10.1111/jipb.13021
     pmid: 33090664
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmGSTF8
+gene_symbol_long: Glutathione S-transferase phi class 8
+gene_model_pub_name: Glyma.11G212900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G212900
+confidence: 4
+curators:
+  - David Payne
+comments:
+  - GmGSTF8 phylogenetically clustered with GST genes known to be related to
+      anthocyanin biosynthesis, with the Arabidopsis gene AtTT19 being an
+      example. Conserved domains (such as GST-N-Phi and GST-C-Phi) and
+      expression profiles also correlated with anthocyanin biosynthesis related
+      GST genes.
+  - GmGSTF8 was strongly expressed in reproductive tissues and was upregulated
+      by heat stress and combined drought and heat stressors.
+  - GmGSTF8 was found to be mainly located in the cytoplasm.
+  - GmGSTF8 was found to have coordinated expression with GmUGT78K2.
+  - Heterologous expression of GmGSTF8 in AtTT19-deficient Arabidopsis restored
+      stem-base pigmentation and partially restored the seed coat pigmentation.
+      It also restored relative anthocyanin content in the seeds to be similar
+      to those in the wild-type.
+phenotype_synopsis: GmGSTF8 was found to restore stem-base pigmentation and
+  seed relative anthocyanin content and partially restore seed coat
+  pigmentation when heterologously expressed in the Arabidopsis tt19 mutant,
+  which is deficient in these.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Stem color
+    entity: TO:0000056
+references:
+  - citation: Han, Lu et al., 2026
+    doi: 10.1186/s12870-026-09501-x
+    pmid: 42436371
+  - citation: Sinha, Induri et al., 2023
+    doi: 10.1111/tpj.16222
+    pmid: 37006191
+  - citation: Tamang, Li et al., 2021
+    doi: 10.1111/tpj.15276
+    pmid: 33864651
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmGSTF11
+gene_symbol_long: Glutathione S-transferase phi class 11
+gene_model_pub_name: Glyma.18G043700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.18G043700
+confidence: 4
+curators:
+  - David Payne
+comments:
+  - GmGSTF11 phylogenetically clustered with GST genes known to be related to
+      anthocyanin biosynthesis, with the Arabidopsis gene AtTT19 being an
+      example. Conserved domains (such as GST-N-Phi and GST-C-Phi) and
+      expression profiles also correlated with anthocyanin biosynthesis related
+      GST genes.
+  - GmGSTF11 was strongly expressed in reproductive tissues and was upregulated
+      by heat stress and combined drought and heat stressors.
+  - GmGSTF11 was found to be mainly located in the cytoplasm.
+  - GmGSTF11 was found to have coordinated expression with GmF3′5′H.
+  - Heterologous expression of GmGSTF11 in AtTT19-deficient Arabidopsis
+      restored stem-base pigmentation and partially restored the seed coat
+      pigmentation. It also restored relative anthocyanin content in the seeds
+      to be similar to those in the wild-type.
+phenotype_synopsis: GmGSTF11 was found to restore stem-base pigmentation and
+  seed relative anthocyanin content and partially restore seed coat
+  pigmentation when heterologously expressed in the Arabidopsis tt19 mutant,
+  which is deficient in these.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Stem color
+    entity: TO:0000056
+references:
+  - citation: Han, Lu et al., 2026
+    doi: 10.1186/s12870-026-09501-x
+    pmid: 42436371
+  - citation: Sinha, Induri et al., 2023
+    doi: 10.1111/tpj.16222
+    pmid: 37006191
+  - citation: Tamang, Li et al., 2021
+    doi: 10.1111/tpj.15276
+    pmid: 33864651
 
 ---
 scientific_name: Glycine max
@@ -2530,6 +2868,120 @@ references:
   - citation: Boisson-Dernier, Kessler et al., 2011
     doi: 10.1093/jxb/erq445
     pmid: 21252257
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmWRKY20
+gene_symbol_long: WRKY20 Family Transcription Factor
+gene_model_pub_name: Glyma.08G021900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.08G021900
+confidence: 5
+curators:
+  - Amy Pollpeter
+comments:
+  - This gene was previously shown to improve drought tolerance when
+      overexpressed in Arabidopsis, Medicago sativa, and soybean.
+  - Loss of function (LOF) mutant plants showed higher susceptibility to
+      drought stress, wilting sooner than wild type and not showing as much
+      recovery when normal watering resumed.
+  - LOF mutants showed higher concentrations of reactive oxygen species (ROS)
+      after drought conditions than wild type plants; no differences between
+      LOF mutants and wild type plants observed under normal watering control
+      treatment.
+  - Activities of peroxidase, superoxide dismutase, and catalase (anti-oxidant
+      enzymes that function to remove ROS) were decreased in drought stressed
+      LOF mutants relative to wild type plants; no difference between LOF
+      mutants and wild type plants observed in normal watering control.
+  - Malondialdehyde (MDA) content (a measure of membrane lipid peroxidation and
+      cellular damage) was increased in LOF mutants under drought stress
+      relative to wild type plants; no difference between mutants and wild
+      types observed under normal watering control conditions.
+  - Yellow fluorescent protein (YFP) assays showed co-localization of GmWRKY20
+      and GmbZip9 in the nucleus.
+  - GmWRKY20 protein binds to the W-box of the promoter sequence of GmANKTM21
+      activating its expression.
+  - Yeast mutants over expressing GmWRKY20 showed increased resistance to
+      drought tolerance individually and synergistically with yeast mutants
+      overexpressing GmbZip9.
+  - Transgenic soybean hairy root assays showed increased drought tolerance in
+      GmWRKY20 OE-mutants combined with GmbZip9 hairy roots relative to the
+      empty vector hairy roots and GmWRKY20 LOF mutants combined with GmbZip9
+      OE-mutant hairy roots.
+phenotype_synopsis: LOF mutants result in decreased drought tolerance;
+  including increased ROS, decreased ROS removal enzymes, and increased
+  indications of membrane peroxidation and cellular damage under drought
+  conditions.
+traits:
+  - entity_name: drought tolerance
+    entity: TO:0000276
+  - entity_name: drought recovery
+    entity: TO:0000458
+  - entity_name: cell membrane stability
+    entity: TO:0000467
+  - entity_name: oxidative stress response
+    entity: TO:0002657
+references:
+  - citation: Jiao, Zhao et al., 2026
+    doi: 10.1093/plphys/kiag421
+    pmid: 42341177
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmbZip9
+gene_symbol_long: bZip Transcription Factor Family Protein
+gene_model_pub_name: Glyma.04G078300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.04G078300
+confidence: 5
+curators:
+  - Amy Pollpeter
+comments:
+  - Expression of GmbZip9 increased in leaves at 0.5 hours and roots at 3 hours
+      after drought stress.
+  - Over-expression (OE) mutant plants showed less wilting and damage during
+      drought stress than wild type plants; OE-mutants recovered faster with a
+      more robust recovery when normal watering resumed.
+  - OE-mutants showed lower concentrations of reactive oxygen species (ROS)
+      after drought conditions than wild type plants; no differences between
+      LOF mutants and wild type plants observed under normal watering control
+      treatment.
+  - Activities of peroxidase, superoxide dismutase, and catalase (antioxidant
+      enzymes that function to remove ROS) were increased in drought stressed
+      OE-mutants relative to wild type plants; no difference between LOF
+      mutants and wild type plants observed in normal watering control.
+  - Malondialdehyde (MDA) content (a measure of membrane lipid peroxidation and
+      cellular damage) was decreased in OE-mutants under drought stress
+      relative to wild type plants; no difference between mutants and wild
+      types observed under normal watering control conditions.
+  - Yellow fluorescent protein (YFP) assays showed co-localization of GmWRKY20
+      and GmbZip9 in the nucleus.
+  - GmbZip9 protein binds to the G-box of the promoter sequence of GmANKTM21
+      activating its expression.
+  - Yeast mutants over expressing GmbZip9 showed increased resistance to
+      drought tolerance synergistically with yeast mutants overexpressing
+      GmWRKY20.
+  - Transgenic soybean hairy root assays showed increased drought tolerance in
+      GmWRKY20 OE-mutants combined with GmbZip9 hairy roots relative to the
+      empty vector hairy roots and GmWRKY20 LOF mutants combined with GmbZip9
+      OE-mutant hairy roots.
+phenotype_synopsis: Over-expression of GmbZip9 increases drought tolerance and
+  drought recovery; including decreasing the concentration of ROS and
+  increasing the concentration of antioxidant enzymes in OE-mutants resulting
+  in less membrane peroxidation and decreased measures of cellular damage.
+traits:
+  - entity_name: drought tolerance
+    entity: TO:0000276
+  - entity_name: drought recovery
+    entity: TO:0000458
+  - entity_name: cell membrane stability
+    entity: TO:0000467
+  - entity_name: oxidative stress response
+    entity: TO:0002657
+references:
+  - citation: Jiao, Zhao et al., 2026
+    doi: 10.1093/plphys/kiag421
+    pmid: 42341177
 
 ---
 scientific_name: Glycine max
@@ -2977,6 +3429,7 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmPR08-BetVI
+gene_symbol_long: GmPR08-BetVI
 gene_model_pub_name: Glyma.08G230500
 gene_model_full_id: glyma.Wm82.gnm6.ann1.Glyma.08G230500
 confidence: 4
@@ -3070,30 +3523,78 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
-  - GmDT2
-gene_symbol_long: Determinacy 2
-gene_model_pub_name: SoyZH13_18G242900
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.18G273600
+  - GmCYCLOPS1
+gene_symbol_long: CYCLOPS 1
+gene_model_pub_name: Glyma.01G149500
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G149500
 confidence: 5
 curators:
-  - Brandon Jordan
-phenotype_synopsis: In the presence of Dt1, Dt2 impacts determinacy, maturity,
-  and branch number.
+  - Olivia Wall
+  - Scott Kalberer
 comments:
-  - knockout of SoyZH13_18g242900 produces plants with increased branch number
-      and delayed flowering and maturity relative to wildtype.
+  - Regulates soybean root nodulation, allowing for symbiotic relationships
+      with Nitrogen-fixing bacteria.
+  - Assembles with DELLA proteins and NSP1/NSP2 transcription factors to
+      activate NIN, a regulator of symbiosis.
+  - Loss-of-function of CYCLOPS mutants in model legumes exhibits impaired
+      nodulation and nitrogen-fixation capacity.
+  - A CCaMK-regulated DNA-binding transcriptional activator that initiates gene
+      expression leading to nodule organogenesis.
+  - Function determined through RNA interference, overexpression, and
+      CRISPR/Cas9 mutagenesis.
+phenotype_synopsis: Overexpression leads to increased nodule formation.
 traits:
-  - entity_name: shoot branching
-    entity: TO:0002639
-  - relation_name: increased amount
-    relation: PATO:0000470
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: nitrogen fixation
+    entity: GO:0009399
+  - entity_name: nodulation
+    entity: GO:0009877
 references:
-  - citation: Liang, Chen, et al., 2022
-    doi: 10.1038/s41467-022-34153-4
-    pmid: 36307423
-  - citation: Ping, Liu, et al., 2014
-    doi: 10.1105/tpc.114.126938
-    pmid: 25005919
+  - citation: Lei, Liu et al., 2026
+    doi: 10.1016/j.plantsci.2026.113287
+    pmid: 42331038
+  - citation: Sing, Katzer et al., 2014
+    doi: 10.1016/j.chom.2014.01.011
+    pmid: 24528861
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmCYCLOPS2
+gene_symbol_long: CYCLOPS 2
+gene_model_pub_name: Glyma.09G213700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G213700
+confidence: 5
+curators:
+  - Olivia Wall
+  - Scott Kalberer
+comments:
+  - Assembles with DELLA proteins and NSP1/NSP2 transcription factors to
+      activate NIN, a regulator of symbiosis.
+  - Regulates soybean root nodulation, allowing for symbiotic relationships
+      with Nitrogen-fixing bacteria.
+  - Loss-of-function of CYCLOPS mutants in model legumes exhibits impaired
+      nodulation and nitrogen-fixation capacity.
+  - A CCaMK-regulated DNA-binding transcriptional activator that initiates gene
+      expression leading to nodule organogenesis.
+  - Function determined through RNA interference, overexpression, and
+      CRISPR/Cas9 mutagenesis.
+phenotype_synopsis: Overexpression leads to increased nodule formation.
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: nitrogen fixation
+    entity: GO:0009399
+  - entity_name: nodulation
+    entity: GO:0009877
+references:
+  - citation: Lei, Liu et al., 2026
+    doi: 10.1016/j.plantsci.2026.113287
+    pmid: 42331038
+  - citation: Sing, Katzer et al., 2014
+    doi: 10.1016/j.chom.2014.01.011
+    pmid: 24528861
 
 ---
 scientific_name: Glycine max
@@ -3318,6 +3819,241 @@ references:
   - citation: Li, Sun et al., 2023
     doi: 10.1038/s41467-023-42991-z
     pmid: 38040709
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmSMS6
+gene_symbol_long: SMALL SEED 6
+gene_model_pub_name: Glyma.02G208700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.02G208700
+confidence: 5
+curators:
+  - Molly Hardacre
+comments:
+  - GmSMS6 encodes a 14-3-3 protein that acts as a major determinant of soybean
+      seed weight, negatively regulating seed size and cellular expansion of
+      cotyledons
+  - Knocking out GmSMS6 significantly increases seed weight and protein content
+      while simultaneously decreasing oil accumulation in multiple soybean
+      genetic backgrounds, boosting yield potential by about 10%
+  - The GmSMS6 protein functions as a regulatory hub, coordinating the
+      transcriptional activation activity and stability of the transcription
+      factor GmbZIP151 and the RING-type E3 ligase GmUBQ1
+  - The sms6 allele (GmSMS6A) is a function-enhanced mutation that exerts a
+      stronger negative regulatory effect on seed weight and cell expansion
+      compared to the wild-type GmSMS6G allele
+  - A loss-of-function allele of GmSMS6 is absent in available soybean
+      resources, but a weakly expressed haplotype associated with heavier seed
+      weight has been selected during the domestication of Glycine max,
+      providing insights into crop yield and quality improvement
+phenotype_synopsis: Loss-of-function (or weakly expressed) alleles of GmSMS6
+  lead to significantly increased soybean seed weight and size due to enhanced
+  cellular expansion, along with higher protein content and improved seed
+  yield.
+traits:
+  - entity_name: seed weight
+    entity: TO:0000181
+  - entity_name: yield trait
+    entity: TO:0000371
+  - entity_name: seed protein content
+    entity: TO:0000490
+references:
+  - citation: Li, Yang et al., 2025
+    doi: 10.1038/s41467-025-65598-y
+    pmid: 41298463
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmW1
+gene_symbol_long: flavanone 3-hydroxylase encoding gene
+gene_model_pub_name: SoyZH13_13G057501
+gene_model_full_id: glyma.Zh13.gnm2.ann1.SoyZH13_13G057501
+confidence: 4
+curators:
+  - Amy Pollpeter
+comments:
+  - Gene model full id was obtained by searching gene_model_pub_name in LIS
+      gene search.
+  - A series of insertions in multiple variants of the gene result in the
+      premature termination of translation.
+  - Flower color and hypocotyl color are linked traits in soybean and in this
+      association panel, the region containing this gene is spanned by an area
+      with high linkage disequilibrium (LD).
+  - Accessions carrying the insertion overwelmingly had white flowers compared
+      to reference-type accessions with purple flowers.
+  - Anthocyanin content was signficantly higher in the purple-flowered plants
+      than in white-flowered plants.
+  - Transciptome analysis using published data showed reference-like GmW1
+      expression was higher in purple flowered varieties.
+  - Introduction of the reference GmW1 gene in white flowered Wm82 plants
+      restored purple flower pigmentation and increased anthocyanin content.
+phenotype_synopsis: Accessions with the mutant GmW1 gene result in white flower
+  color and lower anthocyanin content.
+traits:
+  - entity_name: flower color
+    entity: TO:0000537
+  - entity_name: anthocyanin content
+    entity: TO:0000071
+references:
+  - citation: Li, Yue et al., 2026
+    doi: 10.1038/s41467-026-76055-9
+    pmid: null
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmMATE1
+gene_symbol_long: Multidrug and toxic compound extrusion transporter 1
+gene_model_pub_name: SoyZH13_02G084000
+gene_model_full_id: glyma.Zh13.gnm2.ann1.SoyZH13_02G084000
+confidence: 3
+curators:
+  - Amy Pollpeter
+comments:
+  - Gene model full id was obtained by searching gene_model_pub_name in LIS
+      gene search.
+  - A 2652 bp-deletion in this gene resulted in complete loss of function of
+      the protein and was correlated with increased 100-seed weight, seed
+      length, seed width, and seed thickness across wild soybeans, landraces,
+      and cultivars.
+  - The morphological effects are accomplished without significantly altering
+      oil or protein content.
+  - An ethyl methane sulfonate (EMS) induced Gmmate1 mutant displayed more
+      vigorous growth than a Wm82 control at 7-week stage with larger leaves
+      and pods, a prolonged growth period, and fewer pods per plant resulting
+      in significantly larger pods and seeds with increases in seed length,
+      width, thickness and 100-seed weeight.
+phenotype_synopsis: Accessions with the mutated GmMATE1 have increased 100-seed
+  weight, associated with increased seed length, width and thickness.
+traits:
+  - entity_name: seed weight
+    entity: TO:0000181
+  - entity_name: seed length
+    entity: TO:0000146
+  - entity_name: seed width
+    entity: TO:0000149
+  - entity_name: seed thickness
+    entity: TO:0000304
+references:
+  - citation: Li, Yue et al., 2026
+    doi: 10.1038/s41467-026-76055-9
+    pmid: null
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmVOZ1G
+gene_symbol_long: Vascular Plant One-zinc-finger 1G
+gene_model_pub_name: Glyma.10G068900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.10G068900
+confidence: 4
+curators:
+  - Molly Hardacre
+  - Scott Kalberer
+comments:
+  - GmVOZ1G is one of six VOZ transcription factor-encoding genes found in the
+      soybean genome, but prior to this study, little information was available
+      regarding them.
+  - The GmVOZ1G protein is primarily located in the nucleus, distinguishing its
+      subcellular localization from other GmVOZ gene products like GmVOZ1E,
+      GmVOZ2B, and GmVOZ2D, which are widely dispersed in the cytosol.
+  - GmVOZ1G exhibits a significantly induced expression profile in response to
+      dehydration, salt, and salicylic acid stress conditions, indicating its
+      involvement in various stress responses.
+  - Overexpression of GmVOZ1G in soybean hairy roots leads to greater tolerance
+      to drought and salt stress, while its suppression through RNA
+      interference results in increased sensitivity to these stresses.
+  - Under drought and salt stress, overexpression of GmVOZ1G in soybean hairy
+      roots improves physiological parameters such as higher relative water
+      content, lower malondialdehyde accumulation, and increased peroxidase and
+      superoxide dismutase activities, thereby positively regulating stress
+      tolerance.
+  - The Glyma.10G068900 gene model publication name may be found in
+      Supplementary Table S2.
+phenotype_synopsis: Overexpression of GmVOZ1G in soybean hairy roots enhances
+  tolerance to drought and salt stress, while its suppression leads to
+  increased sensitivity to these conditions.
+traits:
+  - entity_name: drought stress response trait
+    entity: TO:0000394
+  - entity_name: salt response
+    entity: TO:0000429
+  - entity_name: antioxidant activity
+    entity: GO:0016209
+references:
+  - citation: Li, Zheng et al., 2020
+    doi: 10.3390/ijms21062177
+    pmid: 32245276
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmCESA7
+gene_symbol_long: Cellulose Synthase 7
+gene_model_pub_name: Glyma.06G225500
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.06G225500
+confidence: 4
+curators:
+  - Molly Hardacre
+comments:
+  - GmCESA7 functions as a positive regulator of soybean plant height, with
+      mutants showing significant height reductions of 20.32% to 51.34%
+      compared to wild-type plants.
+  - GmCESA7 is expressed in multiple soybean tissues, with relatively high
+      transcript levels detected in stems and flowers.
+  - Unlike GmDt1, which controls both plant height and main stem nodes, GmCESA7
+      offers a unique strategy to reduce plant height for lodging resistance
+      without reducing main stem node number or yield potential.
+  - GmCESA7 encodes a cellulose synthase catalytic subunit 7 that is a core
+      component of secondary cell wall cellulose biosynthesis.
+phenotype_synopsis: GmCESA7 functions as a positive regulator of soybean plant
+  height.
+traits:
+  - entity_name: plant height
+    entity: TO:0000207
+  - entity_name: stem elongation
+    entity: TO:0006036
+  - entity_name: stem node number
+    entity: TO:0000634
+  - entity_name: plant-type secondary cell wall biogenesis
+    entity: GO:0009834
+references:
+  - citation: Li, Zhou et al., 2026
+    doi: 10.1016/j.plantsci.2026.113163
+    pmid: null
+  - citation: Sha, Zhang et al., 2026
+    doi: 10.1002/tpg2.70207
+    pmid: 41732898
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmDT2
+gene_symbol_long: Determinacy 2
+gene_model_pub_name: SoyZH13_18G242900
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.18G273600
+confidence: 5
+curators:
+  - Brandon Jordan
+phenotype_synopsis: In the presence of Dt1, Dt2 impacts determinacy, maturity,
+  and branch number.
+comments:
+  - knockout of SoyZH13_18g242900 produces plants with increased branch number
+      and delayed flowering and maturity relative to wildtype.
+traits:
+  - entity_name: shoot branching
+    entity: TO:0002639
+  - relation_name: increased amount
+    relation: PATO:0000470
+references:
+  - citation: Liang, Chen, et al., 2022
+    doi: 10.1038/s41467-022-34153-4
+    pmid: 36307423
+  - citation: Ping, Liu, et al., 2014
+    doi: 10.1105/tpc.114.126938
+    pmid: 25005919
 
 ---
 scientific_name: Glycine max
@@ -3601,124 +4337,6 @@ references:
   - citation: Guo, Sun et al., 2025
     doi: 10.1016/j.gene.2025.149609
     pmid: 40466959
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmW1
-gene_symbol_long: flavanone 3-hydroxylase encoding gene
-gene_model_pub_name: SoyZH13_13G057501
-gene_model_full_id: glyma.Zh13.gnm2.ann1.SoyZH13_13G057501
-confidence: 4
-curators:
-  - Amy Pollpeter
-comments:
-  - Gene model full id was obtained by searching gene_model_pub_name in LIS
-      gene search.
-  - A series of insertions in multiple variants of the gene result in the
-      premature termination of translation.
-  - Flower color and hypocotyl color are linked traits in soybean and in this
-      association panel, the region containing this gene is spanned by an area
-      with high linkage disequilibrium (LD).
-  - Accessions carrying the insertion overwelmingly had white flowers compared
-      to reference-type accessions with purple flowers.
-  - Anthocyanin content was signficantly higher in the purple-flowered plants
-      than in white-flowered plants.
-  - Transciptome analysis using published data showed reference-like GmW1
-      expression was higher in purple flowered varieties.
-  - Introduction of the reference GmW1 gene in white flowered Wm82 plants
-      restored purple flower pigmentation and increased anthocyanin content.
-phenotype_synopsis: Accessions with the mutant GmW1 gene result in white flower
-  color and lower anthocyanin content.
-traits:
-  - entity_name: flower color
-    entity: TO:0000537
-  - entity_name: anthocyanin content
-    entity: TO:0000071
-references:
-  - citation: Li, Yue et al., 2026
-    doi: 10.1038/s41467-026-76055-9
-    pmid: null
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmMATE1
-gene_symbol_long: Multidrug and toxic compound extrusion transporter 1
-gene_model_pub_name: SoyZH13_02G084000
-gene_model_full_id: glyma.Zh13.gnm2.ann1.SoyZH13_02G084000
-confidence: 3
-curators:
-  - Amy Pollpeter
-comments:
-  - Gene model full id was obtained by searching gene_model_pub_name in LIS
-      gene search.
-  - A 2652 bp-deletion in this gene resulted in complete loss of function of
-      the protein and was correlated with increased 100-seed weight, seed
-      length, seed width, and seed thickness across wild soybeans, landraces,
-      and cultivars.
-  - The morphological effects are accomplished without significantly altering
-      oil or protein content.
-  - An ethyl methane sulfonate (EMS) induced Gmmate1 mutant displayed more
-      vigorous growth than a Wm82 control at 7-week stage with larger leaves
-      and pods, a prolonged growth period, and fewer pods per plant resulting
-      in significantly larger pods and seeds with increases in seed length,
-      width, thickness and 100-seed weeight.
-phenotype_synopsis: Accessions with the mutated GmMATE1 have increased 100-seed
-  weight, associated with increased seed length, width and thickness.
-traits:
-  - entity_name: seed weight
-    entity: TO:0000181
-  - entity_name: seed length
-    entity: TO:0000146
-  - entity_name: seed width
-    entity: TO:0000149
-  - entity_name: seed thickness
-    entity: TO:0000304
-references:
-  - citation: Li, Yue et al., 2026
-    doi: 10.1038/s41467-026-76055-9
-    pmid: null
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmCESA7
-gene_symbol_long: Cellulose Synthase 7
-gene_model_pub_name: Glyma.06G225500
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.06G225500
-confidence: 4
-curators:
-  - Molly Hardacre
-comments:
-  - GmCESA7 functions as a positive regulator of soybean plant height, with
-      mutants showing significant height reductions of 20.32% to 51.34%
-      compared to wild-type plants.
-  - GmCESA7 is expressed in multiple soybean tissues, with relatively high
-      transcript levels detected in stems and flowers.
-  - Unlike GmDt1, which controls both plant height and main stem nodes, GmCESA7
-      offers a unique strategy to reduce plant height for lodging resistance
-      without reducing main stem node number or yield potential.
-  - GmCESA7 encodes a cellulose synthase catalytic subunit 7 that is a core
-      component of secondary cell wall cellulose biosynthesis.
-phenotype_synopsis: GmCESA7 functions as a positive regulator of soybean plant
-  height.
-traits:
-  - entity_name: plant height
-    entity: TO:0000207
-  - entity_name: stem elongation
-    entity: TO:0006036
-  - entity_name: stem node number
-    entity: TO:0000634
-  - entity_name: plant-type secondary cell wall biogenesis
-    entity: GO:0009834
-references:
-  - citation: Li, Zhou et al., 2026
-    doi: 10.1016/j.plantsci.2026.113163
-    pmid: null
-  - citation: Sha, Zhang et al., 2026
-    doi: 10.1002/tpg2.70207
-    pmid: 41732898
 
 ---
 scientific_name: Glycine max
@@ -4282,37 +4900,6 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
-  - GmLEC2a
-  - GmLEC2
-gene_symbol_long: Leafy Cotyledon 2
-gene_model_pub_name: Glyma.20G035700
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.20G035700
-confidence: 4
-curators:
-  - Greg Murrell
-phenotype_synopsis: Regulation of genes involved in biosynthesis and catabolism
-  of seed storage and development.
-traits:
-  - entity_name: seed growth and development trait
-    entity: TO:0000653
-  - entity_name: triglyceride catabolic process
-    entity: GO:0019433
-  - relation_name: negatively regulates
-    relation: RO:0002212
-  - entity_name: carbohydrate biosynthetic process
-    entity: GO:0016051
-  - relation_name: negatively regulates
-    relation: RO:0002212
-  - entity_name: regulation of gene expression
-    entity: GO:0010468
-references:
-  - citation: Manan, Ahmad et al., 2017
-    doi: 10.3389/fpls.2017.01604
-    pmid: 28979275
-
----
-scientific_name: Glycine max
-gene_symbols:
   - GmNFYA5
 gene_symbol_long: Nuclear factor YA 5
 gene_model_pub_name: Glyma07g04050
@@ -4387,6 +4974,37 @@ references:
   - citation: Ma, Yuan et al., 2024
     doi: 10.1021/acs.jafc.4c01774
     pmid: 38648468
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmLEC2a
+  - GmLEC2
+gene_symbol_long: Leafy Cotyledon 2
+gene_model_pub_name: Glyma.20G035700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.20G035700
+confidence: 4
+curators:
+  - Greg Murrell
+phenotype_synopsis: Regulation of genes involved in biosynthesis and catabolism
+  of seed storage and development.
+traits:
+  - entity_name: seed growth and development trait
+    entity: TO:0000653
+  - entity_name: triglyceride catabolic process
+    entity: GO:0019433
+  - relation_name: negatively regulates
+    relation: RO:0002212
+  - entity_name: carbohydrate biosynthetic process
+    entity: GO:0016051
+  - relation_name: negatively regulates
+    relation: RO:0002212
+  - entity_name: regulation of gene expression
+    entity: GO:0010468
+references:
+  - citation: Manan, Ahmad et al., 2017
+    doi: 10.3389/fpls.2017.01604
+    pmid: 28979275
 
 ---
 scientific_name: Glycine max
@@ -4903,6 +5521,35 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
+  - GmABCC8
+gene_symbol_long: ATP-Binding Cassette Transporter 8
+gene_model_pub_name: Glyma.07G011600
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.07G011600
+confidence: 5
+curators:
+  - Marlene Dorneich-Hayes
+  - Scott Kalberer
+comments:
+  - Overexpression of GmABCC8 in transgenic plants created glyphosate
+      resistance. ABCC8 knockout plants had decreased resistance to glyphosate.
+phenotype_synopsis: GmABCC8 codes for an efflux pump that extrudes the
+  herbicide glyphosate out of a cell's cytoplasm, making the plant glyphosate
+  resistant.
+traits:
+  - entity_name: glyphosate sensitivity
+    entity: TO:0005006
+  - entity_name: herbicide resistance
+    entity: OMIT:0025284
+  - entity_name: ABC-type transporter activity
+    entity: GO:0140359
+references:
+  - citation: Pan, Yu et al., 2021
+    doi: 10.1073/pnas.2100136118
+    pmid: 33846264
+
+---
+scientific_name: Glycine max
+gene_symbols:
   - GmASPGB1a
 gene_symbol_long: Asparaginase 1a
 gene_model_pub_name: Glyma14g09510
@@ -5281,35 +5928,6 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
-  - GmABCC8
-gene_symbol_long: ATP-Binding Cassette Transporter 8
-gene_model_pub_name: Glyma.07G011600
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.07G011600
-confidence: 5
-curators:
-  - Marlene Dorneich-Hayes
-  - Scott Kalberer
-comments:
-  - Overexpression of GmABCC8 in transgenic plants created glyphosate
-      resistance. ABCC8 knockout plants had decreased resistance to glyphosate.
-phenotype_synopsis: GmABCC8 codes for an efflux pump that extrudes the
-  herbicide glyphosate out of a cell's cytoplasm, making the plant glyphosate
-  resistant.
-traits:
-  - entity_name: glyphosate sensitivity
-    entity: TO:0005006
-  - entity_name: herbicide resistance
-    entity: OMIT:0025284
-  - entity_name: ABC-type transporter activity
-    entity: GO:0140359
-references:
-  - citation: Pan, Yu et al., 2021
-    doi: 10.1073/pnas.2100136118
-    pmid: 33846264
-
----
-scientific_name: Glycine max
-gene_symbols:
   - GmFAD2-1A
 gene_symbol_long: Fatty Acid Desaturase 2-1A
 gene_model_pub_name: Glyma.10G278000
@@ -5380,6 +5998,27 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
+  - GmCHX1
+gene_symbol_long: cation/H(+) antiporter 1
+gene_model_pub_name: Glyma.03G171600
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.03G171600
+confidence: 4
+curators:
+  - Greg Murrell
+phenotype_synopsis: Impacts salt tolerance
+traits:
+  - entity_name: salt tolerance
+    entity: TO:0006001
+  - relation_name: positively regulates
+    relation: RO:0002213
+references:
+  - citation: Qi, Li et al., 2014
+    doi: 10.1038/ncomms5340
+    pmid: 25004933
+
+---
+scientific_name: Glycine max
+gene_symbols:
   - GmBADH2
 gene_symbol_long: betaine aldehyde dehydrogenase 2
 gene_model_pub_name: Glyma05g01770
@@ -5440,27 +6079,6 @@ references:
   - citation: Xie, Song et al., 2024
     doi: 10.1111/jipb.13631
     pmid: 38390811
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmCHX1
-gene_symbol_long: cation/H(+) antiporter 1
-gene_model_pub_name: Glyma.03G171600
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.03G171600
-confidence: 4
-curators:
-  - Greg Murrell
-phenotype_synopsis: Impacts salt tolerance
-traits:
-  - entity_name: salt tolerance
-    entity: TO:0006001
-  - relation_name: positively regulates
-    relation: RO:0002213
-references:
-  - citation: Qi, Li et al., 2014
-    doi: 10.1038/ncomms5340
-    pmid: 25004933
 
 ---
 scientific_name: Glycine max
@@ -5932,6 +6550,50 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
+  - GmCYB5-4
+gene_symbol_long: Cytochrome b5-4
+gene_model_pub_name: Glyma03g080100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.03G080100
+confidence: 4
+curators:
+  - Molly Hardacre
+  - Scott Kalberer
+comments:
+  - GmCYB5-4 is a member of the soybean cytochrome b5 gene family that
+      interacts directly with the P3 protein of Soybean mosaic virus to inhibit
+      viral proliferation.
+  - Bioinformatic analysis identified 28 GmCYB5 genes distributed across 15
+      soybean chromosomes, with GmCYB5-4 located on chromosome 3 and showing
+      conserved motifs and diverse cis-acting regulatory elements implicated in
+      hormone responses.
+  - GmCYB5-4 is highly expressed in various soybean tissues, notably in roots
+      and pods, indicating roles in multiple developmental processes.
+  - Experimental evidence from yeast two-hybrid and bimolecular fluorescence
+      complementation assays confirmed the physical interaction between
+      GmCYB5-4 and SMV P3 protein, primarily localized in the cytoplasm and
+      endoplasmic reticulum.
+  - Silencing GmCYB5-4 (also reducing expression of related isoforms) using a
+      BPMV-based vector significantly enhances SMV accumulation and severity of
+      symptoms in soybean, demonstrating GmCYB5-4’s antiviral function.
+phenotype_synopsis: Silencing of the GmCYB5-4 gene in soybean leads to
+  increased susceptibility to Soybean mosaic virus, resulting in more severe
+  viral symptoms such as leaf curling and wrinkling without affecting normal
+  plant morphology.
+traits:
+  - entity_name: viral disease response trait
+    entity: TO:0000148
+  - entity_name: leaf curling
+    entity: TO:0002681
+  - entity_name: negative regulation of viral process
+    entity: GO:0048525
+references:
+  - citation: Song, Huang et al., 2024
+    doi: 10.1016/j.virol.2024.110069
+    pmid: 38640788
+
+---
+scientific_name: Glycine max
+gene_symbols:
   - GmbZIP123
 gene_symbol_long: Basic Leucine Zipper 123
 gene_model_pub_name: Glyma06g01240
@@ -6321,6 +6983,109 @@ references:
   - citation: Tian, Liu et al., 2019
     doi: 10.1016/j.plantsci.2019.110386
     pmid: 32005391
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmRsv3
+gene_symbol_long: Soybean Mosaic Virus Resistance 3
+gene_model_pub_name: Glyma.14G204700
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.14G204700
+confidence: 4
+curators:
+  - Scott Kalberer
+comments:
+  - Soybean mosaic virus (SMV) is a single-stranded positive-sense RNA
+      potyvirus and SMV strains are classified by patterns of virulence towards
+      soybean genotypes. Dominant resistance genes (R genes), which often
+      express proteins with NBS-LRR (nucleotide-binding site - leucine-rich
+      repeat) domains, recognize particular pathogen avirulence factors and
+      lead to active resistance measures. The four loci Rsv1, Rsv3, Rsv4, and
+      Rsv5 confer strain-specific resistance to SMV.
+  - Locus GmRsv3 confers extreme resistance to the virulent SMV strains G5 to
+      G7 and was mapped on chromosome 14 in soybean variety L29 (Jeong et al.,
+      2002). Five NBS-LRR candidate genes for Rsv3 were identified in the
+      154-kbp region between the two genetic markers A519F/R and M3Satt (Suh et
+      al., 2011).
+  - The candidate Rsv3 gene models were Glyma.14G204500, Glyma.14G204600,
+      Glyma.14G204700, Glyma.14G205000, and Glyma.14G205300. Glyma.14G204700
+      exhibited the highest transcript abundance and numbered
+      genotype-phenotype correlations out of the five after comparative
+      sequence analysis (Redekar et al., 2016). The majority of the
+      polymorphisms in Glyma.14G204700 were found in the LRR domain (Redekar et
+      al., 2016).
+  - Tran, Widyasari et al. (2018) isolated a full-length cDNA clone from L29
+      total RNA and confirmed this locus, Glyma.14G204700, provides targeted
+      resistance against SMV. Glyma.14G204700 in assemblies 2 and 4 is the same
+      as gene model Glyma14g38533 in assembly 1.
+  - The 15593-bp Glyma.14G204700 genomic sequence has 8 exons and 7 introns in
+      the Glyma.W82.a2.v1 annotation. The coding sequence, 3888-bp in length,
+      is predicted to translate into a 1295 amino acid CC-NBS-LRR protein with
+      N-terminal coiled-coil (residues 39-66), nucleotide-binding ARC (residues
+      171-424), and leucine-rich repeat (residues 590-1157) domains.
+  - Amino acid comparison between resistant (L29) and susceptible (William 82)
+      genotypes shows 90% sequence identity. Most of the amino acid
+      substitutions (93 out of 100) clustered within the LRR-domain itself,
+      with 54 substitutions found in 22 LRR motifs. The functional differences
+      in LRR-domains likely affect Avr recognition by these proteins.
+  - Transient co-expression in susceptible Lee74 soybean leaves (lacking Rsv3)
+      of the Glyma.14G204700-expressing gene delivery vector and SMV-G5H viral
+      infectious cDNA clones that produce green fluorescent protein (GFP)
+      revealed the candidate Rsv3 impact on infectivity of SMV. Viral infection
+      levels were assessed based on measurement of GFP two weeks after
+      inoculation. They observed strain-specific inhibition of the local
+      infection and SMV-G5H systemic accumulation in inoculated tissues which
+      was confirmed by qRT-PCR. Infecting Lee74 leaves using SMV-G5H containing
+      sap following inoculation with Glyma.14G204700 had the same
+      repercussions.
+  - SMV infection was incompletely hampered probably because resistance gene
+      over-expression was local and transient. Furthermore, transient
+      expression of Glyma.14g204700 didn't inhibit infection of the strain
+      SMV-G7H that is more virulent in Rsv3-mediated resistance.
+  - Virus-Induced Gene Silencing (VIGS) of Glyma.14G204700 (Rsv3) in resistant
+      L29 plants temporarily reduced its expression in non-inoculated leaves to
+      around 20% of levels seen in the controls receiving the empty vector. The
+      bean pod mottle virus (BPMV) VIGS vector expressed a short, antisense RNA
+      fragment of the candidate (BPMV::Gm14g204700) in inoculated plants.
+      Transcription of Glyma.14G204700 regained pre-treatment levels by three
+      weeks following inoculation.
+  - Leaves previously treated using BPMV::Gm14g204700 were infected using sap
+      filled with SMV-G5H::GFP. On days 1-2 after virus introduction, the local
+      quantities of SMV-G5H::GFP were higher in the silenced L29 plants
+      resistant to SMV-G5H than in controls. Whereas the replication of the
+      virus was logarithmic in the inoculated leaves of Lee74 (genotype lacking
+      RsV3), the magnitude of SMV-G5H::GFP in the silenced L29 plants declined
+      bit by bit for a week post inoculation.
+  - Increased replication of the SMV-G5H virus in inoculated leaves resulted
+      from transient silencing, with virus levels in L29 dropping once
+      Glyma.14G204700 transcription was no longer inhibited. Neither local nor
+      systemic infection by SMV-G5H was observed two weeks later in L29, even
+      following Glyma.14g204700 silencing with VIGS, and thus Rsv3-mediated
+      resistance was not fully suppressed.
+phenotype_synopsis: Glyma.14G204700, based on soybean gene expression, gene
+  silencing, and sequence characteristics, emerged as the strongest candidate
+  for the GmRsv3 gene responsible for strain-specific soybean mosaic virus
+  resistance.
+traits:
+  - entity_name: viral disease response trait
+    entity: TO:0000148
+  - entity_name: defense response to virus
+    entity: GO:0051607
+  - entity_name: soybean mosaic virus disease
+    entity: PSO:0002065
+references:
+  - citation: Tran, Widyasari et al., 2018
+    doi: 10.1016/j.virol.2017.10.014
+    pmid: 29080441
+  - citation: Redekar, Clevinger et al., 2016
+    doi: 10.3835/plantgenome2015.09.0088
+    pmid: 27898808
+  - citation: Suh, Bowman et al., 2011
+    doi: 10.3835/plantgenome2010.11.0024
+    pmid: null
+  - citation: Jeong, Kristipati et al., 2002
+    doi: 10.2135/cropsci2002.2650
+    pmid: 11756284
 
 ---
 scientific_name: Glycine max
@@ -6839,7 +7604,7 @@ phenotype_synopsis: responsible for basal and pathogen-inducible accumulation
 traits:
   - entity_name: defense response to bacterium
     entity: GO:0042742
-  - enitity_name: defense response to virus
+  - entity_name: defense response to virus
     entity: GO:0051607
 references:
   - citation: Wang, Shine et al., 2014
@@ -6870,7 +7635,7 @@ phenotype_synopsis: responsible for basal and pathogen-inducible accumulation
 traits:
   - entity_name: defense response to bacterium
     entity: GO:0042742
-  - enitity_name: defense response to virus
+  - entity_name: defense response to virus
     entity: GO:0051607
 references:
   - citation: Wang, Shine et al., 2014
@@ -6901,7 +7666,7 @@ phenotype_synopsis: responsible for basal and pathogen-inducible accumulation
 traits:
   - entity_name: defense response to bacterium
     entity: GO:0042742
-  - enitity_name: defense response to virus
+  - entity_name: defense response to virus
     entity: GO:0051607
 references:
   - citation: Wang, Shine et al., 2014
@@ -6978,6 +7743,7 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmVSPβ
+gene_symbol_long: Glycine max Vegetative Storage Protein beta
 gene_model_pub_name: Glyma08g21410
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.08G200100
 confidence: 3
@@ -6998,6 +7764,7 @@ references:
 scientific_name: Glycine max
 gene_symbols:
   - GmN:IFR
+gene_symbol_long: Glycine max Nodule Isoflavone Reductase
 gene_model_pub_name: Glyma01g37810
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G172600
 confidence: 3
@@ -7614,6 +8381,48 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
+  - GmBEHL1
+  - GmBES1-5
+gene_symbol_long: BES1/BZR1 Homolog-Like protein 1
+gene_model_pub_name: Glyma.01G178000
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G178000
+confidence: 5
+curators:
+  - Marlene Dorneich-Hayes
+comments:
+  - Overexpression of BEHL1 decreases nodulation, RNAi knockdown of BEHL1
+      increases nodulation.
+  - BEHL1 interacts with the nodulation factor (NF) pathway as well as the
+      brassinosteroid signalling (BR) pathway.
+  - The product of BEHL1 binds to BR-responsive Responsive Elements (BRRE) and
+      the gene GmBIN2 to regulate BR signalling.
+phenotype_synopsis: BEHL1 is a corepressor. It works with NNC1 (see Wang, Wang
+  et al., 2014) as a negative regulator of nodulation.
+traits:
+  - entity_name: regulation of biological process involved in symbiotic
+      interaction
+    entity: GO:0043903
+  - entity_name: nodulation
+    entity: GO:0009877
+  - relation_name: negatively regulates
+    relation: RO:0002212
+references:
+  - citation: Yan, Wang et al., 2018
+    doi: 10.1038/s41598-018-25910-x
+    pmid: 29769571
+  - citation: Li, Guo et al., 2019
+    doi: 10.1016/j.heliyon.2019.e01868
+    pmid: 31206092
+  - citation: Wang, Wang et al., 2014
+    doi: 10.1105/tpc.114.131607
+    pmid: 25549672
+  - citation: Yang, Lan et al., 2022
+    doi: 10.1111/jipb.13207
+    pmid: 34962095
+
+---
+scientific_name: Glycine max
+gene_symbols:
   - GmEXLB1
 gene_symbol_long: Expansin-like B1 gene
 gene_model_pub_name: Glyma.17G147500
@@ -7920,136 +8729,6 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
-  - GmBEHL1
-  - GmBES1-5
-gene_symbol_long: BES1/BZR1 Homolog-Like protein 1
-gene_model_pub_name: Glyma.01G178000
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.01G178000
-confidence: 5
-curators:
-  - Marlene Dorneich-Hayes
-comments:
-  - Overexpression of BEHL1 decreases nodulation, RNAi knockdown of BEHL1
-      increases nodulation.
-  - BEHL1 interacts with the nodulation factor (NF) pathway as well as the
-      brassinosteroid signalling (BR) pathway.
-  - The product of BEHL1 binds to BR-responsive Responsive Elements (BRRE) and
-      the gene GmBIN2 to regulate BR signalling.
-phenotype_synopsis: BEHL1 is a corepressor. It works with NNC1 (see Wang, Wang
-  et al., 2014) as a negative regulator of nodulation.
-traits:
-  - entity_name: regulation of biological process involved in symbiotic
-      interaction
-    entity: GO:0043903
-  - entity_name: nodulation
-    entity: GO:0009877
-  - relation_name: negatively regulates
-    relation: RO:0002212
-references:
-  - citation: Yan, Wang et al., 2018
-    doi: 10.1038/s41598-018-25910-x
-    pmid: 29769571
-  - citation: Li, Guo et al., 2019
-    doi: 10.1016/j.heliyon.2019.e01868
-    pmid: 31206092
-  - citation: Wang, Wang et al., 2014
-    doi: 10.1105/tpc.114.131607
-    pmid: 25549672
-  - citation: Yang, Lan et al., 2022
-    doi: 10.1111/jipb.13207
-    pmid: 34962095
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmMIPS1
-gene_symbol_long: d-myo-inositol 3-phosphate synthase gene 1
-gene_model_pub_name: DQ323904
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G238800
-confidence: 5
-curators:
-  - Raegan Nelson
-  - Marlene Dorneich-Hayes
-  - Scott Kalberer
-comments:
-  - Gm-lpa-TW-1 lpa (low phytic acid) mutation resulted from a 2 bp deletion in
-      MIPS1
-  - Gm-lpa-TW-1 had a significant increase in inorganic phosphorus levels and a
-      decrease in organic phosphorus levels compared to the WT
-  - Gm-lpa-TW-1 can negatively affect seed emergence when seeds are produced in
-      unfavorable enviorments (spring season)
-  - Silencing of GmMIPS in transgenic lines (with RNAi and antisense) reduces
-      accumulation of phytic acid in seeds.
-phenotype_synopsis: GmMIPS codes for the rate-limiting enzyme in phytic acid
-  biosynthesis. Supression of MIPS reduces the phytic acid concentration in
-  seeds which improves their nutritional value, but also reduces their
-  germination rate.
-traits:
-  - entity_name: myo-inositol hexakisphosphate metabolic process
-    entity: GO:0033517
-  - entity_name: phosphorus content
-    entity: TO:0001024
-  - entity_name: seed germination stage
-    entity: PO:0007057
-references:
-  - citation: Yuan, Zhao et al., 2007
-    doi: 10.1007/s00122-007-0621-2
-    pmid: 17701395
-  - citation: DeMers, Raboy et al., 2021
-    doi: 10.3389/fpls.2021.708286
-    pmid: 34531883
-  - citation: Redekar, Glover et al., 2020
-    doi: 10.1371/journal.pone.0235120
-    pmid: 32584851
-  - citation: Kumar, Kumar et al., 2019
-    doi: 10.1038/s41598-019-44255-7
-    pmid: 31123331
-  - citation: Yu, Jin et al., 2019
-    doi: 10.1186/s12870-019-2201-4
-    pmid: 31856712
-  - citation: Nunes, Vianna et al., 2006
-    doi: 10.1007/s00425-005-0201-0
-    pmid: 16395584
-  - citation: Hegeman, Good et al., 2001
-    doi: 10.1104/pp.125.4.1941
-    pmid: 11299373
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmIPK1
-gene_symbol_long: inositol 1,3,4,5,6 pentakisphosphate 2-kinase 1
-gene_model_pub_name: Glyma14g07880
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.14G072200
-confidence: 5
-curators:
-  - Raegan Nelson
-comments:
-  - Gm-lpa-ZC-2 has a G to A point mutation on the 5th exon of IPK1
-  - the lpa mutation in Gm-lpa-ZC-2 does not affect seed emergence rate or seed
-      yield
-  - Gm-lpa-ZC-2 had a increase in inorganic phosphorus levels and a decrease in
-      organic phosphorus levels compared to the WT
-  - The point mutation affected the pre-mRNA splicing and resulted in the
-      exclusion of the fifth exon of IPK1. This disrupted the kinase and led to
-      low phytic acid levels in Gm-lpa-ZC-2
-phenotype_synopsis: Involved in the conversion of InP5 into phytic acid
-traits:
-  - entity_name: inositol-1,3,4,5,6-pentakisphosphate 2-kinase activity
-    entity: GO:0035299
-  - entity_name: phosphorus content
-    entity: TO:0001024
-references:
-  - citation: Yuan, Zhao et al., 2007
-    doi: 10.1007/s00122-007-0621-2
-    pmid: 17701395
-  - citation: Yuan, Zhu et al., 2012
-    doi: 10.1007/s00122-012-1922-7
-    pmid: 22733447
-
----
-scientific_name: Glycine max
-gene_symbols:
   - GmSFT
 gene_symbol_long: Seed-Flooding Tolerance
 gene_model_pub_name: Glyma.13G248000
@@ -8073,117 +8752,6 @@ references:
   - citation: Yu, Chang et al., 2019
     doi: 10.3390/genes10120957
     pmid: 31766569
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmFT5a
-  - GmFTL4
-gene_symbol_long: Flowering Time 5a
-gene_model_pub_name: Glyma.16G044100
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.16G044100
-confidence: 5
-curators:
-  - Greg Murrell
-  - Steven Cannon
-phenotype_synopsis: Control of flowering time and shoot determinacy
-traits:
-  - entity_name: photoperiod-sensitive flowering time trait
-    entity: TO:0000934
-  - entity_name: plant height
-    entity: TO:0000207
-  - entity_name: days to maturity
-    entity: TO:0000469
-  - entity_name: transcription factor AP-1 complex
-    entity: GO:0035976
-  - relation_name: positively regulates
-    relation: RO:0002213
-references:
-  - citation: Yue, Li et al., 2021
-    doi: 10.1111/jipb.13070
-    pmid: 33458938
-  - citation: Takeshima, Hayashi, et al., 2016
-    doi: 10.1093/jxb/erw283
-    pmid: 27422993
-  - citation: Cai, Wang, et al., 2020
-    doi: 10.1111/pbi.13199
-    pmid: 31240772
-  - citation: Takeshima, Nan, et al., 2019
-    doi: 10.1093/jxb/erz199
-    pmid: 31035293
-  - citation: Nan, Cao, et al., 2014
-    doi: 10.1371/journal.pone.0097669
-    pmid: 24845624
-  - citation: Jiang, Zhang, et al., 2019
-    doi: 10.1186/s12864-019-5577-5
-    pmid: 30894121
-  - citation: Liu, Jiang, et al., 2018
-    doi: 10.1111/nph.14884
-    pmid: 29120038
-  - citation: Cao, Takeshima, et al., 2017
-    doi: 10.1093/jxb/erw394
-    pmid: 28338712
-  - citation: Kong, Liu, et al., 2010
-    doi: 10.1104/pp.110.160796
-    pmid: 20864544
-  - citation: Fan, Hu et al., 2014
-    doi: 10.1186/1471-2229-14-9
-    pmid: 24397545
-  - citation: Lin, Liu et al., 2021
-    doi: 10.1111/jipb.13021
-    pmid: 33090664
-  - citation: Kong, Nan et al., 2014
-    doi: 10.2135/cropsci2014.03.0228
-    pmid: null
-  - citation: Takeshima, Hayashi et al., 2016
-    doi: 10.1093/jxb/erw283
-    pmid: 27422993
-  - citation: Zhao, Takeshima et al., 2016
-    doi: 10.1186/s12870-016-0704-9
-    pmid: 26786479
-  - citation: Dietz, Chan et al., 2023
-    doi: 10.3389/fpls.2022.889066
-    pmid: 35574141
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmDT1
-  - GmTFL
-  - GmTFL1b
-  - GmTFL1.1
-gene_symbol_long: Terminal Flower 1-Like
-gene_model_pub_name: Glyma.19G194300
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.19G194300
-confidence: 5
-curators:
-  - Greg Murrell
-  - Brandon Jordan
-comments:
-  - photoperiodic flowering time
-phenotype_synopsis: Modification of flowering time and determinacy
-traits:
-  - entity_name: soybean flowering time trait
-    entity: CO_336:0000000
-  - entity_name: soybean plant height trait
-    entity: CO_336:0000027
-  - entity_name: meristem identity
-    entity: TO:0006017
-  - relation_name: terminal
-    relation: PATO:0002476
-references:
-  - citation: Yue, Li et al., 2021
-    doi: 10.1111/jipb.13070
-    pmid: 33458938
-  - citation: Tian, Wang, et al., 2010
-    doi: 10.1073/pnas.1000088107
-    pmid: 20421496
-  - citation: Liu, Watanabe, et al., 2010
-    doi: 10.1104/pp.109.150607
-    pmid: 20219831
-  - citation: Langewisch, Zhang, 2014
-    doi: 10.1371/journal.pone.0094150
-    pmid: 24727730
 
 ---
 scientific_name: Glycine max
@@ -8299,6 +8867,205 @@ references:
   - citation: Yu, Zheng et al., 2025
     doi: 10.1111/pce.70083
     pmid: 40708189
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmMIPS1
+gene_symbol_long: d-myo-inositol 3-phosphate synthase gene 1
+gene_model_pub_name: DQ323904
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G238800
+confidence: 5
+curators:
+  - Raegan Nelson
+  - Marlene Dorneich-Hayes
+  - Scott Kalberer
+comments:
+  - Gm-lpa-TW-1 lpa (low phytic acid) mutation resulted from a 2 bp deletion in
+      MIPS1
+  - Gm-lpa-TW-1 had a significant increase in inorganic phosphorus levels and a
+      decrease in organic phosphorus levels compared to the WT
+  - Gm-lpa-TW-1 can negatively affect seed emergence when seeds are produced in
+      unfavorable enviorments (spring season)
+  - Silencing of GmMIPS in transgenic lines (with RNAi and antisense) reduces
+      accumulation of phytic acid in seeds.
+phenotype_synopsis: GmMIPS codes for the rate-limiting enzyme in phytic acid
+  biosynthesis. Supression of MIPS reduces the phytic acid concentration in
+  seeds which improves their nutritional value, but also reduces their
+  germination rate.
+traits:
+  - entity_name: myo-inositol hexakisphosphate metabolic process
+    entity: GO:0033517
+  - entity_name: phosphorus content
+    entity: TO:0001024
+  - entity_name: seed germination stage
+    entity: PO:0007057
+references:
+  - citation: Yuan, Zhao et al., 2007
+    doi: 10.1007/s00122-007-0621-2
+    pmid: 17701395
+  - citation: DeMers, Raboy et al., 2021
+    doi: 10.3389/fpls.2021.708286
+    pmid: 34531883
+  - citation: Redekar, Glover et al., 2020
+    doi: 10.1371/journal.pone.0235120
+    pmid: 32584851
+  - citation: Kumar, Kumar et al., 2019
+    doi: 10.1038/s41598-019-44255-7
+    pmid: 31123331
+  - citation: Yu, Jin et al., 2019
+    doi: 10.1186/s12870-019-2201-4
+    pmid: 31856712
+  - citation: Nunes, Vianna et al., 2006
+    doi: 10.1007/s00425-005-0201-0
+    pmid: 16395584
+  - citation: Hegeman, Good et al., 2001
+    doi: 10.1104/pp.125.4.1941
+    pmid: 11299373
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmIPK1
+gene_symbol_long: inositol 1,3,4,5,6 pentakisphosphate 2-kinase 1
+gene_model_pub_name: Glyma14g07880
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.14G072200
+confidence: 5
+curators:
+  - Raegan Nelson
+comments:
+  - Gm-lpa-ZC-2 has a G to A point mutation on the 5th exon of IPK1
+  - the lpa mutation in Gm-lpa-ZC-2 does not affect seed emergence rate or seed
+      yield
+  - Gm-lpa-ZC-2 had a increase in inorganic phosphorus levels and a decrease in
+      organic phosphorus levels compared to the WT
+  - The point mutation affected the pre-mRNA splicing and resulted in the
+      exclusion of the fifth exon of IPK1. This disrupted the kinase and led to
+      low phytic acid levels in Gm-lpa-ZC-2
+phenotype_synopsis: Involved in the conversion of InP5 into phytic acid
+traits:
+  - entity_name: inositol-1,3,4,5,6-pentakisphosphate 2-kinase activity
+    entity: GO:0035299
+  - entity_name: phosphorus content
+    entity: TO:0001024
+references:
+  - citation: Yuan, Zhao et al., 2007
+    doi: 10.1007/s00122-007-0621-2
+    pmid: 17701395
+  - citation: Yuan, Zhu et al., 2012
+    doi: 10.1007/s00122-012-1922-7
+    pmid: 22733447
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmFT5a
+  - GmFTL4
+gene_symbol_long: Flowering Time 5a
+gene_model_pub_name: Glyma.16G044100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.16G044100
+confidence: 5
+curators:
+  - Greg Murrell
+  - Steven Cannon
+phenotype_synopsis: Control of flowering time and shoot determinacy
+traits:
+  - entity_name: photoperiod-sensitive flowering time trait
+    entity: TO:0000934
+  - entity_name: plant height
+    entity: TO:0000207
+  - entity_name: days to maturity
+    entity: TO:0000469
+  - entity_name: transcription factor AP-1 complex
+    entity: GO:0035976
+  - relation_name: positively regulates
+    relation: RO:0002213
+references:
+  - citation: Yue, Li et al., 2021
+    doi: 10.1111/jipb.13070
+    pmid: 33458938
+  - citation: Takeshima, Hayashi, et al., 2016
+    doi: 10.1093/jxb/erw283
+    pmid: 27422993
+  - citation: Cai, Wang, et al., 2020
+    doi: 10.1111/pbi.13199
+    pmid: 31240772
+  - citation: Takeshima, Nan, et al., 2019
+    doi: 10.1093/jxb/erz199
+    pmid: 31035293
+  - citation: Nan, Cao, et al., 2014
+    doi: 10.1371/journal.pone.0097669
+    pmid: 24845624
+  - citation: Jiang, Zhang, et al., 2019
+    doi: 10.1186/s12864-019-5577-5
+    pmid: 30894121
+  - citation: Liu, Jiang, et al., 2018
+    doi: 10.1111/nph.14884
+    pmid: 29120038
+  - citation: Cao, Takeshima, et al., 2017
+    doi: 10.1093/jxb/erw394
+    pmid: 28338712
+  - citation: Kong, Liu, et al., 2010
+    doi: 10.1104/pp.110.160796
+    pmid: 20864544
+  - citation: Fan, Hu et al., 2014
+    doi: 10.1186/1471-2229-14-9
+    pmid: 24397545
+  - citation: Lin, Liu et al., 2021
+    doi: 10.1111/jipb.13021
+    pmid: 33090664
+  - citation: Kong, Nan et al., 2014
+    doi: 10.2135/cropsci2014.03.0228
+    pmid: null
+  - citation: Takeshima, Hayashi et al., 2016
+    doi: 10.1093/jxb/erw283
+    pmid: 27422993
+  - citation: Zhao, Takeshima et al., 2016
+    doi: 10.1186/s12870-016-0704-9
+    pmid: 26786479
+  - citation: Dietz, Chan et al., 2023
+    doi: 10.3389/fpls.2022.889066
+    pmid: 35574141
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmDT1
+  - GmTFL
+  - GmTFL1b
+  - GmTFL1.1
+gene_symbol_long: Terminal Flower 1-Like
+gene_model_pub_name: Glyma.19G194300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.19G194300
+confidence: 5
+curators:
+  - Greg Murrell
+  - Brandon Jordan
+comments:
+  - photoperiodic flowering time
+phenotype_synopsis: Modification of flowering time and determinacy
+traits:
+  - entity_name: soybean flowering time trait
+    entity: CO_336:0000000
+  - entity_name: soybean plant height trait
+    entity: CO_336:0000027
+  - entity_name: meristem identity
+    entity: TO:0006017
+  - relation_name: terminal
+    relation: PATO:0002476
+references:
+  - citation: Yue, Li et al., 2021
+    doi: 10.1111/jipb.13070
+    pmid: 33458938
+  - citation: Tian, Wang, et al., 2010
+    doi: 10.1073/pnas.1000088107
+    pmid: 20421496
+  - citation: Liu, Watanabe, et al., 2010
+    doi: 10.1104/pp.109.150607
+    pmid: 20219831
+  - citation: Langewisch, Zhang, 2014
+    doi: 10.1371/journal.pone.0094150
+    pmid: 24727730
 
 ---
 scientific_name: Glycine max
@@ -8840,7 +9607,7 @@ traits:
   - entity_name: nodulation
     entity: GO:0009877
   - relation_name: negatively regulates
-    entity: RO:0002212
+    relation: RO:0002212
 references:
   - citation: Zhang, Wang et al., 2021
     doi: 10.1038/s41477-020-00832-7
@@ -8890,6 +9657,42 @@ references:
   - citation: Zhang, Yang et al., 2022
     doi: 10.1093/jxb/erac318
     pmid: 35946571
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmGLY1
+gene_symbol_long: Glycitein 1
+gene_model_pub_name: Glyma.11g108300
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.11G108300
+confidence: 5
+curators:
+  - Molly Hardacre
+comments:
+  - GmGLY1 encodes a cytochrome P450 family protein located on chromosome 11
+      that is crucial for glycitein biosynthesis in soybean seeds
+  - Overexpression of GmGLY1 in soybean hairy roots and seeds leads to
+      increased glycitein content, while CRISPR/Cas9 knockout mutants show
+      decreased glycitein and increased daidzein content
+  - GmGLY1 likely catalyzes the hydroxylation of liquiritigenin or daidzein,
+      acting similarly to known isoflavone hydroxylases within the
+      phenylpropanoid pathway
+  - Different GmGLY1 haplotypes significantly affect glycitein accumulation
+      without notable differences in gene expression levels, suggesting
+      variation in enzyme activity among alleles
+  - GmGLY1 expression increases during seed development and in aging leaves,
+      indicating roles in both isoflavone biosynthesis and potential plant
+      immune responses.
+phenotype_synopsis: GmGLY1 modulates soybean seed isoflavone profiles by
+  promoting glycitein accumulation while inversely affecting daidzein levels,
+  thereby influencing seed composition and potentially plant stress responses
+traits:
+  - entity_name: isoflavonoid biosynthetic process
+    entity: GO:0009717
+references:
+  - citation: Zhang, Yang et al., 2024
+    doi: 10.1021/acs.jafc.4c00968
+    pmid: 38710505
 
 ---
 scientific_name: Glycine max
@@ -9171,6 +9974,57 @@ references:
   - citation: Yao, Humphries et al., 2025
     doi: 10.3390/plants14030343
     pmid: 39942905
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmANKTM21
+gene_symbol_long: Ankyrin Repeat Proteins with a Transmembrane Domain 21
+gene_model_pub_name: Glyma.15G160600
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.15G160600
+confidence: 4
+curators:
+  - Molly Hardacre
+  - Amy Pollpeter
+comments:
+  - The GmANKTM21 gene encodes an ankyrin repeat protein belonging to the
+      transmembrane domain (ANK-TM) subfamily, which is poorly understood
+      despite being abundant in plants.
+  - GmANKTM21 is localized in both the cell membrane and nucleus of plant
+      cells.
+  - Overexpression of GmANKTM21 in transgenic soybeans significantly enhances
+      drought tolerance during germination and seedling stages. Additionally,
+      it boosts the antioxidant capacity of soybeans by increasing the activity
+      of enzymes like SOD, POD, and CAT, and reducing MDA content, thereby
+      mitigating oxidative stress under drought conditions.
+  - GmANKTM21 improves drought resistance by enhancing the plant's water
+      retention ability through the adjustment of stomatal aperture, rather
+      than altering leaf cuticle or wax properties.
+  - The gene_model_pub_name was not found in the original paper, but obatined
+      from Jiao, Zhao et al., 2026.
+  - GmANKTM21 expression is regulated by binding of GmWRKY20 and GmbZip9
+      proteins to the promoter sequence of the gene. Mutant plants
+      overexpressing GmWRKY20 and GmbZip9 show increased expression of
+      GmANKTM21 relative to wild type plants; knockout mutants of GmWRKY20 and
+      GmbZip9 genes show decreased expression of GmANKTM21 relative to wild
+      type plants (Jiao, Zhao et al., 2026).
+phenotype_synopsis: Overexpression of GmANKTM21 in transgenic soybeans leads to
+  an enhanced drought-tolerant phenotype, characterized by increased water
+  retention through stomatal closure and bolstered antioxidant defenses.
+traits:
+  - entity_name: drought tolerance
+    entity: TO:0000276
+  - entity_name: regulation of stomatal movement
+    entity: GO:0010119
+  - entity_name: oxidative stress response
+    entity: TO:0002657
+references:
+  - citation: Zhao, Wang et al., 2024
+    doi: 10.3390/ijms25136972
+    pmid: 39000082
+  - citation: Jiao, Zhao et al., 2026
+    doi: 10.1093/plphys/kiag421
+    pmid: 42341177
 
 ---
 scientific_name: Glycine max
@@ -9737,6 +10591,86 @@ references:
 ---
 scientific_name: Glycine max
 gene_symbols:
+  - GmERF57
+gene_symbol_long: Soybean Ethylene Response Factor 57
+gene_model_pub_name: Glyma.20G070100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.20G070100
+confidence: 4
+curators:
+  - Molly Hardacre
+  - Scott Kalberer
+comments:
+  - Silencing GmERF57 expression promoted root development (total root length,
+      root surface area, root volume, branch number, shoot dry weight, root dry
+      weight) and enhanced plant soil phosphate uptake.
+  - Overexpression of GmERF57 yielded contrasting phenotypes compared to
+      silenced roots.
+  - GmERF57 physically interacts with GmTUB1 (β-tubulin protein) and modulates
+      soybean root architecture and soil phosphate uptake capacity by
+      downregulating GmTUB1 and other phosphate starvation response genes.
+  - Population genomics analysis revealed that GmERF57 has undergone artificial
+      selection, and allelic distribution analysis significantly correlated
+      with traits associated with low phosphate tolerance in soybean.
+  - Haplotype 2 (Hap2), carrying the T to C single nucleotide polymorphism
+      (SNP) in GmERF57, is an allele linked to low-phosphate tolerance.
+phenotype_synopsis: GmERF57 negatively impacts soybean root structure and its
+  expression in roots was induced by low phosphate.
+traits:
+  - entity_name: phosphate content
+    entity: TO:0020102
+  - entity_name: root development
+    entity: GO:0048364
+references:
+  - citation: Zhu, Hu et al., 2024
+    doi: 10.1016/j.stress.2025.100763
+    pmid: null
+  - citation: Zhang, Li et al., 2016
+    doi: 10.3389/fpls.2016.00372
+    pmid: 27065041
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmTUB1
+gene_symbol_long: β-Tubulin Protein 1
+gene_model_pub_name: Glyma.06G024100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.06G024100
+confidence: 4
+curators:
+  - Molly Hardacre
+  - Scott Kalberer
+comments:
+  - Overexpression of GmTUB1 promotes the growth of soybean hairy roots,
+      thereby enhancing their phosphate acquisition capability and increasing
+      root phosphate content.
+  - Silencing of GmTUB1 inhibited the root growth, but the difference between
+      checks and Ri-GmTUB1 plants was not significant.
+  - Regardless of phosphate supply, GmTUB1 was significantly upregulated in
+      Ri-GmERF57 (RNA interference-mediated silencing plant) roots compared
+      with checks, while no significant change was observed in OE-GmERF57
+      (overexpressing plant) roots.
+  - Most of the fusion protein of GmTUB1 was found in nucleus and cell
+      membrane.
+phenotype_synopsis: GmERF57 interacts with GmTUB1, which enhances root growth
+  and phosphate uptake.
+traits:
+  - entity_name: phosphate content
+    entity: TO:0020102
+  - entity_name: root development
+    entity: GO:0048364
+  - entity_name: root hair
+    entity: GO:0035618
+references:
+  - citation: Zhu, Hu et al., 2024
+    doi: 10.1016/j.stress.2025.100763
+    pmid: null
+  - citation: Zhang, Li et al., 2016
+    doi: 10.3389/fpls.2016.00372
+    pmid: 27065041
+
+---
+scientific_name: Glycine max
+gene_symbols:
   - GmSPX5
 gene_symbol_long: SYG1/Pho81/Xpr1 5
 gene_model_pub_name: Glyma10g40820
@@ -9829,86 +10763,6 @@ references:
   - citation: Yang, Lan et al., 2022
     doi: 10.1111/jipb.13207
     pmid: 34962095
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmERF57
-gene_symbol_long: Soybean Ethylene Response Factor 57
-gene_model_pub_name: Glyma.20G070100
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.20G070100
-confidence: 4
-curators:
-  - Molly Hardacre
-  - Scott Kalberer
-comments:
-  - Silencing GmERF57 expression promoted root development (total root length,
-      root surface area, root volume, branch number, shoot dry weight, root dry
-      weight) and enhanced plant soil phosphate uptake.
-  - Overexpression of GmERF57 yielded contrasting phenotypes compared to
-      silenced roots.
-  - GmERF57 physically interacts with GmTUB1 (β-tubulin protein) and modulates
-      soybean root architecture and soil phosphate uptake capacity by
-      downregulating GmTUB1 and other phosphate starvation response genes.
-  - Population genomics analysis revealed that GmERF57 has undergone artificial
-      selection, and allelic distribution analysis significantly correlated
-      with traits associated with low phosphate tolerance in soybean.
-  - Haplotype 2 (Hap2), carrying the T to C single nucleotide polymorphism
-      (SNP) in GmERF57, is an allele linked to low-phosphate tolerance.
-phenotype_synopsis: GmERF57 negatively impacts soybean root structure and its
-  expression in roots was induced by low phosphate.
-traits:
-  - entity_name: phosphate content
-    entity: TO:0020102
-  - entity_name: root development
-    entity: GO:0048364
-references:
-  - citation: Zhu, Hu et al., 2024
-    doi: 10.1016/j.stress.2025.100763
-    pmid: null
-  - citation: Zhang, Li et al., 2016
-    doi: 10.3389/fpls.2016.00372
-    pmid: 27065041
-
----
-scientific_name: Glycine max
-gene_symbols:
-  - GmTUB1
-gene_symbol_long: β-Tubulin Protein 1
-gene_model_pub_name: Glyma.06G024100
-gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.06G024100
-confidence: 4
-curators:
-  - Molly Hardacre
-  - Scott Kalberer
-comments:
-  - Overexpression of GmTUB1 promotes the growth of soybean hairy roots,
-      thereby enhancing their phosphate acquisition capability and increasing
-      root phosphate content.
-  - Silencing of GmTUB1 inhibited the root growth, but the difference between
-      checks and Ri-GmTUB1 plants was not significant.
-  - Regardless of phosphate supply, GmTUB1 was significantly upregulated in
-      Ri-GmERF57 (RNA interference-mediated silencing plant) roots compared
-      with checks, while no significant change was observed in OE-GmERF57
-      (overexpressing plant) roots.
-  - Most of the fusion protein of GmTUB1 was found in nucleus and cell
-      membrane.
-phenotype_synopsis: GmERF57 interacts with GmTUB1, which enhances root growth
-  and phosphate uptake.
-traits:
-  - entity_name: phosphate content
-    entity: TO:0020102
-  - entity_name: root development
-    entity: GO:0048364
-  - entity_name: root hair
-    entity: GO:0035618
-references:
-  - citation: Zhu, Hu et al., 2024
-    doi: 10.1016/j.stress.2025.100763
-    pmid: null
-  - citation: Zhang, Li et al., 2016
-    doi: 10.3389/fpls.2016.00372
-    pmid: 27065041
 
 ---
 scientific_name: Glycine max

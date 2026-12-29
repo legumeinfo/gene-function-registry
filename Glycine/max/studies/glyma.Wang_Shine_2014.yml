@@ -14,7 +14,7 @@ phenotype_synopsis: responsible for basal and pathogen-inducible accumulation of
 traits:
   - entity_name: defense response to bacterium
     entity: GO:0042742
-  - enitity_name: defense response to virus
+  - entity_name: defense response to virus
     entity: GO:0051607
 references:
   - citation: Wang, Shine et al., 2014
@@ -39,7 +39,7 @@ phenotype_synopsis: responsible for basal and pathogen-inducible accumulation of
 traits:
   - entity_name: defense response to bacterium
     entity: GO:0042742
-  - enitity_name: defense response to virus
+  - entity_name: defense response to virus
     entity: GO:0051607
 references:
   - citation: Wang, Shine et al., 2014
@@ -64,7 +64,7 @@ phenotype_synopsis: responsible for basal and pathogen-inducible accumulation of
 traits:
   - entity_name: defense response to bacterium
     entity: GO:0042742
-  - enitity_name: defense response to virus
+  - entity_name: defense response to virus
     entity: GO:0051607
 references:
   - citation: Wang, Shine et al., 2014

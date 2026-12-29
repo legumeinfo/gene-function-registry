@@ -1,4 +1,194 @@
 ##### PUB RECORD #####
+## 10.1038/s41588-026-02644-5  42432247  Chen, Xing et al., 2026  Chen H, Xing L, Guan C, Liu Y, Chen T, Cao R, Song Q, Barmukh R, Mir RR, Hu L, Zhou B, Luo G, Xu D, Yin F, Yuan X, Wang S, Chen X, Wang L, Jiao C, Du H, Zhou M, Varshney RK, Cheng X. Graph-based pan-genome reveals structural variations associated with agronomic traits in mung bean. Nat Genet. 2026 Jul;58(7):1696-1710. doi: 10.1038/s41588-026-02644-5. Epub 2026 Jul 10. PMID: 42432247. ##
+
+PMID- 42432247
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20260714
+LR  - 20261105
+IS  - 1546-1718 (Electronic)
+IS  - 1061-4036 (Linking)
+VI  - 58
+IP  - 7
+DP  - 2026 Jul
+TI  - Graph-based pan-genome reveals structural variations associated with agronomic 
+      traits in mung bean.
+PG  - 1696-1710
+LID - 10.1038/s41588-026-02644-5 [doi]
+AB  - Mung bean (Vigna radiata) is a globally important legume crop valued for its 
+      short growing cycle, nitrogen-fixing capacity and high nutritional value, 
+      particularly in developing countries. Here we report a comprehensive graph-based 
+      pan-genome assembled from 11 genetically diverse global accessions. The framework 
+      captures 75,268 gene families (50.86% core, 35.19% dispensable and 13.95% 
+      private) and 66,862 nonredundant structural variants. Integrating these 
+      structural variants and single nucleotide polymorphisms, genome-wide association 
+      studies across five environments identified candidate genes for 20 agronomic 
+      traits, underscoring the pivotal roles of these variants in driving mung bean 
+      domestication and improvement. Mechanistically, we demonstrate that a 68-bp 
+      promoter insertion in VrTIFY6B and a 136-bp promoter deletion in VrPGIP1 regulate 
+      flavonoid content and confer bruchid resistance, respectively. These genomic 
+      resources and actionable functional variants provide a powerful toolkit to 
+      accelerate mung bean improvement through marker-assisted breeding, genomic 
+      selection and genome editing to address global food security.
+CI  - (c) 2026. The Author(s), under exclusive licence to Springer Nature America, Inc.
+FAU - Chen, Honglin
+AU  - Chen H
+AUID- ORCID: 0000-0002-5737-9336
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China. chenhonglin@caas.cn.
+FAU - Xing, Longsheng
+AU  - Xing L
+AUID- ORCID: 0000-0002-4022-5242
+AD  - College of Life Sciences, Institute of Life Science and Green Development, Hebei 
+      University, Baoding, China.
+FAU - Guan, Chaonan
+AU  - Guan C
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+AD  - Institute of Economic Crops, Henan Academy of Agricultural Sciences, Zhengzhou, 
+      China.
+FAU - Liu, Yang
+AU  - Liu Y
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+FAU - Chen, Tianxiao
+AU  - Chen T
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+FAU - Cao, Rong
+AU  - Cao R
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+FAU - Song, Qiannan
+AU  - Song Q
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+FAU - Barmukh, Rutwik
+AU  - Barmukh R
+AD  - Centre for Crop and Food Innovation, WA State Agricultural Biotechnology Centre, 
+      Food Futures Institute, Murdoch University, Murdoch, Western Australia, 
+      Australia.
+FAU - Mir, Reyazul Rouf
+AU  - Mir RR
+AD  - Centre for Crop and Food Innovation, WA State Agricultural Biotechnology Centre, 
+      Food Futures Institute, Murdoch University, Murdoch, Western Australia, 
+      Australia.
+AD  - Division of Genetics and Plant Breeding, Faculty of Agriculture (FoA), 
+      SKUAST-Kashmir, Kashmir, India.
+FAU - Hu, Liangliang
+AU  - Hu L
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+FAU - Zhou, Bin
+AU  - Zhou B
+AD  - Crop Research Institute of Anhui Academy of Agricultural Sciences, Hefei, China.
+FAU - Luo, Gaoling
+AU  - Luo G
+AD  - Institute of Vegetable Research, Guangxi Academy of Agricultural Sciences, 
+      Nanning, China.
+FAU - Xu, Dongxu
+AU  - Xu D
+AD  - Zhangjiakou Academy of Agricultural Sciences, Zhangjiakou, China.
+FAU - Yin, Fengxiang
+AU  - Yin F
+AD  - Baicheng Academy of Agricultural Sciences, Baicheng, China.
+FAU - Yuan, Xingxing
+AU  - Yuan X
+AD  - Institute of Industrial Crops, Jiangsu Academy of Agricultural Sciences, Nanjing, 
+      China.
+FAU - Wang, Suhua
+AU  - Wang S
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+FAU - Chen, Xin
+AU  - Chen X
+AD  - Institute of Industrial Crops, Jiangsu Academy of Agricultural Sciences, Nanjing, 
+      China.
+FAU - Wang, Lixia
+AU  - Wang L
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China.
+FAU - Jiao, Chengzhi
+AU  - Jiao C
+AUID- ORCID: 0000-0002-7037-5217
+AD  - State Key Laboratory of Wheat Improvement, Peking University Institute of 
+      Advanced Agricultural Sciences, Shandong Laboratory of Advanced Agricultural 
+      Sciences, Weifang, China. chengzhi.jiao@pku-iaas.edu.cn.
+FAU - Du, Huilong
+AU  - Du H
+AUID- ORCID: 0000-0001-7755-6611
+AD  - College of Life Sciences, Institute of Life Science and Green Development, Hebei 
+      University, Baoding, China. huilongdu@hbu.edu.cn.
+FAU - Zhou, Meiliang
+AU  - Zhou M
+AUID- ORCID: 0000-0001-5175-3684
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China. zhoumeiliang@caas.cn.
+FAU - Varshney, Rajeev K
+AU  - Varshney RK
+AUID- ORCID: 0000-0002-4562-9131
+AD  - Centre for Crop and Food Innovation, WA State Agricultural Biotechnology Centre, 
+      Food Futures Institute, Murdoch University, Murdoch, Western Australia, 
+      Australia. Rajeev.Varshney@murdoch.edu.au.
+FAU - Cheng, Xuzhen
+AU  - Cheng X
+AUID- ORCID: 0009-0004-3455-9942
+AD  - Institute of Crop Sciences, Chinese Academy of Agricultural 
+      Sciences/China-Uruguay Joint Laboratory on Soybean Research and Innovation, 
+      Beijing, China. chengxuzhen@caas.cn.
+LA  - eng
+GR  - UMU2403-009RTX/Grains Research and Development Corporation (Grains Research & 
+      Development Corporation)/
+GR  - UOQ2403-012RTX/Grains Research and Development Corporation (Grains Research & 
+      Development Corporation)/
+GR  - 332572308/National Natural Science Foundation of China (National Science 
+      Foundation of China)/
+GR  - 32241041/National Natural Science Foundation of China (National Science 
+      Foundation of China)/
+GR  - 31401442/National Natural Science Foundation of China (National Science 
+      Foundation of China)/
+PT  - Journal Article
+DEP - 20260710
+PL  - United States
+TA  - Nat Genet
+JT  - Nature genetics
+JID - 9216904
+SB  - IM
+MH  - *Genome, Plant/genetics
+MH  - *Vigna/genetics
+MH  - Genome-Wide Association Study
+MH  - Polymorphism, Single Nucleotide
+MH  - Quantitative Trait Loci
+MH  - Phenotype
+MH  - Genetic Variation
+MH  - Promoter Regions, Genetic
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2026/07/11 05:37
+MHDA- 2026/07/14 14:01
+CRDT- 2026/07/10 23:25
+PHST- 2025/02/25 00:00 [received]
+PHST- 2026/05/22 00:00 [accepted]
+PHST- 2026/07/14 14:01 [medline]
+PHST- 2026/07/11 05:37 [pubmed]
+PHST- 2026/07/10 23:25 [entrez]
+AID - 10.1038/s41588-026-02644-5 [pii]
+AID - 10.1038/s41588-026-02644-5 [doi]
+PST - ppublish
+SO  - Nat Genet. 2026 Jul;58(7):1696-1710. doi: 10.1038/s41588-026-02644-5. Epub 2026 
+      Jul 10.
+
+
+##### PUB RECORD #####
 ## 10.1186/s12864-022-08620-7  35581536  Liu, Zhang, et al., 2022  Liu C, Zhang Q, Dong J, Cai C, Zhu H, Li S. Genome-wide identification and characterization of mungbean CIRCADIAN CLOCK ASSOCIATED 1 like genes reveals an important role of VrCCA1L26 in flowering time regulation. BMC Genomics. 2022 May 17;23(1):374. doi: 10.1186/s12864-022-08620-7. PMID: 35581536; PMCID: PMC9115955. ##
 
 PMID- 35581536

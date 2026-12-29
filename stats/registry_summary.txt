@@ -1,4 +1,4 @@
-Registry Summary Stats computed on 2026-11-12
+Registry Summary Stats computed on 2026-12-22
 Stats based on Genus reports from 2026-11-12
 
 Genus                         Species        Total Unique Gene_Symbols  Total Unique gene_models  Total Unique Citations  Total Unique Ontology accessions (Traits)
