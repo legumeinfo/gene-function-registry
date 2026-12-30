@@ -1,0 +1,138 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmTT8a
+gene_symbol_long: Transparent Testa 8a
+gene_model_pub_name: Glyma.02G147800
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.02G147800
+confidence: 5
+curators:
+  - David Payne
+comments:
+  - GmTT8a and GmTT8b are bHLH IIIf subfamily transcription factors and are
+    homologous to AtTT8, which regulates seed coat color by affecting the
+    expression of DFR, a flavonoid biosynthesis gene in Nesi, Debeaujon et al.,
+    2000.
+  - GmTT8a and GmTT8b were found to be expressed primarily in the seeds
+    (particularly the seed coats) during their early-stage development.
+  - Double CRISPR frameshift mutations of GmTT8a and GmTT8b resulted in
+    abolished hilum pigmentation in Wm82 and reduced accumulation of
+    anthocyanins and a variety of flavonoids in the seed coat and hilum.
+  - Single CRISPR frameshift mutation of GmTT8a or GmTT8b in Wm82 did not affect
+    hilum color or anthocyanin content, suggesting redundant behavior.
+  - Overexpression of GmTT8a with its native promoter in the Wm82 background
+    resulted in darker hilum and seed coat color, increased proanthocyanidin
+    content throughout the seed coat and hilum, and increased anthocyanin and
+    flavonoid accumulation in the seed coat and hilum.
+  - Double CRISPR frameshift mutation of GmTT8a and GmTT8b led to the severe
+    downregulation of several flavonoid biosynthesis genes including F3'H, DFR2,
+    LAR2, ANS1, ANS2, and ANR.
+  - Knockout and overexpression of GmTT8a and/or GmTT8b did not affect seed
+    weight, pod number, or architecture traits.
+  - GmTT8a and GmTT8b were found to activate the F3'H and DFR2 promoters.
+  - GmTT8a synergistically increased the GmTT2a-mediated activation of F3'H,
+    DFR2, LAR2, ANS1, ANS2, and ANR.
+  - Protein-protein interaction between GmTT8a/b and GmTT2a/b was confirmed by
+    yeast two-hybrid and BiFC assays.
+  - GmTT8a was found to have significant artificial selection during
+    domestication, favoring lighter seed coat color and hilum color.
+  - This study is limited due to GmTT8a/b knockout not being performed in
+    varieties with darker seed coat color.
+  - Double mutation of GmTT8a/b led to decreased expression of MYB5A, MYB211,
+    and ETC1.
+  - The hilum-specific effects of GmTT8b may be due to its promoter.
+phenotype_synopsis: Double (but not single) knockout of GmTT8a and GmTT8b in
+  Wm82 led to depigmentation of the hilum as well as a reduction in anthocyanins
+  and other flavonoids. Single overexpression of GmTT8a in Wm82 resulted in
+  darker hilum and seed coat color and an increased abundance of
+  proanthocyanidins, anthocyanins and other flavonoids.
+traits:
+  - entity_name: Seed coat color
+    entity: TO:0000190
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Flavonoid content
+    entity: TO:0000290
+  - entity_name: Hilum color
+    entity: TO:0000968
+references:
+  - citation: Liu, Li et al., 2026
+    doi: 10.1093/jxb/erag384
+    pmid: 42531468
+  - citation: Nesi, Debeaujon et al., 2000
+    doi: 10.1105/tpc.12.10.1863
+    pmid: 11041882
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmTT8b
+gene_symbol_long: Transparent Testa 8b
+gene_model_pub_name: Glyma.10G026000
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.10G026000
+confidence: 5
+curators:
+  - David Payne
+comments:
+  - GmTT8a and GmTT8b are bHLH IIIf subfamily transcription factors and are
+    homologous to AtTT8, which regulates seed coat color by affecting the
+    expression of DFR, a flavonoid biosynthesis gene in Nesi, Debeaujon et al.,
+    2000.
+  - GmTT8a and GmTT8b were found to be expressed primarily in the seeds
+    (particularly the seed coats) during their early-stage development.
+  - Double CRISPR frameshift mutations of GmTT8a and GmTT8b resulted in
+    abolished hilum pigmentation in Wm82 and reduced accumulation of
+    anthocyanins and a variety of flavonoids in the seed coat and hilum.
+  - Single CRISPR frameshift mutation of GmTT8a or GmTT8b in Wm82 did not affect
+    hilum color or anthocyanin content, suggesting redundant behavior.
+  - Overexpression of GmTT8b with its native promoter in the Wm82 background
+    resulted in darker hilum color, increased proanthocyanidin content in the
+    hilum, and somewhat increased anthocyanin content in the seed coat.
+  - Double CRISPR frameshift mutation of GmTT8a and GmTT8b led to the severe
+    downregulation of several flavonoid biosynthesis genes including F3'H, DFR2,
+    LAR2, ANS1, ANS2, and ANR.
+  - Knockout and overexpression of GmTT8a and/or GmTT8b did not affect seed
+    weight, pod number, or architecture traits.
+  - GmTT8a and GmTT8b were found to activate the F3'H and DFR2 promoters.
+  - GmTT8b synergistically increased the GmTT2b-mediated activation of F3'H,
+    DFR2, LAR2, ANS1, ANS2, and ANR.
+  - Protein-protein interaction between GmTT8a/b and GmTT2a/b was confirmed by
+    yeast two-hybrid and BiFC assays.
+  - While clear signatures of artificial selection were not detected for GmTT8b,
+    its haplotype frequencies strongly differed between wild and domesticated
+    varieties.
+  - This study is limited due to GmTT8a/b knockout not being performed in
+    varieties with darker seed coat color.
+  - GmTT8b had significantly lower expression in the seed coat than GmTT8a.
+    GmTT8b overexpression affected the transcript levels of F3'H, DFR2, and ANS1
+    less than GmTT8a did.
+  - Double mutation of GmTT8a/b led to decreased expression of MYB5A, MYB211,
+    and ETC1.
+  - Overexpression of GmTT8b in Wm82 soybeans using a 35S construct rather than
+    the endogenous promoter led to increased seed coat pigmentation, resulting
+    in patchy brown or grey coloration in Jiao, Wang et al., 2024.
+  - Jiao, Wang et al., 2024 predicted GmTT8b to regulate seed coat color in
+    soybean by constructing a transcriptional regulatory network. Specifically,
+    GmTT8b was predicted to regulate the anthocyanin biosynthesis genes GmCHI04,
+    GmF3H, GmF3’H, GmDFR1/GmDFR2, and GmANS1/GmANS2.
+phenotype_synopsis: Double (but not single) knockout of GmTT8a and GmTT8b in
+  Wm82 led to depigmentation of the hilum as well as a reduction in anthocyanins
+  and other flavonoids. Overexpression of GmTT8b in Wm82 resulted in a darker
+  hilum color, increaed hlium proanthocyanidins, and increased seed coat
+  anthocyanin content, albeit to a lesser extent than GmTT8a.
+traits:
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Flavonoid content
+    entity: TO:0000290
+  - entity_name: Hilum color
+    entity: TO:0000968
+references:
+  - citation: Liu, Li et al., 2026
+    doi: 10.1093/jxb/erag384
+    pmid: 42531468
+  - citation: Jiao, Wang et al., 2024
+    doi: 10.1186/s13059-024-03454-w
+    pmid: 39695844
+  - citation: Nesi, Debeaujon et al., 2000
+    doi: 10.1105/tpc.12.10.1863
+    pmid: 11041882
