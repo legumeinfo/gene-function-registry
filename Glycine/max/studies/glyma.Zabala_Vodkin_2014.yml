@@ -3,7 +3,8 @@ scientific_name: Glycine max
 classical_locus: R
 gene_symbols:
   - GmR
-gene_symbol_long: Black or brown seed coat color
+  - GmMYBA2
+gene_symbol_long: Black or brown seed coat color, MYB Transcription Factor A2
 gene_model_pub_name: Glyma09g36983
 gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G235100
 confidence: 5
@@ -12,17 +13,26 @@ curators:
   - Jacqueline Campbell
   - Steven Cannon
   - Scott Kalberer
+  - David Payne
+  - Amy Pollpeter
 comments:
-  - Three different alleles RM55-r^m (variegated black-brown seed coat), RM30-R* (black seed coat), and RM38-r (brown seed coat)
-  - 13 kb CACTA transposable element (TgmR*) insertion found in intron 2 in RM55-r^m and RM30-R*
+  - Three different alleles RM55-r^m (variegated black-brown seed coat), RM30-R*
+    (black seed coat), and RM38-r (brown seed coat)
+  - 13 kb CACTA transposable element (TgmR*) insertion found in intron 2 in
+    RM55-r^m and RM30-R*
   - “C”-nt deletion in Exon2 found in RM38-r
   - TgmR* insertion slightly represses expression of Glyma09g36983
-  - r allele of brown seed coats is expresssed at a higher level then the R* allele
-  - R* allele Glyma09g36983 gene enhances expression/accumulation of ANS transcripts
-  - TgmR* is stabilized by an increase of methylation in the R* line compared to the r allele line
-  - TgmR* confirms the proposed existence of two subfamilies of CACTA transposons in soybean
+  - r allele of brown seed coats is expresssed at a higher level then the R*
+    allele
+  - R* allele Glyma09g36983 gene enhances expression/accumulation of ANS
+    transcripts
+  - TgmR* is stabilized by an increase of methylation in the R* line compared to
+    the r allele line
+  - TgmR* confirms the proposed existence of two subfamilies of CACTA
+    transposons in soybean
   - ANS genes are highly expressed during early seed development stages
-  - UGT78K1 gene may not be expressed in the seed coat but rather in the cotyledons
+  - UGT78K1 gene may not be expressed in the seed coat but rather in the
+    cotyledons
   - The classical R locus is associated with brown coloration of seed coats and
     hilums.
   - A loss of function mutation altering the R2R3 MYB transcription factor gene
@@ -33,12 +43,60 @@ comments:
     UF3GT is responsible for the final step in anthocyanin biosynthesis.
     Conversely, gene expression of this functionless allele of Glyma09g36990 was
     associated with a failure to upregulate the UF3GT gene.
-phenotype_synopsis: Glyma09g36983 is associated with red-brown seed coat color, through modification of expression of genes in the ANS pathway
+  - Gao et al. (2021) reported this gene using gene_model_pub_name
+    Glyma.09G235100 in table S2, and gene symbol long "MYB Transcription Factor
+    A2". This gene_model_pub_name corresponds to the same gene_model_full_id as
+    used by Zabala_Vodkin_2014.
+  - GmMYBA2 is classified as an R2R3 MYB transactivator with the KPRPR[S/T][F/L]
+    motif, which is common for MYB activators associated with anthocyanin
+    biosynthesis in eudicots.
+  - Gao et al. (2021) compares the Wm82 (w1T) and P3 (W1t) genotypes. Wm82 is
+    characterized by likely loss of GmF3'5'H function due to a premature stop
+    codon, while P3 is characterized by loss of GmF3'H function due to a
+    frameshift mutation and protein truncation.
+  - GmMYBA2 overexpression in Wm82 (w1T) and P3 (W1t) hairy roots tended to
+    result in brown and purple colors respectively as opposed to the original
+    yellow color.
+  - GmMYBA2 affected anthocyanin accumulation in hairy roots with methylated
+    delphinidin glycoside derivatives being prominent in P3 and cyanidin and
+    pelargonidin derivatives being prominent in Wm82.
+  - Overexpression of GmMYBA2 in the P3 (W1t) background resulted in purple
+    coloration of the seed hilum and saddle, mimicking the imperfect black
+    (W1/w1, i, R, t) phenotype, leading the authors to conclude that GmMYBA2
+    corresponds to the R locus.
+  - Overexpression of GmMYBA2 in P3 increased anthocyanin content and resulted
+    in intense purple coloration in the seed pod, flower, leaf, and the seed
+    hilum and saddle.
+  - Overexpression of GmMYBA2 increased the expression of GmTT8a and GmMYBR.
+  - In P3, GmMYBA2 was found to bind the GmF3'5'H and GmUGT78K2 promoters.
+  - GmMYBA2 was found to have protein-protein interaction with GmTT8a.
+  - GmMYBA2, particularly when combined with GmTT8a, increased the expression of
+    GmF3H, GmF3'5'H, GmDFR2, GmANS1/2, GmUGT78K1/2, and GmMYBR in P3 callus
+    protoplasts.
+  - GmMYBA2 forms a complex with GmTT8a that is inhibited by GmMYBR. GmMYBA2
+    activates the GmMYBR promoter to increase its expression, forming a feedback
+    loop.
+phenotype_synopsis: Glyma09g36983 is associated with red-brown seed coat color,
+  through modification of expression of genes in the ANS pathway. GmMYBA2 is a
+  transcription factor whose overexpression tends to result in increased
+  pigmentation in hairy roots, seed hila and saddles, leaves, and flowers
+  through increased anthocyanin biosynthesis. This gene likely corresponds to
+  the R locus, as it mimics the imperfect black phenotype in the W1 background.
 traits:
   - entity_name: Seed coat color
     entity: TO:0000190
   - entity_name: Regulation of anthocyanin metabolic process
     entity: GO:0031537
+  - entity_name: Anthocyanin content
+    entity: TO:0000071
+  - entity_name: Root color
+    entity: TO:0000065
+  - entity_name: Hilum color
+    entity: TO:0000968
+  - entity_name: Flower color
+    entity: TO:0000537
+  - entity_name: Leaf color
+    entity: TO:0000326
 references:
   - citation: Zabala, Vodkin., 2014
     doi: 10.1371/journal.pone.0111959
@@ -54,3 +112,6 @@ references:
   - citation: Gillman, Tetlow et al., 2011
     doi: 10.1186/1471-2229-11-155
     pmid: 22070454
+  - citation: Gao, Han et al., 2021
+    doi: 10.1093/jxb/erab152
+    pmid: 33825878
