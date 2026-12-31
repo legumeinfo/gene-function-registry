@@ -10,10 +10,10 @@ curators:
   - Olivia Wall
 comments:
   - gene_model_pub_name found in supplemental information table S1
-  - Transcription factor that activates genes involved in fatty acid biosynthesis
+  - Transcription factor that activates genes involved in fatty acid biosynthesis, mainly expressed in developing seeds
   - exhibits correlated expression patterns across the eight reproductive stages
   - ABI3b binds directly to an RY cis-regulatory element in the promoter of WRI1a, influencing fatty acid biosynthesis
-  - The functional counterpart to WRI1
+  - The functional counterpart to WRI1 in Arabidopsis
   - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
 phenotype_synopsis: increased seed fatty acid (oil) content
 traits: 
@@ -36,9 +36,9 @@ curators:
   - Olivia Wall
 comments:
   - gene_model_pub_name found in supplemental information table S1
-  - Transcription factor that activates genes involved in fatty acid biosynthesis
+  - Transcription factor that activates genes involved in fatty acid biosynthesis, mainly expressed in developing seeds
   - exhibits correlated expression patterns across the eight reproductive stages
-  - Exhibits reduced function in modulating seed oil biosynthesis
+  - Exhibits reduced function in modulating seed oil biosynthesis compared to WRI1 in Arabidopsis
   - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
 phenotype_synopsis: increased seed fatty acid (oil) content
 traits: 
@@ -62,6 +62,7 @@ curators:
 comments:
   - gene_model_pub_name found in supplemental information table S1
   - Transcription factor involved in seed oil accumulation, regulatory functions are implemented by indirect and direct targeting of WRI1
+  - mainly expressed in developing seeds
   - transgenic lines didn't reach the seed FA content as high as observed in the wild-type Arabidopsis
   - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
 phenotype_synopsis: increased seed fatty acid (oil) content
@@ -86,6 +87,7 @@ curators:
 comments:
   - gene_model_pub_name found in supplemental information table S1
   - Transcription factor involved in seed oil accumulation, regulatory functions are implemented by indirect and direct targeting of WRI1
+  - mainly expressed in developing seeds
   - transgenic lines didn't reach the seed FA content as high as observed in the wild-type Arabidopsis
   - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
 phenotype_synopsis: increased seed fatty acid (oil) content
@@ -96,3 +98,57 @@ references:
   - citation: Zhang, Zhao et al., 2017
     doi: 10.1111/tpj.13533
     pmid: 28295817
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmABI3a
+gene_symbol_long: ABSCISIC ACID INSENSITIVE 3a
+gene_model_pub_name: Glyma.18G38490
+gene_model_full_id: 
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene_model_pub_name found in supplemental information table S1
+  - Retained the ancestral ABI3 function, regulating seed maturation and dormancy
+  - highest expression levels in developing seeds at the R7 and R8 stages towards seed maturity
+  - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
+phenotype_synopsis: maintains seed dormancy and regulates maturation
+traits: 
+  - entity_name: seed dormancy
+    entity: TO:0000253
+  - entity_name: seed maturation
+    entity: TO:0002661
+references:
+  - citation: Zhang, Zhao et al., 2017
+    doi: 10.1111/tpj.13533
+    pmid: 28295817
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmABI3b
+gene_symbol_long: ABSCISIC ACID INSENSITIVE 3b
+gene_model_pub_name: Glyma.08G47240
+gene_model_full_id: 
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - gene_model_pub_name found in supplemental information table S1
+  - Acquired a LEC2-like function, regulating seed oil biosynthesis
+  - GmABI3b binds to an RY cis-regulatory element in the promoter of GmWRI1a, influencing fatty acid biosynthesis
+  - expression levels highest in developing seeds at the R4 and R5 stages
+  - funtion determined through comparative genomics and phylogenetic analysis, evolutionary and association analysis, and complementation experiments
+phenotype_synopsis: increased seed fatty acid (oil) content
+traits: 
+  - entity_name: fatty acid content trait
+    entity: TO:0001170
+references:
+  - citation: Zhang, Zhao et al., 2017
+    doi: 10.1111/tpj.13533
+    pmid: 28295817
+
+
+
