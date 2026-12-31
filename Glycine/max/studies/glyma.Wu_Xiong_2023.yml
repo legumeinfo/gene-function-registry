@@ -47,6 +47,8 @@ comments:
   - Interacts with GmNIN1a through its PB1 domain
   - Reduces the expression of GmNIN1a and GmENOD40-1, genes invovled in
     nodulation
+  - GmNLP7b shares high sequence similarity with GmNLP7d, and are less strongly
+    induced by nitrate than GmNLP7a and GmNLP7c
   - Function determined through RNAi, qRT-PCR, yeast-two hybrid assays, and BiFC.
 phenotype_synopsis: overexpression results in reduced nodule number
 traits:
@@ -107,6 +109,8 @@ comments:
   - Interacts with GmNIN1a through its PB1 domain
   - Reduces the expression of GmNIN1a and GmENOD40-1, genes invovled in
     nodulation
+  - GmNLP7d shares high sequence similarity with GmNLP7c, and are less strongly
+    induced by nitrate than GmNLP7a and GmNLP7c
   - Function determined through RNAi, qRT-PCR, yeast-two hybrid assays, and BiFC.
 phenotype_synopsis: overexpression results in reduced nodule number
 traits:
