@@ -1,0 +1,124 @@
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNLP7a
+gene_symbol_long: NIN-LIKE PROTEIN 7a
+gene_model_pub_name: Glyma.09G137000
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.09G137000
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - Negative regulator of soybean nodulation located in the nucleus
+  - High concentration of nitrate increases gene activity, which signals to
+    plant to reduce nodule formation
+  - Interacts with GmNIN1a through its PB1 domain
+  - Reduces the expression of GmNIN1a and GmENOD40-1, genes invovled in
+    nodulation
+  - GmNLP7a shares high sequence similarity with GmNLP7c, and are more strongly
+    induced by nitrate than GmNLP7b and GmNLP7d
+  - Function determined through RNAi, qRT-PCR, yeast-two hybrid assays, and
+    BiFC. Knock-out strain increased nodule number with or without nitrate
+    treatment.
+phenotype_synopsis: overexpression results in reduced nodule number
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: root nodule number
+    entity: TO:0000900
+references:
+  - citation: Wu, Xiong et al., 2023
+    doi: 10.1016/j.cj.2023.03.016
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNLP7b
+gene_symbol_long: NIN-LIKE PROTEIN 7b
+gene_model_pub_name: Glyma.10G234100
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.10G234100
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - Negative regulator of soybean nodulation located in the nucleus
+  - High concentration of nitrate increases gene activity, which signals to
+    plant to reduce nodule formation
+  - Interacts with GmNIN1a through its PB1 domain
+  - Reduces the expression of GmNIN1a and GmENOD40-1, genes invovled in
+    nodulation
+  - GmNLP7b shares high sequence similarity with GmNLP7d, and are less strongly
+    induced by nitrate than GmNLP7a and GmNLP7c
+  - Function determined through RNAi, qRT-PCR, yeast-two hybrid assays, and BiFC.
+phenotype_synopsis: overexpression results in reduced nodule number
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: root nodule number
+    entity: TO:0000900
+references:
+  - citation: Wu, Xiong et al., 2023
+    doi: 10.1016/j.cj.2023.03.016
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNLP7c
+gene_symbol_long: NIN-LIKE PROTEIN 7c
+gene_model_pub_name: Glyma.16G182400
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.16G182400
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - Negative regulator of soybean nodulation located in the nucleus
+  - High concentration of nitrate increases gene activity, which signals to
+    plant to reduce nodule formation
+  - Interacts with GmNIN1a through its PB1 domain
+  - Reduces the expression of GmNIN1a and GmENOD40-1, genes invovled in
+    nodulation
+  - GmNLP7c shares high sequence similarity with GmNLP7a, and are more strongly
+    induced by nitrate than GmNLP7b and GmNLP7d
+  - Function determined through RNAi, qRT-PCR, yeast-two hybrid assays, and
+    BiFC. Knock-out strain increased nodule number with or without nitrate
+    treatment.
+phenotype_synopsis: overexpression results in reduced nodule number
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: root nodule number
+    entity: TO:0000900
+references:
+  - citation: Wu, Xiong et al., 2023
+    doi: 10.1016/j.cj.2023.03.016
+
+---
+scientific_name: Glycine max
+gene_symbols:
+  - GmNLP7d
+gene_symbol_long: NIN-LIKE PROTEIN 7d
+gene_model_pub_name: Glyma.20G160200
+gene_model_full_id: glyma.Wm82.gnm4.ann1.Glyma.20G160200
+confidence: 5
+curators:
+  - Olivia Wall
+comments:
+  - Negative regulator of soybean nodulation located in the nucleus
+  - High concentration of nitrate increases gene activity, which signals to
+    plant to reduce nodule formation
+  - Interacts with GmNIN1a through its PB1 domain
+  - Reduces the expression of GmNIN1a and GmENOD40-1, genes invovled in
+    nodulation
+  - GmNLP7d shares high sequence similarity with GmNLP7c, and are less strongly
+    induced by nitrate than GmNLP7a and GmNLP7c
+  - Function determined through RNAi, qRT-PCR, yeast-two hybrid assays, and BiFC.
+phenotype_synopsis: overexpression results in reduced nodule number
+traits:
+  - entity_name: root nodule morphology trait
+    entity: TO:0000898
+  - entity_name: root nodule number
+    entity: TO:0000900
+references:
+  - citation: Wu, Xiong et al., 2023
+    doi: 10.1016/j.cj.2023.03.016
+
