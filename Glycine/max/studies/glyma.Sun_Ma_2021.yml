@@ -1,20 +1,22 @@
 ---
 scientific_name: Glycine max
 gene_symbols:
-  -
-gene_symbol_long: 
+  - GmNHX5
+gene_symbol_long: sodium/hydrogen exchanger 5
 gene_model_pub_name: 
 gene_model_full_id: 
-confidence: 
+confidence: 5
 curators:
   - Olivia Wall
 comments:
-  - 
-phenotype_synopsis: 
+  - maintains high Na⁺ and K⁺ ratio within plant cells, localized in Golgi apparatus
+  - overexpression results in increased salt tolerance while knockout results in reduced ability to tolerate high salt concentrations
+  - function determined through qRT-PCR, CRISPR/Cas9 knockout, and GUS reporter assay
+phenotype_synopsis: increased salt tolerance
 traits:
   - entity_name:
     entity:
 references:
   - citation: Sun, Ma et al., 2021
-    doi:
-    pmid:
+    doi: 10.3389/fpls.2021.638340
+    pmid: 33767722
